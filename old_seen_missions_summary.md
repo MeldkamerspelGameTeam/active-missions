@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 271
+Count: 268
 
 # Active old-seen missions
 
-Count: 205
+Count: 202
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -25,7 +25,6 @@ Count: 205
 | 518          | Aanvaring vrachtschip met veerboot (Grip 4)   | 9200        | 2026-10-26 | False    |
 | 518/a        | Aanvaring vrachtschip met veerboot (Grip 4)   | 12250       | 2026-10-22 | False    |
 | 591          | Uitslaande brand in veestal                   | 10775       | 2026-09-24 | False    |
-| 868/b        | Duinbrand (Grip 1)                            | 21547       | 2026-10-26 | False    |
 | 885/ae       | Brand in vuurwerkopslag                       | 50270       | 2026-10-06 | False    |
 | 885/bc       | Brand in vuurwerkopslag                       | 71025       | 2026-10-21 | False    |
 | 885/bd       | Brand in vuurwerkopslag                       | 65337       | 2026-10-12 | False    |
@@ -37,7 +36,6 @@ Count: 205
 | 885/acdf     | Brand in vuurwerkopslag                       | 56520       | 2026-09-05 | False    |
 | 885/acef     | Brand in vuurwerkopslag                       | 56670       | 2026-07-09 | False    |
 | 885/cdef     | Brand in vuurwerkopslag                       | 56520       | 2026-07-16 | False    |
-| 897/a        | Rellen na stadsderby                          | 16755       | 2026-09-04 | False    |
 | 897-0/a      | Rellen na stadsderby                          | 17355       | 2026-08-27 | False    |
 | 901          | Trein ontspoord                               | 24120       | 2026-07-23 | False    |
 | 901/b        | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
@@ -129,7 +127,6 @@ Count: 205
 | 1104/ae      | Aanrijding trein & betonmixer                 | 21880       | 2026-08-31 | False    |
 | 1104/ce      | Aanrijding trein & betonmixer                 | 22080       | 2026-09-19 | False    |
 | 1104/abe     | Aanrijding trein & betonmixer                 | 31037       | 2026-10-04 | False    |
-| 1104/acd     | Aanrijding trein & betonmixer                 | 16780       | 2026-10-28 | False    |
 | 1104/ade     | Aanrijding trein & betonmixer                 | 22480       | 2026-10-11 | False    |
 | 1104/bde     | Aanrijding trein & betonmixer                 | 30787       | 2026-09-13 | False    |
 | 1104/bcde    | Aanrijding trein & betonmixer                 | 32037       | 2026-10-19 | False    |
