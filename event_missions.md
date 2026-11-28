@@ -451,7 +451,7 @@ Count: 10
 | 160    | Brandende cadeautjes                                               | 500         | 2026-11-28 | False    |
 | 161    | Sinterklaas van dak gegleden                                       | None        | 2026-11-28 | False    |
 | 162    | Pepernoot op hoofd                                                 | None        | 2026-11-28 | False    |
-| 163    | Piet bestolen                                                      | 500         | 2026-11-28 | False    |
+| 163    | Piet bestolen                                                      | 500         | 2026-11-29 | False    |
 | 164    | Kind geschrokken                                                   | None        | 2026-11-28 | False    |
 | 165    | Piet klem in schoorsteen                                           | 670         | 2026-11-28 | False    |
 | 166    | Toezicht manifestatie pietendiscussie                              | 29430       | 2026-11-25 | False    |
