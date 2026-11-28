@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 274
+Count: 271
 
 # Active old-seen missions
 
-Count: 208
+Count: 205
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -95,7 +95,6 @@ Count: 208
 | 1030/ad      | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
 | 1030/acd     | Brand bij papierrecyclaar                     | 50760       | 2026-08-09 | False    |
 | 1030/bcd     | Brand bij papierrecyclaar                     | 66137       | 2026-08-19 | False    |
-| 1034/ab      | Brand in nucleaire installatie                | 91450       | 2026-10-23 | False    |
 | 1034/ad      | Brand in nucleaire installatie                | 71610       | 2026-10-10 | False    |
 | 1034/ag      | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
 | 1034/bd      | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
@@ -118,7 +117,6 @@ Count: 208
 | 1034/beh     | Brand in nucleaire installatie                | 93137       | 2026-10-06 | False    |
 | 1034/cef     | Brand in nucleaire installatie                | 78310       | 2026-07-25 | False    |
 | 1034/def     | Brand in nucleaire installatie                | 73310       | 2026-08-16 | False    |
-| 1034/deh     | Brand in nucleaire installatie                | 72960       | 2026-10-03 | False    |
 | 1034/fgh     | Brand in nucleaire installatie                | 73060       | 2026-10-02 | False    |
 | 1034/abcg    | Brand in nucleaire installatie                | 101450      | 2026-10-07 | False    |
 | 1034/abde    | Brand in nucleaire installatie                | 94825       | 2026-09-15 | False    |
@@ -214,7 +212,6 @@ Count: 208
 | 1229/abdeg   | Dieseltrein met gevaarlijke stoffen ontspoord | 61050       | 2026-10-02 | False    |
 | 1229/bcdef   | Dieseltrein met gevaarlijke stoffen ontspoord | 56425       | 2026-10-26 | False    |
 | 1229/cdefg   | Dieseltrein met gevaarlijke stoffen ontspoord | 52790       | 2026-10-26 | False    |
-| 1229/bcdefg  | Dieseltrein met gevaarlijke stoffen ontspoord | 69675       | 2026-10-25 | False    |
 | 1259/ab      | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
 
 # Inactive old-seen missions

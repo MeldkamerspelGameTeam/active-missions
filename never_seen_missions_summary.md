@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1251
+Count: 1248
 
 # Active never-seen missions
 
-Count: 1108
+Count: 1105
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -42,7 +42,6 @@ Count: 1108
 | 497/a          | Personenauto te water                              | 5650        | never     | False    |
 | 514/b          | Aanvaring vrachtschip met watertaxi (Grip 3)       | 3840        | never     | False    |
 | 514/ab         | Aanvaring vrachtschip met watertaxi (Grip 3)       | 5550        | never     | False    |
-| 515/b          | Aanvaring vrachtschip met waterbus (Grip 3)        | 5580        | never     | False    |
 | 515/ab         | Aanvaring vrachtschip met waterbus (Grip 3)        | 7725        | never     | False    |
 | 516/b          | Aanvaring met rondvaartboot (Grip 3)               | 6490        | never     | False    |
 | 516/ab         | Aanvaring met rondvaartboot (Grip 3)               | 8862        | never     | False    |
@@ -1112,9 +1111,7 @@ Count: 1108
 | 1263/bcde      | Dijkdoorbraak                                      | 67675       | never     | False    |
 | 1263/bcef      | Dijkdoorbraak                                      | 68075       | never     | False    |
 | 1263/cdef      | Dijkdoorbraak                                      | 68425       | never     | False    |
-| 1263/abcef     | Dijkdoorbraak                                      | 70075       | never     | False    |
 | 1263/abdef     | Dijkdoorbraak                                      | 55190       | never     | False    |
-| 1263/acdef     | Dijkdoorbraak                                      | 70425       | never     | False    |
 | 1263/bcdef     | Dijkdoorbraak                                      | 69425       | never     | False    |
 
 # Inactive never-seen missions
