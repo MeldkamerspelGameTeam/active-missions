@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 270
+Count: 268
 
 # Active old-seen missions
 
-Count: 204
+Count: 202
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -37,7 +37,6 @@ Count: 204
 | 885/acef     | Brand in vuurwerkopslag                       | 56670       | 2026-07-09 | False    |
 | 885/cdef     | Brand in vuurwerkopslag                       | 56520       | 2026-07-16 | False    |
 | 897-0/a      | Rellen na stadsderby                          | 17355       | 2026-08-27 | False    |
-| 901          | Trein ontspoord                               | 24120       | 2026-07-23 | False    |
 | 901/b        | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
 | 901/c        | Trein ontspoord                               | 33837       | 2026-10-24 | False    |
 | 901/d        | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
@@ -137,7 +136,6 @@ Count: 204
 | 1203/ab      | Brand in ziekenhuis (Grip 2)                  | 28562       | 2026-10-03 | False    |
 | 1203/bc      | Brand in ziekenhuis (Grip 2)                  | 21650       | 2026-10-05 | False    |
 | 1207/b       | Brand in station (Grip 2)                     | 42760       | 2026-07-12 | False    |
-| 1228/c       | Trein ontspoord na botsing met goederentrein  | 36362       | 2026-09-08 | False    |
 | 1228/ac      | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-08-06 | False    |
 | 1228/bc      | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-09-18 | False    |
 | 1228/bf      | Trein ontspoord na botsing met goederentrein  | 28940       | 2026-08-26 | False    |
