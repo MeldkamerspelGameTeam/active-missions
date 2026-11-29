@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 268
+Count: 270
 
 # Active old-seen missions
 
-Count: 202
+Count: 204
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -83,6 +83,7 @@ Count: 202
 | 929/cde      | Brand in gasverdeelstation                    | 33160       | 2026-10-02 | False    |
 | 942/ab       | Schoolbus te water                            | 5750        | 2026-10-16 | False    |
 | 961/a        | Toezicht Horeca                               | 9545        | 2026-10-01 | False    |
+| 974          | Ontspoorde tram botst tegen gebouw            | 19430       | 2026-10-29 | False    |
 | 974/a        | Ontspoorde tram botst tegen gebouw            | 20230       | 2026-10-28 | False    |
 | 974/b        | Ontspoorde tram botst tegen gebouw            | 27975       | 2026-10-25 | False    |
 | 974/d        | Ontspoorde tram botst tegen gebouw            | 25930       | 2026-10-11 | False    |
@@ -115,6 +116,7 @@ Count: 202
 | 1034/beh     | Brand in nucleaire installatie                | 93137       | 2026-10-06 | False    |
 | 1034/cef     | Brand in nucleaire installatie                | 78310       | 2026-07-25 | False    |
 | 1034/def     | Brand in nucleaire installatie                | 73310       | 2026-08-16 | False    |
+| 1034/efh     | Brand in nucleaire installatie                | 72760       | 2026-10-29 | False    |
 | 1034/fgh     | Brand in nucleaire installatie                | 73060       | 2026-10-02 | False    |
 | 1034/abcg    | Brand in nucleaire installatie                | 101450      | 2026-10-07 | False    |
 | 1034/abde    | Brand in nucleaire installatie                | 94825       | 2026-09-15 | False    |
