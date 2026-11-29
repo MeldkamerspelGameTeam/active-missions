@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1247
+Count: 1246
 
 # Active never-seen missions
 
-Count: 1104
+Count: 1103
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -19,7 +19,6 @@ Count: 1104
 | 210/b          | Aanvaring vrachtschip met kajuitboot (Grip 3)      | 5080        | never     | False    |
 | 210/ab         | Aanvaring vrachtschip met kajuitboot (Grip 3)      | 7100        | never     | False    |
 | 346            | Brand in opslagloods met gevaarlijke stoffen       | 65350       | never     | False    |
-| 349/b          | Zwemmer vermist (Grip 1)                           | 6250        | never     | False    |
 | 349/ab         | Zwemmer vermist (Grip 1)                           | 8562        | never     | False    |
 | 394/c          | Brand bij afvalverwerker (Grip 1)                  | 9310        | never     | False    |
 | 394/ac         | Brand bij afvalverwerker (Grip 1)                  | 12387       | never     | False    |
