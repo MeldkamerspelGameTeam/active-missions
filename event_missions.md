@@ -457,4 +457,4 @@ Count: 10
 | 166    | Toezicht manifestatie pietendiscussie                              | 29430       | 2026-11-25 | False    |
 | 167    | Schoenen dief                                                      | 500         | 2026-11-28 | False    |
 | 168    | Verstikking in pepernoot                                           | 500         | 2026-11-28 | False    |
-| 253    | Grote boek van Sinterklaas aangespoeld                             | 1570        | 2026-11-28 | False    |
+| 253    | Grote boek van Sinterklaas aangespoeld                             | 1570        | 2026-11-29 | False    |
