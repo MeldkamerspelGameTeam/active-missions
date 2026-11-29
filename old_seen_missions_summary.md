@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 268
+Count: 267
 
 # Active old-seen missions
 
-Count: 202
+Count: 201
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -82,7 +82,6 @@ Count: 202
 | 929/cde      | Brand in gasverdeelstation                    | 33160       | 2026-10-02 | False    |
 | 942/ab       | Schoolbus te water                            | 5750        | 2026-10-16 | False    |
 | 961/a        | Toezicht Horeca                               | 9545        | 2026-10-01 | False    |
-| 974          | Ontspoorde tram botst tegen gebouw            | 19430       | 2026-10-29 | False    |
 | 974/a        | Ontspoorde tram botst tegen gebouw            | 20230       | 2026-10-28 | False    |
 | 974/b        | Ontspoorde tram botst tegen gebouw            | 27975       | 2026-10-25 | False    |
 | 974/d        | Ontspoorde tram botst tegen gebouw            | 25930       | 2026-10-11 | False    |
