@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 267
+Count: 271
 
 # Active old-seen missions
 
-Count: 201
+Count: 205
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -29,6 +29,7 @@ Count: 201
 | 885/bc       | Brand in vuurwerkopslag                       | 71025       | 2026-10-21 | False    |
 | 885/bd       | Brand in vuurwerkopslag                       | 65337       | 2026-10-12 | False    |
 | 885/be       | Brand in vuurwerkopslag                       | 65525       | 2026-10-05 | False    |
+| 885/de       | Brand in vuurwerkopslag                       | 50120       | 2026-10-30 | False    |
 | 885/abf      | Brand in vuurwerkopslag                       | 67025       | 2026-07-30 | False    |
 | 885/ade      | Brand in vuurwerkopslag                       | 50920       | 2026-09-05 | False    |
 | 885/adf      | Brand in vuurwerkopslag                       | 51320       | 2026-09-06 | False    |
@@ -97,6 +98,7 @@ Count: 201
 | 1034/bd      | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
 | 1034/bf      | Brand in nucleaire installatie                | 91950       | 2026-09-13 | False    |
 | 1034/de      | Brand in nucleaire installatie                | 72110       | 2026-10-28 | False    |
+| 1034/df      | Brand in nucleaire installatie                | 72010       | 2026-10-30 | False    |
 | 1034/dg      | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
 | 1034/fh      | Brand in nucleaire installatie                | 71460       | 2026-10-12 | False    |
 | 1034/abf     | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
@@ -124,6 +126,7 @@ Count: 201
 | 1034/cdfg    | Brand in nucleaire installatie                | 80010       | 2026-09-27 | False    |
 | 1034/acegh   | Brand in nucleaire installatie                | 80360       | 2026-10-28 | False    |
 | 1104         | Aanrijding trein & betonmixer                 | 14380       | 2026-10-19 | False    |
+| 1104/ad      | Aanrijding trein & betonmixer                 | 15780       | 2026-10-30 | False    |
 | 1104/ae      | Aanrijding trein & betonmixer                 | 21880       | 2026-08-31 | False    |
 | 1104/ce      | Aanrijding trein & betonmixer                 | 22080       | 2026-09-19 | False    |
 | 1104/abe     | Aanrijding trein & betonmixer                 | 31037       | 2026-10-04 | False    |
@@ -157,6 +160,7 @@ Count: 201
 | 1228/bcdfg   | Trein ontspoord na botsing met goederentrein  | 44112       | 2026-08-18 | False    |
 | 1228/bcdfh   | Trein ontspoord na botsing met goederentrein  | 56425       | 2026-08-26 | False    |
 | 1228/bdefg   | Trein ontspoord na botsing met goederentrein  | 34340       | 2026-08-04 | False    |
+| 1228/abcdfh  | Trein ontspoord na botsing met goederentrein  | 57425       | 2026-10-30 | False    |
 | 1228/bcdefg  | Trein ontspoord na botsing met goederentrein  | 46612       | 2026-08-04 | False    |
 | 1228/bcdefh  | Trein ontspoord na botsing met goederentrein  | 58925       | 2026-09-12 | False    |
 | 1228/bcdfgh  | Trein ontspoord na botsing met goederentrein  | 58425       | 2026-10-10 | False    |
