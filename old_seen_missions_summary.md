@@ -1,14 +1,13 @@
 # Old seen missions (older than 30 days)
 
-Count: 270
+Count: 268
 
 # Active old-seen missions
 
-Count: 204
+Count: 202
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
-| 36/ab        | Brandende goederenwagon (Groot)               | 8570        | 2026-10-24 | False    |
 | 59           | Brand in opslagloods                          | 13710       | 2026-10-13 | False    |
 | 100/abc      | Ammoniakalarm in opslagloods                  | 9820        | 2026-10-16 | False    |
 | 106/a        | Schaap in sloot                               | 900         | 2026-10-24 | False    |
@@ -184,7 +183,6 @@ Count: 204
 | 1229/acf     | Dieseltrein met gevaarlijke stoffen ontspoord | 39490       | 2026-09-08 | False    |
 | 1229/ade     | Dieseltrein met gevaarlijke stoffen ontspoord | 35290       | 2026-09-14 | False    |
 | 1229/adf     | Dieseltrein met gevaarlijke stoffen ontspoord | 39190       | 2026-10-05 | False    |
-| 1229/aef     | Dieseltrein met gevaarlijke stoffen ontspoord | 39290       | 2026-09-20 | False    |
 | 1229/bcd     | Dieseltrein met gevaarlijke stoffen ontspoord | 47050       | 2026-08-21 | False    |
 | 1229/bcg     | Dieseltrein met gevaarlijke stoffen ontspoord | 58175       | 2026-08-16 | False    |
 | 1229/bdf     | Dieseltrein met gevaarlijke stoffen ontspoord | 51675       | 2026-07-30 | False    |

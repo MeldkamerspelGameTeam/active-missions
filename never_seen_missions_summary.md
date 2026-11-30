@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1242
+Count: 1238
 
 # Active never-seen missions
 
-Count: 1099
+Count: 1095
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -36,7 +36,6 @@ Count: 1099
 | 429-0/a        | Brand in bouwmarkt (Grip 2)                        | 22187       | never     | False    |
 | 429-0/b        | Brand in bouwmarkt (Grip 2)                        | 17950       | never     | False    |
 | 429-0/ab       | Brand in bouwmarkt (Grip 2)                        | 23187       | never     | False    |
-| 479            | Liftopsluiting op station                          | 910         | never     | False    |
 | 484            | Vat met gevaarlijke stoffen omgevallen             | 3880        | never     | False    |
 | 485            | Vat met gevaarlijke stoffen omgevallen             | 6660        | never     | False    |
 | 497/a          | Personenauto te water                              | 5650        | never     | False    |
@@ -927,7 +926,6 @@ Count: 1099
 | 1228/abefg     | Trein ontspoord na botsing met goederentrein       | 33340       | never     | False    |
 | 1228/abefh     | Trein ontspoord na botsing met goederentrein       | 43190       | never     | False    |
 | 1228/abegh     | Trein ontspoord na botsing met goederentrein       | 42790       | never     | False    |
-| 1228/abfgh     | Trein ontspoord na botsing met goederentrein       | 42790       | never     | False    |
 | 1228/acdef     | Trein ontspoord na botsing met goederentrein       | 44612       | never     | False    |
 | 1228/acdeg     | Trein ontspoord na botsing met goederentrein       | 44112       | never     | False    |
 | 1228/acdeh     | Trein ontspoord na botsing met goederentrein       | 56425       | never     | False    |
@@ -1003,13 +1001,11 @@ Count: 1099
 | 1229/adfg      | Dieseltrein met gevaarlijke stoffen ontspoord      | 49790       | never     | False    |
 | 1229/aefg      | Dieseltrein met gevaarlijke stoffen ontspoord      | 49890       | never     | False    |
 | 1229/befg      | Dieseltrein met gevaarlijke stoffen ontspoord      | 65050       | never     | False    |
-| 1229/abdfg     | Dieseltrein met gevaarlijke stoffen ontspoord      | 65925       | never     | False    |
 | 1233/d         | Brand in tram (Grip 1)                             | 18330       | never     | False    |
 | 1233/cd        | Brand in tram (Grip 1)                             | 23480       | never     | False    |
 | 1233/abd       | Brand in tram (Grip 1)                             | 27600       | never     | False    |
 | 1233/acd       | Brand in tram (Grip 1)                             | 33037       | never     | False    |
 | 1233/bcd       | Brand in tram (Grip 1)                             | 24280       | never     | False    |
-| 1233/abcd      | Brand in tram (Grip 1)                             | 34037       | never     | False    |
 | 1241/b         | Brand in diervoerfabriek (Grip 1)                  | 11170       | never     | False    |
 | 1241/ab        | Brand in diervoerfabriek (Grip 1)                  | 16462       | never     | False    |
 | 1245/d         | Rietkapbrand (Grip 1)                              | 17070       | never     | False    |
