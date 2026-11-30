@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1241
+Count: 1242
 
 # Active never-seen missions
 
-Count: 1098
+Count: 1099
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -36,6 +36,7 @@ Count: 1098
 | 429-0/a        | Brand in bouwmarkt (Grip 2)                        | 22187       | never     | False    |
 | 429-0/b        | Brand in bouwmarkt (Grip 2)                        | 17950       | never     | False    |
 | 429-0/ab       | Brand in bouwmarkt (Grip 2)                        | 23187       | never     | False    |
+| 479            | Liftopsluiting op station                          | 910         | never     | False    |
 | 484            | Vat met gevaarlijke stoffen omgevallen             | 3880        | never     | False    |
 | 485            | Vat met gevaarlijke stoffen omgevallen             | 6660        | never     | False    |
 | 497/a          | Personenauto te water                              | 5650        | never     | False    |
