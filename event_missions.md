@@ -407,7 +407,7 @@ Count: 10
 | 856    | Persoon uitgegleden over natte bladeren                            | None        | 2026-11-30 | False    |
 | 857    | Verkeersongeval door gevallen bladeren                             | 2600        | 2026-11-30 | False    |
 | 858    | Persoon gevallen in een hoop bladeren                              | None        | 2026-11-30 | False    |
-| 859    | Op hol geslagen bladblazer                                         | 500         | 2026-11-30 | False    |
+| 859    | Op hol geslagen bladblazer                                         | 500         | 2026-12-01 | False    |
 | 860    | Afvoerput verstopt met bladeren                                    | 500         | 2026-11-30 | False    |
 | 861    | Onderkoeling na zwemmen in koud water                              | None        | 2026-11-30 | False    |
 | 862    | Ongeluk op mistige weg                                             | 1580        | 2026-11-30 | False    |
@@ -450,11 +450,11 @@ Count: 10
 | ------ | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
 | 160    | Brandende cadeautjes                                               | 500         | 2026-11-30 | False    |
 | 161    | Sinterklaas van dak gegleden                                       | None        | 2026-11-30 | False    |
-| 162    | Pepernoot op hoofd                                                 | None        | 2026-11-30 | False    |
+| 162    | Pepernoot op hoofd                                                 | None        | 2026-12-01 | False    |
 | 163    | Piet bestolen                                                      | 500         | 2026-11-30 | False    |
 | 164    | Kind geschrokken                                                   | None        | 2026-11-30 | False    |
-| 165    | Piet klem in schoorsteen                                           | 670         | 2026-11-30 | False    |
+| 165    | Piet klem in schoorsteen                                           | 670         | 2026-12-01 | False    |
 | 166    | Toezicht manifestatie pietendiscussie                              | 29430       | 2026-11-29 | False    |
 | 167    | Schoenen dief                                                      | 500         | 2026-11-30 | False    |
-| 168    | Verstikking in pepernoot                                           | 500         | 2026-11-30 | False    |
+| 168    | Verstikking in pepernoot                                           | 500         | 2026-12-01 | False    |
 | 253    | Grote boek van Sinterklaas aangespoeld                             | 1570        | 2026-11-30 | False    |
