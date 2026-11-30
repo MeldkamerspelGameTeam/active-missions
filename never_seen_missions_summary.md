@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1243
+Count: 1241
 
 # Active never-seen missions
 
-Count: 1100
+Count: 1098
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -1015,7 +1015,6 @@ Count: 1100
 | 1245/ad        | Rietkapbrand (Grip 1)                              | 17870       | never     | False    |
 | 1245/bd        | Rietkapbrand (Grip 1)                              | 25025       | never     | False    |
 | 1245/cd        | Rietkapbrand (Grip 1)                              | 17470       | never     | False    |
-| 1245/abd       | Rietkapbrand (Grip 1)                              | 26025       | never     | False    |
 | 1245/acd       | Rietkapbrand (Grip 1)                              | 18270       | never     | False    |
 | 1245/bcd       | Rietkapbrand (Grip 1)                              | 25525       | never     | False    |
 | 1245/abcd      | Rietkapbrand (Grip 1)                              | 26525       | never     | False    |
@@ -1023,7 +1022,6 @@ Count: 1100
 | 1246/ad        | Rietkapbrand (Grip 2)                              | 21510       | never     | False    |
 | 1246/bd        | Rietkapbrand (Grip 2)                              | 29575       | never     | False    |
 | 1246/cd        | Rietkapbrand (Grip 2)                              | 21110       | never     | False    |
-| 1246/abd       | Rietkapbrand (Grip 2)                              | 30575       | never     | False    |
 | 1246/acd       | Rietkapbrand (Grip 2)                              | 21910       | never     | False    |
 | 1246/bcd       | Rietkapbrand (Grip 2)                              | 30075       | never     | False    |
 | 1246/abcd      | Rietkapbrand (Grip 2)                              | 31075       | never     | False    |

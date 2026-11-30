@@ -409,7 +409,7 @@ Count: 10
 | 858    | Persoon gevallen in een hoop bladeren                              | None        | 2026-11-30 | False    |
 | 859    | Op hol geslagen bladblazer                                         | 500         | 2026-11-30 | False    |
 | 860    | Afvoerput verstopt met bladeren                                    | 500         | 2026-11-30 | False    |
-| 861    | Onderkoeling na zwemmen in koud water                              | None        | 2026-11-29 | False    |
+| 861    | Onderkoeling na zwemmen in koud water                              | None        | 2026-11-30 | False    |
 | 862    | Ongeluk op mistige weg                                             | 1580        | 2026-11-30 | False    |
 | 863    | Ongeluk met overstekend hert                                       | 1750        | 2026-11-30 | False    |
 | 864    | Brandende hoop bladeren                                            | 670         | 2026-11-30 | False    |
@@ -457,4 +457,4 @@ Count: 10
 | 166    | Toezicht manifestatie pietendiscussie                              | 29430       | 2026-11-29 | False    |
 | 167    | Schoenen dief                                                      | 500         | 2026-11-30 | False    |
 | 168    | Verstikking in pepernoot                                           | 500         | 2026-11-30 | False    |
-| 253    | Grote boek van Sinterklaas aangespoeld                             | 1570        | 2026-11-29 | False    |
+| 253    | Grote boek van Sinterklaas aangespoeld                             | 1570        | 2026-11-30 | False    |
