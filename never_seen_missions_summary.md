@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1229
+Count: 1226
 
 # Active never-seen missions
 
-Count: 1086
+Count: 1083
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -48,7 +48,6 @@ Count: 1086
 | 841-0/a        | Aanrijding met zwaar letsel                        | 7140        | never     | False    |
 | 841-0/b        | Aanrijding met zwaar letsel                        | 7540        | never     | False    |
 | 841-0/ab       | Aanrijding met zwaar letsel                        | 7940        | never     | False    |
-| 885/g          | Brand in vuurwerkopslag                            | 49270       | never     | False    |
 | 885/ag         | Brand in vuurwerkopslag                            | 50070       | never     | False    |
 | 885/bg         | Brand in vuurwerkopslag                            | 65275       | never     | False    |
 | 885/cg         | Brand in vuurwerkopslag                            | 54470       | never     | False    |
@@ -769,7 +768,6 @@ Count: 1086
 | 1227/abde      | Brand in passagierstrein (Grip 1)                  | 40212       | never     | False    |
 | 1227/acde      | Brand in passagierstrein (Grip 1)                  | 30120       | never     | False    |
 | 1227/bcde      | Brand in passagierstrein (Grip 1)                  | 40337       | never     | False    |
-| 1227/abcde     | Brand in passagierstrein (Grip 1)                  | 41337       | never     | False    |
 | 1228/b         | Trein ontspoord na botsing met goederentrein       | 26940       | never     | False    |
 | 1228/e         | Trein ontspoord na botsing met goederentrein       | 28140       | never     | False    |
 | 1228/f         | Trein ontspoord na botsing met goederentrein       | 28140       | never     | False    |
@@ -912,7 +910,6 @@ Count: 1086
 | 1228/abcef     | Trein ontspoord na botsing met goederentrein       | 43362       | never     | False    |
 | 1228/abceg     | Trein ontspoord na botsing met goederentrein       | 42862       | never     | False    |
 | 1228/abceh     | Trein ontspoord na botsing met goederentrein       | 55175       | never     | False    |
-| 1228/abcfh     | Trein ontspoord na botsing met goederentrein       | 55175       | never     | False    |
 | 1228/abcgh     | Trein ontspoord na botsing met goederentrein       | 54675       | never     | False    |
 | 1228/abdef     | Trein ontspoord na botsing met goederentrein       | 33540       | never     | False    |
 | 1228/abdeg     | Trein ontspoord na botsing met goederentrein       | 33140       | never     | False    |
