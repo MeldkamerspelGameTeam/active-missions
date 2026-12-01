@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 269
+Count: 267
 
 # Active old-seen missions
 
-Count: 203
+Count: 201
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -95,7 +95,6 @@ Count: 203
 | 980          | Uit de hand gelopen manifestatie              | 45080       | 2026-09-17 | False    |
 | 1030/ad      | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
 | 1030/bc      | Brand bij papierrecyclaar                     | 64137       | 2026-10-31 | False    |
-| 1030/bcd     | Brand bij papierrecyclaar                     | 66137       | 2026-08-19 | False    |
 | 1034/ad      | Brand in nucleaire installatie                | 71610       | 2026-10-10 | False    |
 | 1034/ag      | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
 | 1034/bd      | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
@@ -104,7 +103,6 @@ Count: 203
 | 1034/de      | Brand in nucleaire installatie                | 72110       | 2026-10-28 | False    |
 | 1034/df      | Brand in nucleaire installatie                | 72010       | 2026-10-30 | False    |
 | 1034/dg      | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
-| 1034/fh      | Brand in nucleaire installatie                | 71460       | 2026-10-12 | False    |
 | 1034/abf     | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
 | 1034/acg     | Brand in nucleaire installatie                | 78210       | 2026-10-06 | False    |
 | 1034/ade     | Brand in nucleaire installatie                | 72910       | 2026-07-11 | False    |
