@@ -467,12 +467,12 @@ Count: 32
 
 | ID     | Name                                                               | Avg Credits | Last Seen  | Inactive |
 | ------ | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
-| 169    | Brandende kerstboom                                                | 500         | never      | False    |
+| 169    | Brandende kerstboom                                                | 500         | 2026-12-01 | False    |
 | 170    | Brandende kerstboom                                                | 500         | 2026-12-01 | False    |
 | 171    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-01 | False    |
-| 172    | Gevallen kerstman                                                  | None        | never      | False    |
+| 172    | Gevallen kerstman                                                  | None        | 2026-12-01 | False    |
 | 173    | Ruzie op de kerstmarkt                                             | 670         | never      | False    |
-| 174    | Diefstal op de kerstmarkt                                          | 670         | never      | False    |
+| 174    | Diefstal op de kerstmarkt                                          | 670         | 2026-12-01 | False    |
 | 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-01 | False    |
 | 176    | Gevallen schaatser                                                 | None        | never      | False    |
 | 177    | Gevallen persoon door gladheid                                     | None        | never      | False    |
@@ -480,22 +480,22 @@ Count: 32
 | 179    | Snijwond door gebroken kerstbal                                    | None        | never      | False    |
 | 371    | Verlaten slee langs waterkant                                      | 1510        | never      | False    |
 | 372    | Brandende kerststal                                                | 500         | 2026-12-01 | False    |
-| 373    | Brandwonden door gourmetstel                                       | None        | never      | False    |
-| 374    | Geluidsoverlast door kerstmuziek                                   | 500         | never      | False    |
+| 373    | Brandwonden door gourmetstel                                       | None        | 2026-12-01 | False    |
+| 374    | Geluidsoverlast door kerstmuziek                                   | 500         | 2026-12-01 | False    |
 | 375    | Persoon bekneld onder kerstpakketten                               | 1420        | never      | False    |
 | 542    | Verkeersongeval door gladheid                                      | 1010        | never      | False    |
-| 543    | Verkeersongeval door gladheid                                      | 1010        | never      | False    |
+| 543    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-01 | False    |
 | 544    | Gevallen persoon door gladheid                                     | None        | never      | False    |
-| 545    | Gevallen persoon door gladheid                                     | None        | never      | False    |
-| 546    | Donkere dagen offensief                                            | 670         | never      | False    |
+| 545    | Gevallen persoon door gladheid                                     | None        | 2026-12-01 | False    |
+| 546    | Donkere dagen offensief                                            | 670         | 2026-12-01 | False    |
 | 547    | Donkere dagen offensief                                            | 670         | never      | False    |
-| 997    | Kerstdecoratie in brand                                            | 670         | never      | False    |
-| 998    | De slee van de kerstman blokkeert de weg                           | 670         | never      | False    |
+| 997    | Kerstdecoratie in brand                                            | 670         | 2026-12-01 | False    |
+| 998    | De slee van de kerstman blokkeert de weg                           | 670         | 2026-12-01 | False    |
 | 999    | Kerstboom gestolen                                                 | 840         | 2026-12-01 | False    |
 | 1000   | Kerstcadeau's gestolen in winkelcentrum                            | 670         | never      | False    |
-| 1072   | Kerstman vast in schoorsteen                                       | 1250        | never      | False    |
+| 1072   | Kerstman vast in schoorsteen                                       | 1250        | 2026-12-01 | False    |
 | 1073   | Kerstdecoratie op de weg                                           | 500         | 2026-12-01 | False    |
-| 1105   | Gevecht om de lelijkste kersttrui                                  | 1800        | never      | False    |
-| 1183   | Peperkoekhuis in brand                                             | 3050        | never      | False    |
-| 1184   | Voetganger aangereden door rendier                                 | 1250        | never      | False    |
+| 1105   | Gevecht om de lelijkste kersttrui                                  | 1800        | 2026-12-01 | False    |
+| 1183   | Peperkoekhuis in brand                                             | 3050        | 2026-12-01 | False    |
+| 1184   | Voetganger aangereden door rendier                                 | 1250        | 2026-12-01 | False    |
 | 1185   | Protesterende elven                                                | 5640        | never      | False    |
