@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1237
+Count: 1235
 
 # Active never-seen missions
 
-Count: 1094
+Count: 1092
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -12,7 +12,6 @@ Count: 1094
 | 41             | Brand in kantoorpand                               | 22380       | never     | False    |
 | 43             | Kettingbotsing                                     | 12030       | never     | False    |
 | 125            | Vermist persoon                                    | 3500        | never     | False    |
-| 173            | Ruzie op de kerstmarkt                             | 670         | never     | False    |
 | 176            | Gevallen schaatser                                 | None        | never     | False    |
 | 177            | Gevallen persoon door gladheid                     | None        | never     | False    |
 | 178            | Donkere dagen offensief                            | 670         | never     | False    |
@@ -26,7 +25,6 @@ Count: 1094
 | 346            | Brand in opslagloods met gevaarlijke stoffen       | 65350       | never     | False    |
 | 349/ab         | Zwemmer vermist (Grip 1)                           | 8562        | never     | False    |
 | 371            | Verlaten slee langs waterkant                      | 1510        | never     | False    |
-| 375            | Persoon bekneld onder kerstpakketten               | 1420        | never     | False    |
 | 394/c          | Brand bij afvalverwerker (Grip 1)                  | 9310        | never     | False    |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                  | 13387       | never     | False    |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                  | 12310       | never     | False    |

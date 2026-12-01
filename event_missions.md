@@ -471,7 +471,7 @@ Count: 32
 | 170    | Brandende kerstboom                                                | 500         | 2026-12-01 | False    |
 | 171    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-01 | False    |
 | 172    | Gevallen kerstman                                                  | None        | 2026-12-01 | False    |
-| 173    | Ruzie op de kerstmarkt                                             | 670         | never      | False    |
+| 173    | Ruzie op de kerstmarkt                                             | 670         | 2026-12-01 | False    |
 | 174    | Diefstal op de kerstmarkt                                          | 670         | 2026-12-01 | False    |
 | 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-01 | False    |
 | 176    | Gevallen schaatser                                                 | None        | never      | False    |
@@ -482,7 +482,7 @@ Count: 32
 | 372    | Brandende kerststal                                                | 500         | 2026-12-01 | False    |
 | 373    | Brandwonden door gourmetstel                                       | None        | 2026-12-01 | False    |
 | 374    | Geluidsoverlast door kerstmuziek                                   | 500         | 2026-12-01 | False    |
-| 375    | Persoon bekneld onder kerstpakketten                               | 1420        | never      | False    |
+| 375    | Persoon bekneld onder kerstpakketten                               | 1420        | 2026-12-01 | False    |
 | 542    | Verkeersongeval door gladheid                                      | 1010        | never      | False    |
 | 543    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-01 | False    |
 | 544    | Gevallen persoon door gladheid                                     | None        | never      | False    |
