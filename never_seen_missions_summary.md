@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1227
+Count: 1226
 
 # Active never-seen missions
 
-Count: 1084
+Count: 1083
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -255,7 +255,6 @@ Count: 1084
 | 942-1/b        | Schoolbus te water                                 | 12820       | never     | False    |
 | 942-1/ab       | Schoolbus te water                                 | 13120       | never     | False    |
 | 993            | Straat afzetten voor politie                       | 840         | never     | False    |
-| 1000           | Kerstcadeau's gestolen in winkelcentrum            | 670         | never     | False    |
 | 1016/b         | Aanvaring veerpont                                 | 15630       | never     | False    |
 | 1016/ab        | Aanvaring veerpont                                 | 16430       | never     | False    |
 | 1017           | Redding overboord geslagen slachtoffers            | 1230        | never     | False    |
