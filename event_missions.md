@@ -498,4 +498,4 @@ Count: 32
 | 1105   | Gevecht om de lelijkste kersttrui                                  | 1800        | 2026-12-01 | False    |
 | 1183   | Peperkoekhuis in brand                                             | 3050        | 2026-12-01 | False    |
 | 1184   | Voetganger aangereden door rendier                                 | 1250        | 2026-12-01 | False    |
-| 1185   | Protesterende elven                                                | 5640        | never      | False    |
+| 1185   | Protesterende elven                                                | 5640        | 2026-12-01 | False    |
