@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1230
+Count: 1229
 
 # Active never-seen missions
 
-Count: 1087
+Count: 1086
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -21,7 +21,6 @@ Count: 1087
 | 346            | Brand in opslagloods met gevaarlijke stoffen       | 65350       | never     | False    |
 | 349/ab         | Zwemmer vermist (Grip 1)                           | 8562        | never     | False    |
 | 394/c          | Brand bij afvalverwerker (Grip 1)                  | 9310        | never     | False    |
-| 394/ac         | Brand bij afvalverwerker (Grip 1)                  | 12387       | never     | False    |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                  | 13387       | never     | False    |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                  | 12310       | never     | False    |
 | 395/bc         | Brand bij afvalverwerker (Grip 3)                  | 13110       | never     | False    |
