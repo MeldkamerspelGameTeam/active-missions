@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1225
+Count: 1251
 
 # Active never-seen missions
 
-Count: 1082
+Count: 1108
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -12,6 +12,14 @@ Count: 1082
 | 41             | Brand in kantoorpand                               | 22380       | never     | False    |
 | 43             | Kettingbotsing                                     | 12030       | never     | False    |
 | 125            | Vermist persoon                                    | 3500        | never     | False    |
+| 169            | Brandende kerstboom                                | 500         | never     | False    |
+| 172            | Gevallen kerstman                                  | None        | never     | False    |
+| 173            | Ruzie op de kerstmarkt                             | 670         | never     | False    |
+| 174            | Diefstal op de kerstmarkt                          | 670         | never     | False    |
+| 176            | Gevallen schaatser                                 | None        | never     | False    |
+| 177            | Gevallen persoon door gladheid                     | None        | never     | False    |
+| 178            | Donkere dagen offensief                            | 670         | never     | False    |
+| 179            | Snijwond door gebroken kerstbal                    | None        | never     | False    |
 | 183/ab         | Paard in sloot                                     | 2100        | never     | False    |
 | 203            | Verkeersongeval met gevaarlijke stoffen (Klein)    | 2240        | never     | False    |
 | 209/b          | Aanvaring vrachtschip met vlet (Grip 3)            | 4230        | never     | False    |
@@ -20,6 +28,10 @@ Count: 1082
 | 210/ab         | Aanvaring vrachtschip met kajuitboot (Grip 3)      | 7100        | never     | False    |
 | 346            | Brand in opslagloods met gevaarlijke stoffen       | 65350       | never     | False    |
 | 349/ab         | Zwemmer vermist (Grip 1)                           | 8562        | never     | False    |
+| 371            | Verlaten slee langs waterkant                      | 1510        | never     | False    |
+| 373            | Brandwonden door gourmetstel                       | None        | never     | False    |
+| 374            | Geluidsoverlast door kerstmuziek                   | 500         | never     | False    |
+| 375            | Persoon bekneld onder kerstpakketten               | 1420        | never     | False    |
 | 394/c          | Brand bij afvalverwerker (Grip 1)                  | 9310        | never     | False    |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                  | 13387       | never     | False    |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                  | 12310       | never     | False    |
@@ -44,6 +56,12 @@ Count: 1082
 | 518/b          | Aanvaring vrachtschip met veerboot (Grip 4)        | 10100       | never     | False    |
 | 518/ab         | Aanvaring vrachtschip met veerboot (Grip 4)        | 13375       | never     | False    |
 | 519/b          | Aanvaring vrachtschip met passagiersschip (Grip 4) | 16430       | never     | False    |
+| 542            | Verkeersongeval door gladheid                      | 1010        | never     | False    |
+| 543            | Verkeersongeval door gladheid                      | 1010        | never     | False    |
+| 544            | Gevallen persoon door gladheid                     | None        | never     | False    |
+| 545            | Gevallen persoon door gladheid                     | None        | never     | False    |
+| 546            | Donkere dagen offensief                            | 670         | never     | False    |
+| 547            | Donkere dagen offensief                            | 670         | never     | False    |
 | 841-0          | Aanrijding met zwaar letsel                        | 6740        | never     | False    |
 | 841-0/a        | Aanrijding met zwaar letsel                        | 7140        | never     | False    |
 | 841-0/b        | Aanrijding met zwaar letsel                        | 7540        | never     | False    |
@@ -254,6 +272,9 @@ Count: 1082
 | 942-1/b        | Schoolbus te water                                 | 12820       | never     | False    |
 | 942-1/ab       | Schoolbus te water                                 | 13120       | never     | False    |
 | 993            | Straat afzetten voor politie                       | 840         | never     | False    |
+| 997            | Kerstdecoratie in brand                            | 670         | never     | False    |
+| 998            | De slee van de kerstman blokkeert de weg           | 670         | never     | False    |
+| 1000           | Kerstcadeau's gestolen in winkelcentrum            | 670         | never     | False    |
 | 1016/b         | Aanvaring veerpont                                 | 15630       | never     | False    |
 | 1016/ab        | Aanvaring veerpont                                 | 16430       | never     | False    |
 | 1017           | Redding overboord geslagen slachtoffers            | 1230        | never     | False    |
@@ -716,12 +737,17 @@ Count: 1082
 | 1034/acdefghi  | Brand in nucleaire installatie                     | 83560       | never     | False    |
 | 1034/bcdefghi  | Brand in nucleaire installatie                     | 107137      | never     | False    |
 | 1034/abcdefghi | Brand in nucleaire installatie                     | 108137      | never     | False    |
+| 1072           | Kerstman vast in schoorsteen                       | 1250        | never     | False    |
 | 1104/ac        | Aanrijding trein & betonmixer                      | 16180       | never     | False    |
 | 1104/be        | Aanrijding trein & betonmixer                      | 30037       | never     | False    |
 | 1104/ace       | Aanrijding trein & betonmixer                      | 22880       | never     | False    |
 | 1104/acde      | Aanrijding trein & betonmixer                      | 23480       | never     | False    |
+| 1105           | Gevecht om de lelijkste kersttrui                  | 1800        | never     | False    |
 | 1180/b         | Brand in snackbar (Grip 1)                         | 13800       | never     | False    |
 | 1180/ab        | Brand in snackbar (Grip 1)                         | 14600       | never     | False    |
+| 1183           | Peperkoekhuis in brand                             | 3050        | never     | False    |
+| 1184           | Voetganger aangereden door rendier                 | 1250        | never     | False    |
+| 1185           | Protesterende elven                                | 5640        | never     | False    |
 | 1202/d         | Brand in ziekenhuis (Grip 1)                       | 13180       | never     | False    |
 | 1202/ad        | Brand in ziekenhuis (Grip 1)                       | 18975       | never     | False    |
 | 1202/bd        | Brand in ziekenhuis (Grip 1)                       | 13980       | never     | False    |
