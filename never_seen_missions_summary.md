@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1226
+Count: 1225
 
 # Active never-seen missions
 
-Count: 1083
+Count: 1082
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -991,7 +991,6 @@ Count: 1083
 | 1229/adfg      | Dieseltrein met gevaarlijke stoffen ontspoord      | 49790       | never     | False    |
 | 1229/aefg      | Dieseltrein met gevaarlijke stoffen ontspoord      | 49890       | never     | False    |
 | 1229/befg      | Dieseltrein met gevaarlijke stoffen ontspoord      | 65050       | never     | False    |
-| 1233/d         | Brand in tram (Grip 1)                             | 18330       | never     | False    |
 | 1233/cd        | Brand in tram (Grip 1)                             | 23480       | never     | False    |
 | 1233/acd       | Brand in tram (Grip 1)                             | 33037       | never     | False    |
 | 1233/bcd       | Brand in tram (Grip 1)                             | 24280       | never     | False    |
