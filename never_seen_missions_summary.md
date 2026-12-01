@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1226
+Count: 1225
 
 # Active never-seen missions
 
-Count: 1083
+Count: 1082
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -25,7 +25,6 @@ Count: 1083
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                  | 13387       | never     | False    |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                  | 12310       | never     | False    |
 | 395/bc         | Brand bij afvalverwerker (Grip 3)                  | 13110       | never     | False    |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                  | 17137       | never     | False    |
 | 428-0          | Brand in bouwmarkt (Grip 1)                        | 11050       | never     | False    |
 | 428-0/a        | Brand in bouwmarkt (Grip 1)                        | 14562       | never     | False    |
 | 428-0/b        | Brand in bouwmarkt (Grip 1)                        | 11850       | never     | False    |
