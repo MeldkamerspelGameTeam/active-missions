@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1225
+Count: 1223
 
 # Active never-seen missions
 
-Count: 1082
+Count: 1080
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -83,7 +83,6 @@ Count: 1082
 | 885/def        | Brand in vuurwerkopslag                            | 51320       | never     | False    |
 | 885/deg        | Brand in vuurwerkopslag                            | 50720       | never     | False    |
 | 885/dfg        | Brand in vuurwerkopslag                            | 51120       | never     | False    |
-| 885/efg        | Brand in vuurwerkopslag                            | 51270       | never     | False    |
 | 885/abcd       | Brand in vuurwerkopslag                            | 72837       | never     | False    |
 | 885/abce       | Brand in vuurwerkopslag                            | 73025       | never     | False    |
 | 885/abcf       | Brand in vuurwerkopslag                            | 73525       | never     | False    |
@@ -259,7 +258,6 @@ Count: 1082
 | 1017           | Redding overboord geslagen slachtoffers            | 1230        | never     | False    |
 | 1030/ae        | Brand bij papierrecyclaar                          | 41560       | never     | False    |
 | 1030/be        | Brand bij papierrecyclaar                          | 54637       | never     | False    |
-| 1030/ce        | Brand bij papierrecyclaar                          | 48960       | never     | False    |
 | 1030/de        | Brand bij papierrecyclaar                          | 42360       | never     | False    |
 | 1030/abc       | Brand bij papierrecyclaar                          | 65137       | never     | False    |
 | 1030/abe       | Brand bij papierrecyclaar                          | 55637       | never     | False    |
