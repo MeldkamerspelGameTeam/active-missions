@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1235
+Count: 1229
 
 # Active never-seen missions
 
-Count: 1092
+Count: 1086
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -12,10 +12,6 @@ Count: 1092
 | 41             | Brand in kantoorpand                               | 22380       | never     | False    |
 | 43             | Kettingbotsing                                     | 12030       | never     | False    |
 | 125            | Vermist persoon                                    | 3500        | never     | False    |
-| 176            | Gevallen schaatser                                 | None        | never     | False    |
-| 177            | Gevallen persoon door gladheid                     | None        | never     | False    |
-| 178            | Donkere dagen offensief                            | 670         | never     | False    |
-| 179            | Snijwond door gebroken kerstbal                    | None        | never     | False    |
 | 183/ab         | Paard in sloot                                     | 2100        | never     | False    |
 | 203            | Verkeersongeval met gevaarlijke stoffen (Klein)    | 2240        | never     | False    |
 | 209/b          | Aanvaring vrachtschip met vlet (Grip 3)            | 4230        | never     | False    |
@@ -49,8 +45,6 @@ Count: 1092
 | 518/b          | Aanvaring vrachtschip met veerboot (Grip 4)        | 10100       | never     | False    |
 | 518/ab         | Aanvaring vrachtschip met veerboot (Grip 4)        | 13375       | never     | False    |
 | 519/b          | Aanvaring vrachtschip met passagiersschip (Grip 4) | 16430       | never     | False    |
-| 542            | Verkeersongeval door gladheid                      | 1010        | never     | False    |
-| 544            | Gevallen persoon door gladheid                     | None        | never     | False    |
 | 547            | Donkere dagen offensief                            | 670         | never     | False    |
 | 841-0          | Aanrijding met zwaar letsel                        | 6740        | never     | False    |
 | 841-0/a        | Aanrijding met zwaar letsel                        | 7140        | never     | False    |

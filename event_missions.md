@@ -474,18 +474,18 @@ Count: 32
 | 173    | Ruzie op de kerstmarkt                                             | 670         | 2026-12-01 | False    |
 | 174    | Diefstal op de kerstmarkt                                          | 670         | 2026-12-01 | False    |
 | 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-01 | False    |
-| 176    | Gevallen schaatser                                                 | None        | never      | False    |
-| 177    | Gevallen persoon door gladheid                                     | None        | never      | False    |
-| 178    | Donkere dagen offensief                                            | 670         | never      | False    |
-| 179    | Snijwond door gebroken kerstbal                                    | None        | never      | False    |
+| 176    | Gevallen schaatser                                                 | None        | 2026-12-01 | False    |
+| 177    | Gevallen persoon door gladheid                                     | None        | 2026-12-01 | False    |
+| 178    | Donkere dagen offensief                                            | 670         | 2026-12-01 | False    |
+| 179    | Snijwond door gebroken kerstbal                                    | None        | 2026-12-01 | False    |
 | 371    | Verlaten slee langs waterkant                                      | 1510        | never      | False    |
 | 372    | Brandende kerststal                                                | 500         | 2026-12-01 | False    |
 | 373    | Brandwonden door gourmetstel                                       | None        | 2026-12-01 | False    |
 | 374    | Geluidsoverlast door kerstmuziek                                   | 500         | 2026-12-01 | False    |
 | 375    | Persoon bekneld onder kerstpakketten                               | 1420        | 2026-12-01 | False    |
-| 542    | Verkeersongeval door gladheid                                      | 1010        | never      | False    |
+| 542    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-01 | False    |
 | 543    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-01 | False    |
-| 544    | Gevallen persoon door gladheid                                     | None        | never      | False    |
+| 544    | Gevallen persoon door gladheid                                     | None        | 2026-12-01 | False    |
 | 545    | Gevallen persoon door gladheid                                     | None        | 2026-12-01 | False    |
 | 546    | Donkere dagen offensief                                            | 670         | 2026-12-01 | False    |
 | 547    | Donkere dagen offensief                                            | 670         | never      | False    |
