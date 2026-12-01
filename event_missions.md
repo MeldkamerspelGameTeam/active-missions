@@ -488,7 +488,7 @@ Count: 32
 | 544    | Gevallen persoon door gladheid                                     | None        | 2026-12-01 | False    |
 | 545    | Gevallen persoon door gladheid                                     | None        | 2026-12-01 | False    |
 | 546    | Donkere dagen offensief                                            | 670         | 2026-12-01 | False    |
-| 547    | Donkere dagen offensief                                            | 670         | never      | False    |
+| 547    | Donkere dagen offensief                                            | 670         | 2026-12-01 | False    |
 | 997    | Kerstdecoratie in brand                                            | 670         | 2026-12-01 | False    |
 | 998    | De slee van de kerstman blokkeert de weg                           | 670         | 2026-12-01 | False    |
 | 999    | Kerstboom gestolen                                                 | 840         | 2026-12-01 | False    |
