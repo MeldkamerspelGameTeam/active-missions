@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1214
+Count: 1213
 
 # Active never-seen missions
 
-Count: 1071
+Count: 1070
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -22,7 +22,6 @@ Count: 1071
 | 349/ab         | Zwemmer vermist (Grip 1)                           | 8562        | never     | False    |
 | 371            | Verlaten slee langs waterkant                      | 1510        | never     | False    |
 | 394/c          | Brand bij afvalverwerker (Grip 1)                  | 9310        | never     | False    |
-| 395/c          | Brand bij afvalverwerker (Grip 3)                  | 12310       | never     | False    |
 | 395/bc         | Brand bij afvalverwerker (Grip 3)                  | 13110       | never     | False    |
 | 428-0          | Brand in bouwmarkt (Grip 1)                        | 11050       | never     | False    |
 | 428-0/a        | Brand in bouwmarkt (Grip 1)                        | 14562       | never     | False    |
