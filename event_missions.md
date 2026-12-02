@@ -478,7 +478,7 @@ Count: 32
 | 177    | Gevallen persoon door gladheid                                     | None        | 2026-12-02 | False    |
 | 178    | Donkere dagen offensief                                            | 670         | 2026-12-02 | False    |
 | 179    | Snijwond door gebroken kerstbal                                    | None        | 2026-12-02 | False    |
-| 371    | Verlaten slee langs waterkant                                      | 1510        | never      | False    |
+| 371    | Verlaten slee langs waterkant                                      | 1510        | 2026-12-02 | False    |
 | 372    | Brandende kerststal                                                | 500         | 2026-12-02 | False    |
 | 373    | Brandwonden door gourmetstel                                       | None        | 2026-12-02 | False    |
 | 374    | Geluidsoverlast door kerstmuziek                                   | 500         | 2026-12-02 | False    |
