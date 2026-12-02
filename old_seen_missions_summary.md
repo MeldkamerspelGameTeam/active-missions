@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 267
+Count: 270
 
 # Active old-seen missions
 
-Count: 201
+Count: 204
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -24,6 +24,7 @@ Count: 201
 | 518          | Aanvaring vrachtschip met veerboot (Grip 4)   | 9200        | 2026-10-26 | False    |
 | 518/a        | Aanvaring vrachtschip met veerboot (Grip 4)   | 12250       | 2026-10-22 | False    |
 | 591          | Uitslaande brand in veestal                   | 10775       | 2026-09-24 | False    |
+| 787/abc      | Persoon bekneld in gierput                    | 7110        | 2026-11-01 | False    |
 | 885/ad       | Brand in vuurwerkopslag                       | 50120       | 2026-10-31 | False    |
 | 885/ae       | Brand in vuurwerkopslag                       | 50270       | 2026-10-06 | False    |
 | 885/bc       | Brand in vuurwerkopslag                       | 71025       | 2026-10-21 | False    |
@@ -57,6 +58,7 @@ Count: 201
 | 901/cef      | Trein ontspoord                               | 37337       | 2026-08-28 | False    |
 | 901/abce     | Trein ontspoord                               | 37087       | 2026-09-22 | False    |
 | 901/abde     | Trein ontspoord                               | 28520       | 2026-10-26 | False    |
+| 901/abdf     | Trein ontspoord                               | 29320       | 2026-11-01 | False    |
 | 901/abef     | Trein ontspoord                               | 28520       | 2026-09-27 | False    |
 | 901/acde     | Trein ontspoord                               | 38337       | 2026-09-20 | False    |
 | 901/acef     | Trein ontspoord                               | 38337       | 2026-09-11 | False    |
@@ -151,7 +153,6 @@ Count: 201
 | 1228/cdf     | Trein ontspoord na botsing met goederentrein  | 41112       | 2026-07-30 | False    |
 | 1228/cfh     | Trein ontspoord na botsing met goederentrein  | 53175       | 2026-09-08 | False    |
 | 1228/acfg    | Trein ontspoord na botsing met goederentrein  | 41862       | 2026-10-28 | False    |
-| 1228/bdef    | Trein ontspoord na botsing met goederentrein  | 32740       | 2026-10-12 | False    |
 | 1228/bdfg    | Trein ontspoord na botsing met goederentrein  | 32340       | 2026-10-21 | False    |
 | 1228/befg    | Trein ontspoord na botsing met goederentrein  | 32540       | 2026-08-06 | False    |
 | 1228/cdfg    | Trein ontspoord na botsing met goederentrein  | 43112       | 2026-09-24 | False    |
@@ -161,6 +162,7 @@ Count: 201
 | 1228/bcdfg   | Trein ontspoord na botsing met goederentrein  | 44112       | 2026-08-18 | False    |
 | 1228/bcdfh   | Trein ontspoord na botsing met goederentrein  | 56425       | 2026-08-26 | False    |
 | 1228/bdefg   | Trein ontspoord na botsing met goederentrein  | 34340       | 2026-08-04 | False    |
+| 1228/cdfgh   | Trein ontspoord na botsing met goederentrein  | 57425       | 2026-11-01 | False    |
 | 1228/abcdfh  | Trein ontspoord na botsing met goederentrein  | 57425       | 2026-10-30 | False    |
 | 1228/bcdefg  | Trein ontspoord na botsing met goederentrein  | 46612       | 2026-08-04 | False    |
 | 1228/bcdefh  | Trein ontspoord na botsing met goederentrein  | 58925       | 2026-09-12 | False    |
@@ -201,6 +203,7 @@ Count: 201
 | 1229/abeg    | Dieseltrein met gevaarlijke stoffen ontspoord | 58925       | 2026-09-07 | False    |
 | 1229/acdg    | Dieseltrein met gevaarlijke stoffen ontspoord | 46090       | 2026-08-27 | False    |
 | 1229/acef    | Dieseltrein met gevaarlijke stoffen ontspoord | 41290       | 2026-10-19 | False    |
+| 1229/aceg    | Dieseltrein met gevaarlijke stoffen ontspoord | 46190       | 2026-11-01 | False    |
 | 1229/acfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 50090       | 2026-09-29 | False    |
 | 1229/adef    | Dieseltrein met gevaarlijke stoffen ontspoord | 40990       | 2026-08-24 | False    |
 | 1229/bdef    | Dieseltrein met gevaarlijke stoffen ontspoord | 53925       | 2026-10-26 | False    |
