@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 268
+Count: 266
 
 # Active old-seen missions
 
-Count: 202
+Count: 200
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -179,7 +179,6 @@ Count: 202
 | 1229/df      | Dieseltrein met gevaarlijke stoffen ontspoord | 38390       | 2026-08-16 | False    |
 | 1229/ef      | Dieseltrein met gevaarlijke stoffen ontspoord | 38490       | 2026-10-28 | False    |
 | 1229/abd     | Dieseltrein met gevaarlijke stoffen ontspoord | 45550       | 2026-09-14 | False    |
-| 1229/abe     | Dieseltrein met gevaarlijke stoffen ontspoord | 45675       | 2026-07-29 | False    |
 | 1229/abg     | Dieseltrein met gevaarlijke stoffen ontspoord | 56675       | 2026-10-13 | False    |
 | 1229/acd     | Dieseltrein met gevaarlijke stoffen ontspoord | 35490       | 2026-08-23 | False    |
 | 1229/acf     | Dieseltrein met gevaarlijke stoffen ontspoord | 39490       | 2026-09-08 | False    |
@@ -189,7 +188,6 @@ Count: 202
 | 1229/bcg     | Dieseltrein met gevaarlijke stoffen ontspoord | 58175       | 2026-08-16 | False    |
 | 1229/bef     | Dieseltrein met gevaarlijke stoffen ontspoord | 51800       | 2026-10-21 | False    |
 | 1229/bfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 62800       | 2026-10-02 | False    |
-| 1229/cde     | Dieseltrein met gevaarlijke stoffen ontspoord | 36490       | 2026-10-02 | False    |
 | 1229/cdf     | Dieseltrein met gevaarlijke stoffen ontspoord | 40390       | 2026-10-31 | False    |
 | 1229/cef     | Dieseltrein met gevaarlijke stoffen ontspoord | 40490       | 2026-08-18 | False    |
 | 1229/ceg     | Dieseltrein met gevaarlijke stoffen ontspoord | 45390       | 2026-09-22 | False    |
