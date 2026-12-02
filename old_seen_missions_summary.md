@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 266
+Count: 265
 
 # Active old-seen missions
 
-Count: 200
+Count: 199
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -204,7 +204,6 @@ Count: 200
 | 1229/adef    | Dieseltrein met gevaarlijke stoffen ontspoord | 40990       | 2026-08-24 | False    |
 | 1229/bdef    | Dieseltrein met gevaarlijke stoffen ontspoord | 53925       | 2026-10-26 | False    |
 | 1229/cefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
-| 1229/defg    | Dieseltrein met gevaarlijke stoffen ontspoord | 50790       | 2026-10-15 | False    |
 | 1229/abdeg   | Dieseltrein met gevaarlijke stoffen ontspoord | 61050       | 2026-10-02 | False    |
 | 1229/cdefg   | Dieseltrein met gevaarlijke stoffen ontspoord | 52790       | 2026-10-26 | False    |
 | 1259/ab      | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
