@@ -410,10 +410,10 @@ Count: 10
 | 859    | Op hol geslagen bladblazer                                         | 500         | 2026-12-02 | False    |
 | 860    | Afvoerput verstopt met bladeren                                    | 500         | 2026-12-02 | False    |
 | 861    | Onderkoeling na zwemmen in koud water                              | None        | 2026-12-01 | False    |
-| 862    | Ongeluk op mistige weg                                             | 1580        | 2026-12-01 | False    |
-| 863    | Ongeluk met overstekend hert                                       | 1750        | 2026-12-01 | False    |
+| 862    | Ongeluk op mistige weg                                             | 1580        | 2026-12-02 | False    |
+| 863    | Ongeluk met overstekend hert                                       | 1750        | 2026-12-02 | False    |
 | 864    | Brandende hoop bladeren                                            | 670         | 2026-12-02 | False    |
-| 865    | Bladeren op spoor                                                  | 1080        | 2026-12-01 | False    |
+| 865    | Bladeren op spoor                                                  | 1080        | 2026-12-02 | False    |
 
 ## Start: 2026-10-16T09:00:00Z | End: 2026-11-01T23:59:59+01:00 | Count: 16
 
@@ -471,12 +471,12 @@ Count: 32
 | 170    | Brandende kerstboom                                                | 500         | 2026-12-01 | False    |
 | 171    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-01 | False    |
 | 172    | Gevallen kerstman                                                  | None        | 2026-12-01 | False    |
-| 173    | Ruzie op de kerstmarkt                                             | 670         | 2026-12-01 | False    |
+| 173    | Ruzie op de kerstmarkt                                             | 670         | 2026-12-02 | False    |
 | 174    | Diefstal op de kerstmarkt                                          | 670         | 2026-12-01 | False    |
 | 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-02 | False    |
 | 176    | Gevallen schaatser                                                 | None        | 2026-12-01 | False    |
 | 177    | Gevallen persoon door gladheid                                     | None        | 2026-12-01 | False    |
-| 178    | Donkere dagen offensief                                            | 670         | 2026-12-01 | False    |
+| 178    | Donkere dagen offensief                                            | 670         | 2026-12-02 | False    |
 | 179    | Snijwond door gebroken kerstbal                                    | None        | 2026-12-01 | False    |
 | 371    | Verlaten slee langs waterkant                                      | 1510        | never      | False    |
 | 372    | Brandende kerststal                                                | 500         | 2026-12-02 | False    |
@@ -489,7 +489,7 @@ Count: 32
 | 545    | Gevallen persoon door gladheid                                     | None        | 2026-12-01 | False    |
 | 546    | Donkere dagen offensief                                            | 670         | 2026-12-02 | False    |
 | 547    | Donkere dagen offensief                                            | 670         | 2026-12-01 | False    |
-| 997    | Kerstdecoratie in brand                                            | 670         | 2026-12-01 | False    |
+| 997    | Kerstdecoratie in brand                                            | 670         | 2026-12-02 | False    |
 | 998    | De slee van de kerstman blokkeert de weg                           | 670         | 2026-12-01 | False    |
 | 999    | Kerstboom gestolen                                                 | 840         | 2026-12-02 | False    |
 | 1000   | Kerstcadeau's gestolen in winkelcentrum                            | 670         | 2026-12-02 | False    |
@@ -498,4 +498,4 @@ Count: 32
 | 1105   | Gevecht om de lelijkste kersttrui                                  | 1800        | 2026-12-01 | False    |
 | 1183   | Peperkoekhuis in brand                                             | 3050        | 2026-12-02 | False    |
 | 1184   | Voetganger aangereden door rendier                                 | 1250        | 2026-12-01 | False    |
-| 1185   | Protesterende elven                                                | 5640        | 2026-12-01 | False    |
+| 1185   | Protesterende elven                                                | 5640        | 2026-12-02 | False    |
