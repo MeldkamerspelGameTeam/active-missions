@@ -1,10 +1,10 @@
 # Event missions grouped by date window
 
-Event missions: 277
+Event missions: 239
 
-Active: 52 | Inactive: 225
+Active: 52 | Inactive: 187
 
-Date window groups: 24
+Date window groups: 23
 
 
 ## Start: 2024-07-26T09:00:00Z | End: 2024-08-11T23:59:59Z | Count: 7
@@ -44,53 +44,6 @@ Count: 2
 | ------ | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
 | 1096   | Waterredding vereist bij zeilevenement                             | 1230        | never      | True     |
 | 1097   | Boze toeschouwer bij sportzwembad                                  | 670         | never      | True     |
-
-## Start: 2025-12-26T10:00:00Z | End: 2026-01-01T23:59:59+01:00 | Count: 38
-
-# Missions
-
-Count: 38
-
-| ID     | Name                                                               | Avg Credits | Last Seen  | Inactive |
-| ------ | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
-| 525    | Auto in brand door vuurwerk                                        | 500         | never      | True     |
-| 526    | Auto in brand door vuurwerk                                        | 500         | never      | True     |
-| 527    | Afval in brand door vuurwerk                                       | 500         | never      | True     |
-| 528    | Afval in brand door vuurwerk                                       | 500         | never      | True     |
-| 529    | Grasbrand door vuurwerk                                            | 670         | never      | True     |
-| 530    | Kelderbrand door vuurwerk                                          | 1180        | never      | True     |
-| 531    | Brandend bushokje door vuurwerk                                    | 670         | never      | True     |
-| 532    | Brand op balkon door vuurwerk                                      | 1010        | never      | True     |
-| 533    | Brandende papiercontainer door vuurwerk                            | 500         | never      | True     |
-| 534    | Brandende heg door vuurwerk                                        | 500         | never      | True     |
-| 535    | Brandende heg door vuurwerk                                        | 500         | never      | True     |
-| 536    | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | never      | True     |
-| 537    | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | never      | True     |
-| 538    | Rieten kap woning in brand door vuurwerk                           | 3100        | never      | True     |
-| 538/a  | Rieten kap woning in brand door vuurwerk                           | 3500        | never      | True     |
-| 539    | Auto beschadigd door vuurwerk                                      | 500         | never      | True     |
-| 540    | Overtreding op vuurwerkbesluit                                     | 500         | never      | True     |
-| 541    | Handletsel door vuurwerk                                           | None        | never      | True     |
-| 688    | Illegaal afsteken van vuurwerk                                     | 670         | never      | True     |
-| 689    | Vuurwerkoverlast                                                   | 840         | never      | True     |
-| 690    | Vernieling met vuurwerk                                            | 670         | never      | True     |
-| 691    | Illegaal vuurwerk in huis                                          | 1170        | never      | True     |
-| 692    | Politie aangevallen met illegaal vuurwerk                          | 4580        | never      | True     |
-| 693    | Dier in paniek door vuurwerk                                       | None        | never      | True     |
-| 694    | Verwonding door ontplofte blindganger                              | None        | never      | True     |
-| 695    | Verwonding door onjuist vuurwerkgebruik                            | None        | never      | True     |
-| 696    | Persoon geraakt door vuurwerk                                      | None        | never      | True     |
-| 697    | Epileptische aanval na vuurwerkflitsen                             | None        | never      | True     |
-| 698    | Toezicht nieuwjaarsfeest                                           | 27975       | never      | True     |
-| 699    | Afsteken illegaal vuurwerk                                         | 670         | never      | True     |
-| 700    | Vuurwerk afgestoken op de weg                                      | 500         | never      | True     |
-| 701    | Auto verongelukt door vuurwerk op de weg                           | 1520        | never      | True     |
-| 702    | Gesabotteerde vuurwerkshow                                         | 1010        | never      | True     |
-| 886    | Massa-beroerte tijdens het eten van fondue (klein)                 | 3720        | never      | True     |
-| 886-0  | Massa-beroerte tijdens het eten van fondue (groot)                 | 6480        | never      | True     |
-| 886-1  | Massa-beroerte tijdens het eten van fondue (enorm)                 | 16050       | never      | True     |
-| 1187   | Bezit van verboden vuurwerk                                        | 670         | never      | True     |
-| 1188   | Zwaar vuurwerk aangetroffen                                        | 10740       | never      | True     |
 
 ## Start: 2026-01-02T10:00:00Z | End: 2026-03-06T22:59:00Z | Count: 12
 

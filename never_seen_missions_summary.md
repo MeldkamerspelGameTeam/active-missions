@@ -1,6 +1,6 @@
 # Never seen missions
 
-Count: 1204
+Count: 1166
 
 # Active never-seen missions
 
@@ -1072,49 +1072,16 @@ Count: 1061
 
 # Inactive never-seen missions
 
-Count: 143
+Count: 105
 
 | ID     | Name                                                               | Avg Credits | Last Seen | Inactive |
 | ------ | ------------------------------------------------------------------ | ----------: | --------- | -------- |
-| 525    | Auto in brand door vuurwerk                                        | 500         | never     | True     |
-| 526    | Auto in brand door vuurwerk                                        | 500         | never     | True     |
-| 527    | Afval in brand door vuurwerk                                       | 500         | never     | True     |
-| 528    | Afval in brand door vuurwerk                                       | 500         | never     | True     |
-| 529    | Grasbrand door vuurwerk                                            | 670         | never     | True     |
-| 530    | Kelderbrand door vuurwerk                                          | 1180        | never     | True     |
-| 531    | Brandend bushokje door vuurwerk                                    | 670         | never     | True     |
-| 532    | Brand op balkon door vuurwerk                                      | 1010        | never     | True     |
-| 533    | Brandende papiercontainer door vuurwerk                            | 500         | never     | True     |
-| 534    | Brandende heg door vuurwerk                                        | 500         | never     | True     |
-| 535    | Brandende heg door vuurwerk                                        | 500         | never     | True     |
-| 536    | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | never     | True     |
-| 537    | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | never     | True     |
-| 538    | Rieten kap woning in brand door vuurwerk                           | 3100        | never     | True     |
-| 538/a  | Rieten kap woning in brand door vuurwerk                           | 3500        | never     | True     |
-| 539    | Auto beschadigd door vuurwerk                                      | 500         | never     | True     |
-| 540    | Overtreding op vuurwerkbesluit                                     | 500         | never     | True     |
-| 541    | Handletsel door vuurwerk                                           | None        | never     | True     |
 | 562    | Pijlen Cupido gestolen                                             | 500         | never     | True     |
 | 563    | Persoon gewond door pijl van Cupido                                | None        | never     | True     |
 | 579    | Kwast gestolen uit werkplaats                                      | 500         | never     | True     |
 | 582    | Brandende paasmand                                                 | 500         | never     | True     |
 | 584    | Brandende eierkoker                                                | 840         | never     | True     |
 | 585    | Hazenbijeenkomst in Paaseistad                                     | 10530       | never     | True     |
-| 688    | Illegaal afsteken van vuurwerk                                     | 670         | never     | True     |
-| 689    | Vuurwerkoverlast                                                   | 840         | never     | True     |
-| 690    | Vernieling met vuurwerk                                            | 670         | never     | True     |
-| 691    | Illegaal vuurwerk in huis                                          | 1170        | never     | True     |
-| 692    | Politie aangevallen met illegaal vuurwerk                          | 4580        | never     | True     |
-| 693    | Dier in paniek door vuurwerk                                       | None        | never     | True     |
-| 694    | Verwonding door ontplofte blindganger                              | None        | never     | True     |
-| 695    | Verwonding door onjuist vuurwerkgebruik                            | None        | never     | True     |
-| 696    | Persoon geraakt door vuurwerk                                      | None        | never     | True     |
-| 697    | Epileptische aanval na vuurwerkflitsen                             | None        | never     | True     |
-| 698    | Toezicht nieuwjaarsfeest                                           | 27975       | never     | True     |
-| 699    | Afsteken illegaal vuurwerk                                         | 670         | never     | True     |
-| 700    | Vuurwerk afgestoken op de weg                                      | 500         | never     | True     |
-| 701    | Auto verongelukt door vuurwerk op de weg                           | 1520        | never     | True     |
-| 702    | Gesabotteerde vuurwerkshow                                         | 1010        | never     | True     |
 | 727    | Stel heeft te veel chocola gegeten                                 | None        | never     | True     |
 | 728    | Vlinders in de buik                                                | None        | never     | True     |
 | 729    | Hartaanval door aanzoekschok                                       | None        | never     | True     |
@@ -1148,9 +1115,6 @@ Count: 143
 | 791    | Brandende taart in oven                                            | 600         | never     | True     |
 | 792    | Keukenbrand                                                        | 1400        | never     | True     |
 | 793    | Chocoladediefstal                                                  | 1200        | never     | True     |
-| 886    | Massa-beroerte tijdens het eten van fondue (klein)                 | 3720        | never     | True     |
-| 886-0  | Massa-beroerte tijdens het eten van fondue (groot)                 | 6480        | never     | True     |
-| 886-1  | Massa-beroerte tijdens het eten van fondue (enorm)                 | 16050       | never     | True     |
 | 902    | Verhoog bewustzijn van het bestaan van 112 onder kinderen          | 500         | never     | True     |
 | 902-0  | Verhoog bewustzijn van het bestaan van 112 onder kinderen          | 2270        | never     | True     |
 | 903    | Verhoog bewustzijn van het bestaan van 112 onder kinderen          | 500         | never     | True     |
@@ -1213,8 +1177,6 @@ Count: 143
 | 1130   | Picknick met kaarslicht veroorzaakt bosbrand                       | 2000        | never     | True     |
 | 1131   | Verlovingsring gestolen tijdens aanzoek                            | 500         | never     | True     |
 | 1132   | Persoon bekneld onder gigantische teddybeer                        | 500         | never     | True     |
-| 1187   | Bezit van verboden vuurwerk                                        | 670         | never     | True     |
-| 1188   | Zwaar vuurwerk aangetroffen                                        | 10740       | never     | True     |
 | 1192   | Vergeten jubileum                                                  | 4110        | never     | True     |
 | 1194   | Sneeuwploeg gekanteld op provinciale weg                           | 2610        | never     | True     |
 | 1194/a | Sneeuwploeg gekanteld op provinciale weg                           | 3110        | never     | True     |
