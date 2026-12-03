@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1207
+Count: 1205
 
 # Active never-seen missions
 
-Count: 1064
+Count: 1062
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -245,7 +245,6 @@ Count: 1064
 | 942-1/b        | Schoolbus te water                                 | 12820       | never     | False    |
 | 942-1/ab       | Schoolbus te water                                 | 13120       | never     | False    |
 | 993            | Straat afzetten voor politie                       | 840         | never     | False    |
-| 1016/b         | Aanvaring veerpont                                 | 15630       | never     | False    |
 | 1016/ab        | Aanvaring veerpont                                 | 16430       | never     | False    |
 | 1017           | Redding overboord geslagen slachtoffers            | 1230        | never     | False    |
 | 1030/ae        | Brand bij papierrecyclaar                          | 41560       | never     | False    |
@@ -715,7 +714,6 @@ Count: 1064
 | 1202/bd        | Brand in ziekenhuis (Grip 1)                       | 13980       | never     | False    |
 | 1202/cd        | Brand in ziekenhuis (Grip 1)                       | 13980       | never     | False    |
 | 1202/abd       | Brand in ziekenhuis (Grip 1)                       | 19975       | never     | False    |
-| 1202/acd       | Brand in ziekenhuis (Grip 1)                       | 19975       | never     | False    |
 | 1202/bcd       | Brand in ziekenhuis (Grip 1)                       | 14780       | never     | False    |
 | 1203/d         | Brand in ziekenhuis (Grip 2)                       | 20650       | never     | False    |
 | 1203/ad        | Brand in ziekenhuis (Grip 2)                       | 28312       | never     | False    |
