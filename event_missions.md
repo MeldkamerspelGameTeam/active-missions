@@ -426,7 +426,7 @@ Count: 32
 | 172    | Gevallen kerstman                                                  | None        | 2026-12-03 | False    |
 | 173    | Ruzie op de kerstmarkt                                             | 670         | 2026-12-03 | False    |
 | 174    | Diefstal op de kerstmarkt                                          | 670         | 2026-12-03 | False    |
-| 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-03 | False    |
+| 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-04 | False    |
 | 176    | Gevallen schaatser                                                 | None        | 2026-12-03 | False    |
 | 177    | Gevallen persoon door gladheid                                     | None        | 2026-12-03 | False    |
 | 178    | Donkere dagen offensief                                            | 670         | 2026-12-03 | False    |
