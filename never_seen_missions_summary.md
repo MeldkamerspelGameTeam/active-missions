@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1164
+Count: 1159
 
 # Active never-seen missions
 
-Count: 1059
+Count: 1054
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -708,7 +708,6 @@ Count: 1059
 | 1104/acde      | Aanrijding trein & betonmixer                      | 23480       | never     | False    |
 | 1180/b         | Brand in snackbar (Grip 1)                         | 13800       | never     | False    |
 | 1180/ab        | Brand in snackbar (Grip 1)                         | 14600       | never     | False    |
-| 1202/d         | Brand in ziekenhuis (Grip 1)                       | 13180       | never     | False    |
 | 1202/ad        | Brand in ziekenhuis (Grip 1)                       | 18975       | never     | False    |
 | 1202/bd        | Brand in ziekenhuis (Grip 1)                       | 13980       | never     | False    |
 | 1202/cd        | Brand in ziekenhuis (Grip 1)                       | 13980       | never     | False    |
@@ -976,11 +975,9 @@ Count: 1059
 | 1229/befg      | Dieseltrein met gevaarlijke stoffen ontspoord      | 65050       | never     | False    |
 | 1233/cd        | Brand in tram (Grip 1)                             | 23480       | never     | False    |
 | 1233/acd       | Brand in tram (Grip 1)                             | 33037       | never     | False    |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                  | 11170       | never     | False    |
 | 1241/ab        | Brand in diervoerfabriek (Grip 1)                  | 16462       | never     | False    |
 | 1245/d         | Rietkapbrand (Grip 1)                              | 17070       | never     | False    |
 | 1245/ad        | Rietkapbrand (Grip 1)                              | 17870       | never     | False    |
-| 1245/bd        | Rietkapbrand (Grip 1)                              | 25025       | never     | False    |
 | 1245/cd        | Rietkapbrand (Grip 1)                              | 17470       | never     | False    |
 | 1245/acd       | Rietkapbrand (Grip 1)                              | 18270       | never     | False    |
 | 1245/bcd       | Rietkapbrand (Grip 1)                              | 25525       | never     | False    |
@@ -1012,10 +1009,8 @@ Count: 1059
 | 1255/acd       | Brand in rietenkap na werkzaamheden (Grip 1)       | 17810       | never     | False    |
 | 1255/bcd       | Brand in rietenkap na werkzaamheden (Grip 1)       | 24950       | never     | False    |
 | 1255/abcd      | Brand in rietenkap na werkzaamheden (Grip 1)       | 25950       | never     | False    |
-| 1256/d         | Brand in rietenkap na werkzaamheden (Grip 2)       | 21820       | never     | False    |
 | 1256/ad        | Brand in rietenkap na werkzaamheden (Grip 2)       | 22620       | never     | False    |
 | 1256/cd        | Brand in rietenkap na werkzaamheden (Grip 2)       | 22220       | never     | False    |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)       | 31962       | never     | False    |
 | 1256/acd       | Brand in rietenkap na werkzaamheden (Grip 2)       | 23020       | never     | False    |
 | 1256/bcd       | Brand in rietenkap na werkzaamheden (Grip 2)       | 31462       | never     | False    |
 | 1256/abcd      | Brand in rietenkap na werkzaamheden (Grip 2)       | 32462       | never     | False    |
