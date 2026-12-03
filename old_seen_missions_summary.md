@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 265
+Count: 282
 
 # Active old-seen missions
 
-Count: 199
+Count: 200
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -32,6 +32,7 @@ Count: 199
 | 885/be       | Brand in vuurwerkopslag                       | 65525       | 2026-10-05 | False    |
 | 885/cf       | Brand in vuurwerkopslag                       | 55070       | 2026-10-31 | False    |
 | 885/de       | Brand in vuurwerkopslag                       | 50120       | 2026-10-30 | False    |
+| 885/df       | Brand in vuurwerkopslag                       | 50520       | 2026-11-02 | False    |
 | 885/abf      | Brand in vuurwerkopslag                       | 67025       | 2026-07-30 | False    |
 | 885/ade      | Brand in vuurwerkopslag                       | 50920       | 2026-09-05 | False    |
 | 885/adf      | Brand in vuurwerkopslag                       | 51320       | 2026-09-06 | False    |
@@ -119,6 +120,7 @@ Count: 199
 | 1034/beh     | Brand in nucleaire installatie                | 93137       | 2026-10-06 | False    |
 | 1034/cef     | Brand in nucleaire installatie                | 78310       | 2026-07-25 | False    |
 | 1034/def     | Brand in nucleaire installatie                | 73310       | 2026-08-16 | False    |
+| 1034/dfh     | Brand in nucleaire installatie                | 72860       | 2026-11-02 | False    |
 | 1034/efh     | Brand in nucleaire installatie                | 72760       | 2026-10-29 | False    |
 | 1034/fgh     | Brand in nucleaire installatie                | 73060       | 2026-10-02 | False    |
 | 1034/abcg    | Brand in nucleaire installatie                | 101450      | 2026-10-07 | False    |
@@ -128,6 +130,7 @@ Count: 199
 | 1034/acfg    | Brand in nucleaire installatie                | 79410       | 2026-08-26 | False    |
 | 1034/cdfg    | Brand in nucleaire installatie                | 80010       | 2026-09-27 | False    |
 | 1034/acegh   | Brand in nucleaire installatie                | 80360       | 2026-10-28 | False    |
+| 1104/ab      | Aanrijding trein & betonmixer                 | 22662       | 2026-11-02 | False    |
 | 1104/ad      | Aanrijding trein & betonmixer                 | 15780       | 2026-10-30 | False    |
 | 1104/ae      | Aanrijding trein & betonmixer                 | 21880       | 2026-08-31 | False    |
 | 1104/ce      | Aanrijding trein & betonmixer                 | 22080       | 2026-09-19 | False    |
@@ -174,7 +177,6 @@ Count: 199
 | 1229/af      | Dieseltrein met gevaarlijke stoffen ontspoord | 37490       | 2026-10-28 | False    |
 | 1229/bd      | Dieseltrein met gevaarlijke stoffen ontspoord | 44550       | 2026-09-17 | False    |
 | 1229/be      | Dieseltrein met gevaarlijke stoffen ontspoord | 44675       | 2026-08-07 | False    |
-| 1229/cg      | Dieseltrein met gevaarlijke stoffen ontspoord | 43590       | 2026-10-02 | False    |
 | 1229/de      | Dieseltrein met gevaarlijke stoffen ontspoord | 34490       | 2026-07-25 | False    |
 | 1229/df      | Dieseltrein met gevaarlijke stoffen ontspoord | 38390       | 2026-08-16 | False    |
 | 1229/ef      | Dieseltrein met gevaarlijke stoffen ontspoord | 38490       | 2026-10-28 | False    |
@@ -204,16 +206,24 @@ Count: 199
 | 1229/adef    | Dieseltrein met gevaarlijke stoffen ontspoord | 40990       | 2026-08-24 | False    |
 | 1229/bdef    | Dieseltrein met gevaarlijke stoffen ontspoord | 53925       | 2026-10-26 | False    |
 | 1229/cefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
-| 1229/abdeg   | Dieseltrein met gevaarlijke stoffen ontspoord | 61050       | 2026-10-02 | False    |
 | 1229/cdefg   | Dieseltrein met gevaarlijke stoffen ontspoord | 52790       | 2026-10-26 | False    |
 | 1259/ab      | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
 
 # Inactive old-seen missions
 
-Count: 66
+Count: 82
 
 | ID     | Name                                            | Avg Credits | Last Seen  | Inactive |
 | ------ | ----------------------------------------------- | ----------: | ---------- | -------- |
+| 146    | Brandende vogelverschrikker                     | 500         | 2026-11-02 | True     |
+| 147    | Brandend pompoenveld                            | 1010        | 2026-11-02 | True     |
+| 148    | Overkookte pompoensoep                          | 500         | 2026-11-02 | True     |
+| 149    | Heks vast in boom                               | 840         | 2026-11-02 | True     |
+| 150    | Monster uitgebroken                             | 1010        | 2026-11-02 | True     |
+| 151    | Gestolen pompoenen                              | 500         | 2026-11-02 | True     |
+| 152    | Frankenstein gespot                             | 840         | 2026-11-02 | True     |
+| 153    | Snoep diefstal                                  | 500         | 2026-11-02 | True     |
+| 154    | Horrorclown gespot                              | 670         | 2026-11-02 | True     |
 | 578    | Paasei dief                                     | 500         | 2026-07-08 | True     |
 | 580    | Ingestort konijnenhol                           | 2440        | 2026-07-08 | True     |
 | 581    | Aangevallen Paashaas                            | 500         | 2026-07-08 | True     |
@@ -263,6 +273,10 @@ Count: 66
 | 1049   | Racefans houden straatrace                      | 2640        | 2026-08-24 | True     |
 | 1050   | Vergiftiging door uitlaatgassen                 | None        | 2026-08-24 | True     |
 | 1051   | Valse kaartjes race in verkoop                  | 1010        | 2026-08-24 | True     |
+| 1058   | Halloween decoratie in brand                    | 500         | 2026-11-02 | True     |
+| 1059   | Winkeloverval door geesten                      | 840         | 2026-11-02 | True     |
+| 1060   | Voedselvergiftiging door vergiftigd snoep       | 1860        | 2026-11-02 | True     |
+| 1061   | Vermist persoon op begraafplaats                | 1010        | 2026-11-02 | True     |
 | 1083   | Brand in stadion                                | 9000        | 2026-07-20 | True     |
 | 1084   | Supporters met vuurwerk op tribune              | 1200        | 2026-07-20 | True     |
 | 1085   | Voetballer uitgegleden in douche                | None        | 2026-07-20 | True     |
@@ -275,6 +289,9 @@ Count: 66
 | 1102/a | Aanrijding drive-in Bioscoop                    | 1070        | 2026-08-29 | True     |
 | 1141   | Brand in chocolade-eierenfabriek                | 13755       | 2026-07-08 | True     |
 | 1142   | Onaangekondigde paashaasstaking                 | 7500        | 2026-07-08 | True     |
+| 1175   | Babbeltruc door spokenjagers                    | 1200        | 2026-11-02 | True     |
+| 1176   | Heks op bezem botst tegen een woning            | 1200        | 2026-11-02 | True     |
+| 1177   | Massale paniek bij halloween parade             | 5200        | 2026-11-02 | True     |
 | 1197   | Vrachtwagen met eierpunch gekanteld             | 1760        | 2026-07-08 | True     |
 | 1198   | Paaseieren vermist                              | 1670        | 2026-07-08 | True     |
 | 1215   | Speler vermist                                  | 1670        | 2026-07-20 | True     |
