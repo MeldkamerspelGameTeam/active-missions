@@ -1,14 +1,14 @@
 # Missions Seen In Last 30 Days (Grouped by Last Seen Date)
 
-Total missions: 1738
+Total missions: 1660
 Date groups: 30
 
 | Date       | Old Seen On | Days Left | Count |
 | ---------- | ----------- | --------: | ----: |
-| 2026-12-03 | 2027-01-02  |        30 |   951 |
-| 2026-12-02 | 2027-01-01  |        29 |   246 |
-| 2026-12-01 | 2026-12-31  |        28 |   129 |
-| 2026-11-30 | 2026-12-30  |        27 |    79 |
+| 2026-12-03 | 2027-01-02  |        30 |   878 |
+| 2026-12-02 | 2027-01-01  |        29 |   243 |
+| 2026-12-01 | 2026-12-31  |        28 |   128 |
+| 2026-11-30 | 2026-12-30  |        27 |    78 |
 | 2026-11-29 | 2026-12-29  |        26 |    48 |
 | 2026-11-28 | 2026-12-28  |        25 |    28 |
 | 2026-11-27 | 2026-12-27  |        24 |    37 |
@@ -36,7 +36,7 @@ Date groups: 30
 | 2026-11-05 | 2026-12-05  |         2 |     2 |
 | 2026-11-04 | 2026-12-04  |         1 |     3 |
 
-## 2026-12-03 (Count: 951)
+## 2026-12-03 (Count: 878)
 
 | ID            | Name                                                                             | Avg Credits | Inactive |
 | ------------- | -------------------------------------------------------------------------------- | ----------: | -------- |
@@ -48,7 +48,6 @@ Date groups: 30
 | 5             | Brand in woonkamer                                                               | 1520        | False    |
 | 6             | Brand in tuinhuis                                                                | 600         | False    |
 | 7             | Brandende boom                                                                   | 840         | False    |
-| 8             | Brandend afval                                                                   | 500         | False    |
 | 9             | Brandend hooi                                                                    | 500         | False    |
 | 10            | Brandende traktor                                                                | 500         | False    |
 | 11            | Brandende bromfiets                                                              | 500         | False    |
@@ -69,13 +68,11 @@ Date groups: 30
 | 24            | Brandend bushokje                                                                | 900         | False    |
 | 25            | Verkeersongeval met beknelling                                                   | 2440        | False    |
 | 25/a          | Verkeersongeval met beknelling                                                   | 3240        | False    |
-| 26            | Brand in supermarkt                                                              | 3550        | False    |
 | 29            | Brand in werkplaats (Groot)                                                      | 4640        | False    |
 | 30            | Lekkende dieseltank                                                              | 910         | False    |
 | 31            | Oliespoor                                                                        | 500         | False    |
 | 32            | Schoorsteenbrand woning met rietenkap                                            | 1350        | False    |
 | 33            | Brandende landbouwmachine                                                        | 500         | False    |
-| 34            | Brand in supermarkt                                                              | 1580        | False    |
 | 35            | Brand in ziekenhuis (Middel)                                                     | 4090        | False    |
 | 36            | Brandende goederenwagon (Groot)                                                  | 5970        | False    |
 | 37            | Brandende afvalbak bij tramhalte                                                 | 500         | False    |
@@ -111,7 +108,6 @@ Date groups: 30
 | 75            | Bestuurder onder invloed                                                         | 500         | False    |
 | 76            | Klein vliegtuig neergestort                                                      | 3480        | False    |
 | 77            | Klein vliegtuig neergestort                                                      | 1590        | False    |
-| 78            | Rookontwikkeling in winkel                                                       | 840         | False    |
 | 79            | Gevallen fietser                                                                 | None        | False    |
 | 80            | Allergische reactie                                                              | None        | False    |
 | 81            | Verward persoon                                                                  | 670         | False    |
@@ -150,7 +146,6 @@ Date groups: 30
 | 113           | Overval winkel                                                                   | 1000        | False    |
 | 114           | Brandend dak                                                                     | 1000        | False    |
 | 118           | Hardloopevenement                                                                | 11880       | False    |
-| 120           | Begeleiding wielrenners                                                          | 5610        | False    |
 | 122           | Overval winkel                                                                   | 2980        | False    |
 | 123           | Overval winkel                                                                   | 2980        | False    |
 | 124-0         | Achtervolging personenauto                                                       | 4610        | False    |
@@ -177,22 +172,17 @@ Date groups: 30
 | 143/a         | Natuurbrand (Grip 1)                                                             | 30252       | False    |
 | 143/ab        | Natuurbrand (Grip 1)                                                             | 31252       | False    |
 | 144           | Natuurbrand (Grip 2)                                                             | 24642       | False    |
-| 144/a         | Natuurbrand (Grip 2)                                                             | 34490       | False    |
 | 144/b         | Natuurbrand (Grip 2)                                                             | 25442       | False    |
 | 155           | Gaslekkage                                                                       | 890         | False    |
 | 156           | Gaslekkage                                                                       | 1100        | False    |
 | 157           | Brand in ziekenhuis (Groot)                                                      | 8600        | False    |
 | 158           | Brand in ziekenhuis (Klein)                                                      | 500         | False    |
 | 159           | Brand in sporthal                                                                | 2790        | False    |
-| 160           | Brandende cadeautjes                                                             | 500         | False    |
 | 161           | Sinterklaas van dak gegleden                                                     | None        | False    |
 | 162           | Pepernoot op hoofd                                                               | None        | False    |
-| 163           | Piet bestolen                                                                    | 500         | False    |
 | 164           | Kind geschrokken                                                                 | None        | False    |
-| 165           | Piet klem in schoorsteen                                                         | 670         | False    |
 | 167           | Schoenen dief                                                                    | 500         | False    |
 | 168           | Verstikking in pepernoot                                                         | 500         | False    |
-| 169           | Brandende kerstboom                                                              | 500         | False    |
 | 170           | Brandende kerstboom                                                              | 500         | False    |
 | 171           | Verkeersongeval door gladheid                                                    | 1010        | False    |
 | 172           | Gevallen kerstman                                                                | None        | False    |
@@ -252,11 +242,9 @@ Date groups: 30
 | 243/a         | Verdachte situatie                                                               | 1550        | False    |
 | 244           | Persoon van podium gevallen                                                      | None        | False    |
 | 246           | Persoon vermist                                                                  | 600         | False    |
-| 247           | Persoon vermist                                                                  | 3580        | False    |
 | 248           | Persoon vermist                                                                  | 5440        | False    |
 | 249-0         | Straatroof                                                                       | 1840        | False    |
 | 249-1         | Straatroof                                                                       | 3480        | False    |
-| 250           | Opnemen aangifte inbraak                                                         | 500         | False    |
 | 253           | Grote boek van Sinterklaas aangespoeld                                           | 1570        | False    |
 | 255           | Brandende goederenwagon (Middel)                                                 | 2590        | False    |
 | 256           | Geluidsoverlast                                                                  | 400         | False    |
@@ -270,7 +258,6 @@ Date groups: 30
 | 279           | Bedreiging                                                                       | 750         | False    |
 | 280           | Brand in garagebedrijf                                                           | 850         | False    |
 | 282           | Brand in garagebedrijf                                                           | 6340        | False    |
-| 284           | Gevaarlijk rijgedrag                                                             | 500         | False    |
 | 285           | Brand in supermarkt                                                              | 840         | False    |
 | 286           | Kind vast in boom                                                                | 840         | False    |
 | 288           | Brand in magazijn                                                                | 1750        | False    |
@@ -289,16 +276,10 @@ Date groups: 30
 | 301/a         | Inbraakalarm                                                                     | 1170        | False    |
 | 303           | Brand in kantoorgebouw                                                           | 2200        | False    |
 | 304           | Brand in kantoorgebouw                                                           | 4730        | False    |
-| 305           | Verkeersongeval met touringcar                                                   | 3190        | False    |
-| 305-0         | Verkeersongeval met touringcar                                                   | 3990        | False    |
-| 306           | Verkeersongeval met touringcar                                                   | 4400        | False    |
 | 306-0         | Verkeersongeval met touringcar                                                   | 5200        | False    |
-| 307           | Verkeersongeval met touringcar                                                   | 7230        | False    |
 | 307-0         | Verkeersongeval met touringcar                                                   | 5200        | False    |
-| 307-0/a       | Verkeersongeval met touringcar                                                   | 6000        | False    |
 | 307-1         | Verkeersongeval met touringcar                                                   | 13470       | False    |
 | 307-2/a       | Verkeersongeval met touringcar                                                   | 15070       | False    |
-| 307/a         | Verkeersongeval met touringcar                                                   | 8030        | False    |
 | 308/a         | Natuurbrand (Grip 3)                                                             | 48465       | False    |
 | 308/ab        | Natuurbrand (Grip 3)                                                             | 49465       | False    |
 | 309           | Natuurbrand (Grip 4)                                                             | 50642       | False    |
@@ -319,7 +300,6 @@ Date groups: 30
 | 323           | Verkeersongeval met motorfiets                                                   | 750         | False    |
 | 324           | Verkeersongeval met personenauto en motorfiets                                   | 900         | False    |
 | 325           | Verkeersongeval met fietser en motorfiets                                        | 1100        | False    |
-| 326           | Brand in landbouwschuur                                                          | 5635        | False    |
 | 327-0         | Brand in landbouwschuur                                                          | 11310       | False    |
 | 329           | Verwaarloosde hond in woning                                                     | 1000        | False    |
 | 330           | Vechtpartij in café                                                              | 2250        | False    |
@@ -331,7 +311,6 @@ Date groups: 30
 | 338           | Huiselijk geweld                                                                 | 1550        | False    |
 | 339           | Lekkende LPG installatie                                                         | 1150        | False    |
 | 341           | Nacontrole brand                                                                 | 500         | False    |
-| 342           | Nacontrole brand                                                                 | 500         | False    |
 | 343           | Nacontrole brand                                                                 | 500         | False    |
 | 348           | Zwemmer vermist (Middel)                                                         | 3500        | False    |
 | 349/a         | Zwemmer vermist (Grip 1)                                                         | 7437        | False    |
@@ -361,9 +340,7 @@ Date groups: 30
 | 370-0         | Verkeersongeval met vrachtwagen en fietser                                       | 2890        | False    |
 | 371           | Verlaten slee langs waterkant                                                    | 1510        | False    |
 | 372           | Brandende kerststal                                                              | 500         | False    |
-| 373           | Brandwonden door gourmetstel                                                     | None        | False    |
 | 374           | Geluidsoverlast door kerstmuziek                                                 | 500         | False    |
-| 375           | Persoon bekneld onder kerstpakketten                                             | 1420        | False    |
 | 379           | Vreemde lucht in winkelcentrum                                                   | 4000        | False    |
 | 380           | Epileptische aanval                                                              | None        | False    |
 | 381           | Hevige bloeding                                                                  | None        | False    |
@@ -374,7 +351,6 @@ Date groups: 30
 | 388           | Bouwvakker van hoogte gevallen (Spoed)                                           | 1680        | False    |
 | 392           | Brand bij afvalverwerker (Groot)                                                 | 5600        | False    |
 | 393           | Brand bij afvalverwerker (Zeer Groot)                                            | 7100        | False    |
-| 394           | Brand bij afvalverwerker (Grip 1)                                                | 8710        | False    |
 | 394/a         | Brand bij afvalverwerker (Grip 1)                                                | 11637       | False    |
 | 394/abc       | Brand bij afvalverwerker (Grip 1)                                                | 13387       | False    |
 | 394/ac        | Brand bij afvalverwerker (Grip 1)                                                | 12387       | False    |
@@ -382,8 +358,6 @@ Date groups: 30
 | 394/c         | Brand bij afvalverwerker (Grip 1)                                                | 9310        | False    |
 | 395           | Brand bij afvalverwerker (Grip 3)                                                | 11710       | False    |
 | 395/a         | Brand bij afvalverwerker (Grip 3)                                                | 15387       | False    |
-| 395/ab        | Brand bij afvalverwerker (Grip 3)                                                | 16387       | False    |
-| 395/abc       | Brand bij afvalverwerker (Grip 3)                                                | 17137       | False    |
 | 395/ac        | Brand bij afvalverwerker (Grip 3)                                                | 16137       | False    |
 | 395/c         | Brand bij afvalverwerker (Grip 3)                                                | 12310       | False    |
 | 396           | Lekkende LPG installatie                                                         | 2600        | False    |
@@ -416,7 +390,6 @@ Date groups: 30
 | 431           | Persoon bekneld tussen containers                                                | 1920        | False    |
 | 432           | Persoon bekneld onder heftruck                                                   | 1050        | False    |
 | 434           | Lekkende tankwagen                                                               | 3800        | False    |
-| 435-0         | Lekkende tankwagen                                                               | 7510        | False    |
 | 437           | Persoon te water                                                                 | 1150        | False    |
 | 442           | Brand in gevangenis                                                              | 8040        | False    |
 | 444           | Brand in hotel                                                                   | 1550        | False    |
@@ -433,7 +406,6 @@ Date groups: 30
 | 460           | Brandende vliegtuigtrekker                                                       | 1840        | False    |
 | 462           | Drugsafval aangetroffen                                                          | 3590        | False    |
 | 463           | Verdachte vaten aangetroffen                                                     | 3590        | False    |
-| 464           | Stankoverlast                                                                    | 550         | False    |
 | 465           | Brand in verzorgingshuis                                                         | 950         | False    |
 | 467           | Brand in verzorgingshuis                                                         | 2750        | False    |
 | 468           | Brand in verzorgingshuis                                                         | 4950        | False    |
@@ -459,14 +431,12 @@ Date groups: 30
 | 510           | Brand in schuurtje                                                               | 600         | False    |
 | 511           | Brand in schuurtje                                                               | 1850        | False    |
 | 512           | Brand in garagebox                                                               | 700         | False    |
-| 513           | Brand in garagebox                                                               | 1900        | False    |
 | 517/a         | Aanvaring met luxe jachtschip (Grip 4)                                           | 7937        | False    |
 | 520           | Gebroken arm                                                                     | None        | False    |
 | 521           | Gebroken arm                                                                     | None        | False    |
 | 523           | Gebroken been                                                                    | None        | False    |
 | 524           | Schouder uit de kom                                                              | None        | False    |
 | 542           | Verkeersongeval door gladheid                                                    | 1010        | False    |
-| 543           | Verkeersongeval door gladheid                                                    | 1010        | False    |
 | 544           | Gevallen persoon door gladheid                                                   | None        | False    |
 | 545           | Gevallen persoon door gladheid                                                   | None        | False    |
 | 546           | Donkere dagen offensief                                                          | 670         | False    |
@@ -543,7 +513,6 @@ Date groups: 30
 | 667           | Ongeval met hete luchtballon                                                     | 4420        | False    |
 | 668           | Beroving met geweld                                                              | 500         | False    |
 | 669           | Toezicht Park                                                                    | 2110        | False    |
-| 670           | Toezicht Winkelcentrum                                                           | 2210        | False    |
 | 673           | Ruzie tijdens uitgaansnacht                                                      | 2415        | False    |
 | 674           | Aanhouding verdachte in winkelcentrum                                            | 1445        | False    |
 | 675           | Beroving met geweld                                                              | 1170        | False    |
@@ -572,12 +541,8 @@ Date groups: 30
 | 713-0         | Brand in hooischuur                                                              | 5365        | False    |
 | 714-0         | Brand in hooischuur                                                              | 15295       | False    |
 | 715           | Akkerbrand                                                                       | 2515        | False    |
-| 716           | Akkerbrand                                                                       | 10330       | False    |
-| 717           | Akkerbrand                                                                       | 16895       | False    |
 | 718           | Acute luchtweginfectie                                                           | None        | False    |
 | 719           | Klaplong                                                                         | None        | False    |
-| 720           | Grote vechtpartij                                                                | 2650        | False    |
-| 721           | Spontane opstand                                                                 | 9380        | False    |
 | 722           | Explosie in woonhuis                                                             | 3040        | False    |
 | 723           | Explosie in woonhuis                                                             | 5410        | False    |
 | 723-0         | Explosie in woonhuis                                                             | 6210        | False    |
@@ -591,7 +556,6 @@ Date groups: 30
 | 756           | Persoon bekneld onder garagedeur                                                 | 2260        | False    |
 | 757           | Overdosis medicatie                                                              | None        | False    |
 | 758           | Plotselinge verwardheid                                                          | None        | False    |
-| 759           | Identiteitsfraude                                                                | 840         | False    |
 | 761           | Lekkage gevaarlijke stoffen (Klein)                                              | 2570        | False    |
 | 762           | Lekkage gevaarlijke stoffen (Middel)                                             | 5940        | False    |
 | 764           | Opbreken manifestatie                                                            | 10365       | False    |
@@ -599,9 +563,7 @@ Date groups: 30
 | 766/a         | Onrust in de wijk                                                                | 3685        | False    |
 | 767           | Ongeregeldheden in de wijk                                                       | 5125        | False    |
 | 767/a         | Ongeregeldheden in de wijk                                                       | 5925        | False    |
-| 768           | Ademhalingsproblemen                                                             | None        | False    |
 | 769           | Wielrenner aangereden                                                            | 1590        | False    |
-| 770           | Instap na bedreiging (Hoog risico)                                               | 5210        | False    |
 | 771           | Aanhouding georganiseerde misdaad                                                | 6230        | False    |
 | 772           | Vrachtwagenongeval met zwaar letsel                                              | 3860        | False    |
 | 772-0         | Vrachtwagenongeval met zwaar letsel                                              | 5160        | False    |
@@ -653,14 +615,10 @@ Date groups: 30
 | 853-1         | Vliegtuig neergestort                                                            | 23660       | False    |
 | 853-1/a       | Vliegtuig neergestort                                                            | 24460       | False    |
 | 856           | Persoon uitgegleden over natte bladeren                                          | None        | False    |
-| 857           | Verkeersongeval door gevallen bladeren                                           | 2600        | False    |
 | 858           | Persoon gevallen in een hoop bladeren                                            | None        | False    |
-| 859           | Op hol geslagen bladblazer                                                       | 500         | False    |
 | 860           | Afvoerput verstopt met bladeren                                                  | 500         | False    |
 | 861           | Onderkoeling na zwemmen in koud water                                            | None        | False    |
 | 862           | Ongeluk op mistige weg                                                           | 1580        | False    |
-| 863           | Ongeluk met overstekend hert                                                     | 1750        | False    |
-| 864           | Brandende hoop bladeren                                                          | 670         | False    |
 | 865           | Bladeren op spoor                                                                | 1080        | False    |
 | 868           | Duinbrand (Grip 1)                                                               | 20747       | False    |
 | 868/a         | Duinbrand (Grip 1)                                                               | 26683       | False    |
@@ -671,14 +629,10 @@ Date groups: 30
 | 871           | Brandende tankwagen                                                              | 1180        | False    |
 | 871-0         | Brandende tankwagen                                                              | 1280        | False    |
 | 871-1         | Brandende tankwagen                                                              | 1940        | False    |
-| 871-3         | Brandende tankwagen                                                              | 8980        | False    |
 | 873           | Heterdaad drugsdeal                                                              | 670         | False    |
 | 874           | Paraglider neergestort                                                           | 2550        | False    |
-| 876           | Drugsdealers in de wijk                                                          | 500         | False    |
 | 877           | Nablussen                                                                        | 500         | False    |
 | 877-0         | Nablussen                                                                        | 840         | False    |
-| 877-1         | Nablussen                                                                        | 1350        | False    |
-| 878-1         | Afzetten straat voor brandweer                                                   | 840         | False    |
 | 879           | Persoon heeft rook ingeademd                                                     | None        | False    |
 | 880           | Duinbrand (Grip 2)                                                               | 40884       | False    |
 | 880/a         | Duinbrand (Grip 2)                                                               | 51855       | False    |
@@ -688,14 +642,11 @@ Date groups: 30
 | 882/ab        | Duinbrand (Grip 4)                                                               | 66217       | False    |
 | 883/a         | Eenzijdige aanrijding                                                            | 1720        | False    |
 | 885/fg        | Brand in vuurwerkopslag                                                          | 50470       | False    |
-| 887           | 100 Ambulancestandplaats mijlpaal                                                | 15000       | False    |
 | 888           | 250 Ambulancestandplaats mijlpaal                                                | 20000       | False    |
 | 889           | 500 Ambulancestandplaats mijlpaal                                                | 30000       | False    |
 | 890           | 500 Politiebureau mijlpaal                                                       | 40000       | False    |
 | 891           | 750 Politiebureau mijlpaal                                                       | 45000       | False    |
-| 893           | 500 Brandweerkazerne mijlpaal                                                    | 30000       | False    |
 | 894           | 750 Brandweerkazerne mijlpaal                                                    | 38370       | False    |
-| 895           | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | False    |
 | 896           | Windsurfer vermist                                                               | 5140        | False    |
 | 897           | Rellen na stadsderby                                                             | 15955       | False    |
 | 897-0         | Rellen na stadsderby                                                             | 16555       | False    |
@@ -733,7 +684,6 @@ Date groups: 30
 | 978-0         | Vloeistof lekkage uit gekantelde aanhanger                                       | 8375        | False    |
 | 979           | Verward persoon bij spoor                                                        | 840         | False    |
 | 981           | Oefening brandweer                                                               | 3585        | False    |
-| 983           | Zeiljacht in problemen                                                           | 3080        | False    |
 | 984           | Drugssmokkel op zee                                                              | 4980        | False    |
 | 985           | Olietanker in de problemen                                                       | 19360       | False    |
 | 988           | Persoon onwel op schip                                                           | 1230        | False    |
@@ -772,46 +722,39 @@ Date groups: 30
 | 1028          | Terroristische aanslag                                                           | 28860       | False    |
 | 1030          | Brand bij papierrecyclaar                                                        | 40160       | False    |
 | 1030/b        | Brand bij papierrecyclaar                                                        | 53887       | False    |
-| 1031          | Festival                                                                         | 31020       | False    |
 | 1032          | Parkeergarage onder water                                                        | 6100        | False    |
 | 1034          | Brand in nucleaire installatie                                                   | 69410       | False    |
 | 1034/d        | Brand in nucleaire installatie                                                   | 70810       | False    |
 | 1034/e        | Brand in nucleaire installatie                                                   | 70710       | False    |
 | 1034/f        | Brand in nucleaire installatie                                                   | 70610       | False    |
-| 1035          | Verward persoon dreigt van boord te springen                                     | 1230        | False    |
 | 1036          | Dronken persoon gooit met terrasmeubilair                                        | 1840        | False    |
 | 1042          | Scootmobiel door winkelruit                                                      | 670         | False    |
 | 1044          | Overval tankstation met gijzeling                                                | 7400        | False    |
 | 1044/a        | Overval tankstation met gijzeling                                                | 8200        | False    |
 | 1045          | Brandende airco unit                                                             | 500         | False    |
 | 1046          | Verstekeling aan boord                                                           | 3030        | False    |
-| 1047          | Demonstranten vastgelijmd aan snelweg                                            | 13230       | False    |
 | 1052          | Brand overheidsgebouw                                                            | 500         | False    |
 | 1052-0        | Brand overheidsgebouw                                                            | 1690        | False    |
 | 1052-1        | Brand overheidsgebouw                                                            | 7940        | False    |
 | 1052-2        | Brand overheidsgebouw                                                            | 18620       | False    |
 | 1052-3        | Brand overheidsgebouw                                                            | 26540       | False    |
 | 1052-4        | Brand overheidsgebouw                                                            | 36110       | False    |
-| 1053          | Zuurstofgebrek aan boord schip                                                   | 4480        | False    |
 | 1054-0        | Explosief gevonden in winkelcentrum                                              | 6645        | False    |
 | 1055          | Diefstal motorfiets                                                              | 670         | False    |
 | 1056          | Ontruimingsoefening                                                              | 13170       | False    |
 | 1057          | Autobrand op snelweg                                                             | 2550        | False    |
 | 1062          | School shooting                                                                  | 1970        | False    |
-| 1062-0        | School shooting                                                                  | 9130        | False    |
 | 1064          | Veiligheidsbeugel kermisattractie schiet los                                     | 2150        | False    |
 | 1069          | Kijkers op de vluchtstrook                                                       | 1080        | False    |
 | 1070          | Oefening Handcrew                                                                | 33072       | False    |
 | 1071          | Persoon weigert te vertrekken                                                    | 670         | False    |
 | 1072          | Kerstman vast in schoorsteen                                                     | 1250        | False    |
-| 1073          | Kerstdecoratie op de weg                                                         | 500         | False    |
 | 1103          | Interfacilitair Transport                                                        | None        | False    |
 | 1104/abc      | Aanrijding trein & betonmixer                                                    | 23912       | False    |
 | 1104/bcd      | Aanrijding trein & betonmixer                                                    | 23662       | False    |
 | 1104/bce      | Aanrijding trein & betonmixer                                                    | 31287       | False    |
 | 1104/ce       | Aanrijding trein & betonmixer                                                    | 22080       | False    |
 | 1104/de       | Aanrijding trein & betonmixer                                                    | 21680       | False    |
-| 1105          | Gevecht om de lelijkste kersttrui                                                | 1800        | False    |
 | 1106          | Klant steelt loterij tickets                                                     | 700         | False    |
 | 1107          | Diefstal bij auto-onderdelenwinkel                                               | 700         | False    |
 | 1108          | Advocaat betrapt op manipuleren van rechtzaak                                    | 900         | False    |
@@ -833,7 +776,6 @@ Date groups: 30
 | 1127          | Sleepwagen zonder brandstof                                                      | 530         | False    |
 | 1128          | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 10970       | False    |
 | 1128/a        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | False    |
-| 1128/ab       | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | False    |
 | 1128/b        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | False    |
 | 1129          | Achtervolging eindigt met botstende verdachte in supermarkt, waterleiding breekt | 4530        | False    |
 | 1133          | Ongeluk met Fatbike                                                              | None        | False    |
@@ -850,10 +792,8 @@ Date groups: 30
 | 1150          | Verdovende middelen aangetroffen in bagage                                       | 600         | False    |
 | 1151          | Verdacht vaartuig in de haven                                                    | 1170        | False    |
 | 1152          | Drugs aangetroffen in pakket                                                     | 600         | False    |
-| 1153          | Militair betrokken bij verkeersongeluk                                           | 940         | False    |
 | 1155          | Paard schopt dierenarts                                                          | None        | False    |
 | 1156          | Brand in serverruimte (Klein)                                                    | 1940        | False    |
-| 1157          | Brand in serverruimte (Middel)                                                   | 8100        | False    |
 | 1158          | Brand in serverruimte (Groot)                                                    | 13265       | False    |
 | 1159          | Persoon valt uit raam                                                            | None        | False    |
 | 1160          | Brandende laadpaal                                                               | 2035        | False    |
@@ -874,12 +814,6 @@ Date groups: 30
 | 1182          | Bootje op drift                                                                  | 3250        | False    |
 | 1183          | Peperkoekhuis in brand                                                           | 3050        | False    |
 | 1184          | Voetganger aangereden door rendier                                               | 1250        | False    |
-| 1185          | Protesterende elven                                                              | 5640        | False    |
-| 1186          | Aanrijding meerdere vrachtwagens                                                 | 8350        | False    |
-| 1190          | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | False    |
-| 1191          | Nablussen natuur                                                                 | 500         | False    |
-| 1191-0        | Nablussen natuur                                                                 | 1770        | False    |
-| 1191-1        | Nablussen natuur                                                                 | 2110        | False    |
 | 1195          | Aanrijding met 2 fatbikers                                                       | 2020        | False    |
 | 1200          | Rellen tijdens voetbal wedstrijd                                                 | 19680       | False    |
 | 1201          | Drone neergeschoten                                                              | 670         | False    |
@@ -926,7 +860,6 @@ Date groups: 30
 | 1231/a        | Brand in tram (Middel)                                                           | 3180        | False    |
 | 1232          | Brand in tram (Groot)                                                            | 9240        | False    |
 | 1232/a        | Brand in tram (Groot)                                                            | 13190       | False    |
-| 1233          | Brand in tram (Grip 1)                                                           | 17730       | False    |
 | 1233/a        | Brand in tram (Grip 1)                                                           | 25850       | False    |
 | 1233/ab       | Brand in tram (Grip 1)                                                           | 26850       | False    |
 | 1233/abc      | Brand in tram (Grip 1)                                                           | 33287       | False    |
@@ -940,21 +873,17 @@ Date groups: 30
 | 1237          | Personen opgesloten in sauna                                                     | 2610        | False    |
 | 1238          | Brand in diervoerfabriek (Klein)                                                 | 500         | False    |
 | 1239          | Brand in diervoerfabriek (Middel)                                                | 2280        | False    |
-| 1240          | Brand in diervoerfabriek (Groot)                                                 | 5220        | False    |
 | 1241          | Brand in diervoerfabriek (Grip 1)                                                | 10570       | False    |
 | 1241/a        | Brand in diervoerfabriek (Grip 1)                                                | 15712       | False    |
-| 1241/b        | Brand in diervoerfabriek (Grip 1)                                                | 11170       | False    |
 | 1242          | Rietenkapbrand (Klein)                                                           | 500         | False    |
 | 1243          | Rietkapbrand (Middel)                                                            | 2350        | False    |
 | 1243/a        | Rietkapbrand (Middel)                                                            | 2750        | False    |
 | 1244          | Rietkapbrand (Groot)                                                             | 7830        | False    |
 | 1245          | Rietkapbrand (Grip 1)                                                            | 16470       | False    |
-| 1245/a        | Rietkapbrand (Grip 1)                                                            | 17270       | False    |
 | 1245/ab       | Rietkapbrand (Grip 1)                                                            | 25275       | False    |
 | 1245/bd       | Rietkapbrand (Grip 1)                                                            | 25025       | False    |
 | 1246/a        | Rietkapbrand (Grip 2)                                                            | 20910       | False    |
 | 1246/ab       | Rietkapbrand (Grip 2)                                                            | 29825       | False    |
-| 1246/abd      | Rietkapbrand (Grip 2)                                                            | 30575       | False    |
 | 1246/ad       | Rietkapbrand (Grip 2)                                                            | 21510       | False    |
 | 1247          | Blikseminslag rietenkap (Klein)                                                  | 500         | False    |
 | 1248          | Blikseminslag rietenkap (Middel)                                                 | 2560        | False    |
@@ -962,7 +891,6 @@ Date groups: 30
 | 1250/ab       | Blikseminslag rietenkap (Grip 1)                                                 | 26312       | False    |
 | 1250/ad       | Blikseminslag rietenkap (Grip 1)                                                 | 18700       | False    |
 | 1250/b        | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | False    |
-| 1251          | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | False    |
 | 1251/a        | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | False    |
 | 1251/ab       | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | False    |
 | 1251/abc      | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | False    |
@@ -979,7 +907,6 @@ Date groups: 30
 | 1256/a        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | False    |
 | 1256/ab       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | False    |
 | 1256/abc      | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | False    |
-| 1256/abd      | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | False    |
 | 1256/b        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | False    |
 | 1256/bc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | False    |
 | 1256/bd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30962       | False    |
@@ -992,7 +919,7 @@ Date groups: 30
 | 1263/abcdf    | Dijkdoorbraak                                                                    | 64675       | False    |
 | 1264          | Persoon uit rolstoel gevallen                                                    | None        | False    |
 
-## 2026-12-02 (Count: 246)
+## 2026-12-02 (Count: 243)
 
 | ID            | Name                                                                             | Avg Credits | Inactive |
 | ------------- | -------------------------------------------------------------------------------- | ----------: | -------- |
@@ -1109,7 +1036,6 @@ Date groups: 30
 | 604           | Brand in Silo                                                                    | 5455        | False    |
 | 605           | Brand in Silo                                                                    | 11760       | False    |
 | 612-0         | Brand in nachtclub                                                               | 12200       | False    |
-| 623           | Auto tankstation ingereden                                                       | 1930        | False    |
 | 624           | Onbeheerde bagage gevonden                                                       | 670         | False    |
 | 625           | Onbeheerde bagage gevonden                                                       | 1970        | False    |
 | 633           | Brandwonden door frituurolie                                                     | None        | False    |
@@ -1143,7 +1069,6 @@ Date groups: 30
 | 816           | Vrachtwagen vast in tunnel                                                       | 3480        | False    |
 | 819           | Toezicht/Begeleiding Surfwedstrijd                                               | 7860        | False    |
 | 836-0         | Gaslek bedrijventerrein                                                          | 5470        | False    |
-| 839           | Hevige paniekaanval                                                              | None        | False    |
 | 851-0         | Achtervolging gevaarlijke verdachte                                              | 7380        | False    |
 | 852           | Vliegtuig neergestort                                                            | 3380        | False    |
 | 853           | Vliegtuig neergestort                                                            | 6890        | False    |
@@ -1232,7 +1157,6 @@ Date groups: 30
 | 1229/fg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 47290       | False    |
 | 1233/abd      | Brand in tram (Grip 1)                                                           | 27600       | False    |
 | 1233/ac       | Brand in tram (Grip 1)                                                           | 32287       | False    |
-| 1235          | Woningbrand                                                                      | 2540        | False    |
 | 1242/a        | Rietenkapbrand (Klein)                                                           | 900         | False    |
 | 1245/b        | Rietkapbrand (Grip 1)                                                            | 24275       | False    |
 | 1246          | Rietkapbrand (Grip 2)                                                            | 20110       | False    |
@@ -1243,7 +1167,7 @@ Date groups: 30
 | 1258          | Geit in gierput                                                                  | 500         | False    |
 | 1262          | Dijk dreigt door te breken                                                       | 10490       | False    |
 
-## 2026-12-01 (Count: 129)
+## 2026-12-01 (Count: 128)
 
 | ID            | Name                                                                             | Avg Credits | Inactive |
 | ------------- | -------------------------------------------------------------------------------- | ----------: | -------- |
@@ -1340,7 +1264,6 @@ Date groups: 30
 | 986           | Surfer vermist                                                                   | 4080        | False    |
 | 990           | Oefening brandweerduikers                                                        | 3300        | False    |
 | 1016          | Aanvaring veerpont                                                               | 14730       | False    |
-| 1018          | Assistentie collega                                                              | 840         | False    |
 | 1024          | Auto met pech op vluchtstrook                                                    | 1450        | False    |
 | 1027          | Reanimatie drenkeling                                                            | 1950        | False    |
 | 1030/ab       | Brand bij papierrecyclaar                                                        | 54887       | False    |
@@ -1377,7 +1300,7 @@ Date groups: 30
 | 1257/a        | Varken in gierput                                                                | 1310        | False    |
 | 1263/acf      | Dijkdoorbraak                                                                    | 62325       | False    |
 
-## 2026-11-30 (Count: 79)
+## 2026-11-30 (Count: 78)
 
 | ID            | Name                                                                             | Avg Credits | Inactive |
 | ------------- | -------------------------------------------------------------------------------- | ----------: | -------- |
@@ -1432,7 +1355,6 @@ Date groups: 30
 | 942/b         | Schoolbus te water                                                               | 5450        | False    |
 | 948           | Brand op windmolenpark                                                           | 500         | False    |
 | 948-1         | Brand op windmolenpark                                                           | 11575       | False    |
-| 952-0         | Brand in stadion                                                                 | 7980        | False    |
 | 961/a         | Toezicht Horeca                                                                  | 9545        | False    |
 | 974           | Ontspoorde tram botst tegen gebouw                                               | 19430       | False    |
 | 977           | Begeleiding demonstratie (groot)                                                 | 43135       | False    |

@@ -8,8 +8,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## ambulances (Count: 25)
 
-- Last seen 30 days: 19
-- Old seen: 1
+- Last seen 30 days: 17
+- Old seen: 3
 - Never seen: 5
 
 ### Last Seen 30 Days
@@ -21,7 +21,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 117            | Voetbalwedstrijd, risicowedstrijd                                                | 17910       | 20-11-2026 |
 | 117-0          | Voetbalwedstrijd, risicowedstrijd                                                | 20910       | 01-12-2026 |
 | 118            | Hardloopevenement                                                                | 11880       | 03-12-2026 |
-| 120            | Begeleiding wielrenners                                                          | 5610        | 03-12-2026 |
 | 220            | Open dag, groot                                                                  | 3000        | 02-12-2026 |
 | 594            | Begeleiding demonstratie (groot)                                                 | 35910       | 25-11-2026 |
 | 819            | Toezicht/Begeleiding Surfwedstrijd                                               | 7860        | 02-12-2026 |
@@ -31,7 +30,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 959            | Voetbalwedstrijd, risicowedstrijd                                                | 22510       | 20-11-2026 |
 | 977            | Begeleiding demonstratie (groot)                                                 | 43135       | 30-11-2026 |
 | 1027           | Reanimatie drenkeling                                                            | 1950        | 01-12-2026 |
-| 1031           | Festival                                                                         | 31020       | 03-12-2026 |
 | 1056           | Ontruimingsoefening                                                              | 13170       | 03-12-2026 |
 | 1138           | Grap veroorzaakt hartaanval                                                      | 1180        | 03-12-2026 |
 | 1154           | Brand in graandroger                                                             | 9500        | 30-11-2026 |
@@ -40,7 +38,9 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 120            | Begeleiding wielrenners                                                          | 5610        | 04-12-2026 |
 | 830            | Beveiligen zwemwedstrijd                                                         | 4410        | 26-08-2026 |
+| 1031           | Festival                                                                         | 31020       | 04-12-2026 |
 
 ### Never Seen
 
@@ -96,7 +96,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## at_c (Count: 26)
 
-- Last seen 30 days: 26
+- Last seen 30 days: 24
+- Old seen: 2
 
 ### Last Seen 30 Days
 
@@ -109,7 +110,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 613            | Doorzoeking risicopand                                                           | 4210        | 03-12-2026 |
 | 614            | Verward persoon op dak                                                           | 4390        | 03-12-2026 |
 | 614/a          | Verward persoon op dak                                                           | 5190        | 03-12-2026 |
-| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 03-12-2026 |
 | 771            | Aanhouding georganiseerde misdaad                                                | 6230        | 03-12-2026 |
 | 890            | 500 Politiebureau mijlpaal                                                       | 40000       | 03-12-2026 |
 | 891            | 750 Politiebureau mijlpaal                                                       | 45000       | 03-12-2026 |
@@ -125,14 +125,21 @@ Seen split: last 30 days, old seen, and never seen.
 | 1044           | Overval tankstation met gijzeling                                                | 7400        | 03-12-2026 |
 | 1044/a         | Overval tankstation met gijzeling                                                | 8200        | 03-12-2026 |
 | 1054-1         | Explosief gevonden in winkelcentrum                                              | 20280       | 02-12-2026 |
-| 1062-0         | School shooting                                                                  | 9130        | 03-12-2026 |
 | 1062-1         | School shooting                                                                  | 12570       | 29-11-2026 |
 | 1167           | Vermoeden van opslag grote partij illegaal vuurwerk                              | 8380        | 03-12-2026 |
+
+### Old Seen
+
+| ID             | Name                                                                             | Avg Credits | Last Seen  |
+| -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 04-12-2026 |
+| 1062-0         | School shooting                                                                  | 9130        | 04-12-2026 |
 
 
 ## at_m (Count: 26)
 
-- Last seen 30 days: 26
+- Last seen 30 days: 24
+- Old seen: 2
 
 ### Last Seen 30 Days
 
@@ -145,7 +152,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 613            | Doorzoeking risicopand                                                           | 4210        | 03-12-2026 |
 | 614            | Verward persoon op dak                                                           | 4390        | 03-12-2026 |
 | 614/a          | Verward persoon op dak                                                           | 5190        | 03-12-2026 |
-| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 03-12-2026 |
 | 771            | Aanhouding georganiseerde misdaad                                                | 6230        | 03-12-2026 |
 | 890            | 500 Politiebureau mijlpaal                                                       | 40000       | 03-12-2026 |
 | 891            | 750 Politiebureau mijlpaal                                                       | 45000       | 03-12-2026 |
@@ -161,14 +167,21 @@ Seen split: last 30 days, old seen, and never seen.
 | 1044           | Overval tankstation met gijzeling                                                | 7400        | 03-12-2026 |
 | 1044/a         | Overval tankstation met gijzeling                                                | 8200        | 03-12-2026 |
 | 1054-1         | Explosief gevonden in winkelcentrum                                              | 20280       | 02-12-2026 |
-| 1062-0         | School shooting                                                                  | 9130        | 03-12-2026 |
 | 1062-1         | School shooting                                                                  | 12570       | 29-11-2026 |
 | 1167           | Vermoeden van opslag grote partij illegaal vuurwerk                              | 8380        | 03-12-2026 |
+
+### Old Seen
+
+| ID             | Name                                                                             | Avg Credits | Last Seen  |
+| -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 04-12-2026 |
+| 1062-0         | School shooting                                                                  | 9130        | 04-12-2026 |
 
 
 ## at_o (Count: 28)
 
-- Last seen 30 days: 28
+- Last seen 30 days: 26
+- Old seen: 2
 
 ### Last Seen 30 Days
 
@@ -181,7 +194,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 613            | Doorzoeking risicopand                                                           | 4210        | 03-12-2026 |
 | 614            | Verward persoon op dak                                                           | 4390        | 03-12-2026 |
 | 614/a          | Verward persoon op dak                                                           | 5190        | 03-12-2026 |
-| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 03-12-2026 |
 | 771            | Aanhouding georganiseerde misdaad                                                | 6230        | 03-12-2026 |
 | 855            | Observatie                                                                       | 5790        | 29-11-2026 |
 | 855/a          | Observatie                                                                       | 6590        | 17-11-2026 |
@@ -199,15 +211,21 @@ Seen split: last 30 days, old seen, and never seen.
 | 1044           | Overval tankstation met gijzeling                                                | 7400        | 03-12-2026 |
 | 1044/a         | Overval tankstation met gijzeling                                                | 8200        | 03-12-2026 |
 | 1054-1         | Explosief gevonden in winkelcentrum                                              | 20280       | 02-12-2026 |
-| 1062-0         | School shooting                                                                  | 9130        | 03-12-2026 |
 | 1062-1         | School shooting                                                                  | 12570       | 29-11-2026 |
 | 1167           | Vermoeden van opslag grote partij illegaal vuurwerk                              | 8380        | 03-12-2026 |
+
+### Old Seen
+
+| ID             | Name                                                                             | Avg Credits | Last Seen  |
+| -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 04-12-2026 |
+| 1062-0         | School shooting                                                                  | 9130        | 04-12-2026 |
 
 
 ## battalion_chief_vehicles (Count: 2283)
 
-- Last seen 30 days: 1007
-- Old seen: 209
+- Last seen 30 days: 967
+- Old seen: 249
 - Never seen: 1067
 
 ### Last Seen 30 Days
@@ -226,7 +244,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 22             | Brandend dak                                                                     | 2700        | 03-12-2026 |
 | 25             | Verkeersongeval met beknelling                                                   | 2440        | 03-12-2026 |
 | 25/a           | Verkeersongeval met beknelling                                                   | 3240        | 03-12-2026 |
-| 26             | Brand in supermarkt                                                              | 3550        | 03-12-2026 |
 | 28             | Brand in landbouwschuur                                                          | 1600        | 01-12-2026 |
 | 29             | Brand in werkplaats (Groot)                                                      | 4640        | 03-12-2026 |
 | 32             | Schoorsteenbrand woning met rietenkap                                            | 1350        | 03-12-2026 |
@@ -287,7 +304,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 155            | Gaslekkage                                                                       | 890         | 03-12-2026 |
@@ -373,18 +389,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 300            | Brandend plezierjacht                                                            | 1450        | 02-12-2026 |
 | 303            | Brand in kantoorgebouw                                                           | 2200        | 03-12-2026 |
 | 304            | Brand in kantoorgebouw                                                           | 4730        | 03-12-2026 |
-| 305            | Verkeersongeval met touringcar                                                   | 3190        | 03-12-2026 |
-| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 03-12-2026 |
-| 306            | Verkeersongeval met touringcar                                                   | 4400        | 03-12-2026 |
 | 306-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307            | Verkeersongeval met touringcar                                                   | 7230        | 03-12-2026 |
 | 307-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 03-12-2026 |
 | 307-1          | Verkeersongeval met touringcar                                                   | 13470       | 03-12-2026 |
 | 307-1/a        | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2          | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2/a        | Verkeersongeval met touringcar                                                   | 15070       | 03-12-2026 |
-| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 03-12-2026 |
 | 308            | Natuurbrand (Grip 3)                                                             | 35822       | 02-12-2026 |
 | 308/a          | Natuurbrand (Grip 3)                                                             | 48465       | 03-12-2026 |
 | 308/ab         | Natuurbrand (Grip 3)                                                             | 49465       | 03-12-2026 |
@@ -408,7 +418,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 320            | Brand op binnenvaartschip                                                        | 5150        | 02-12-2026 |
 | 320-0          | Brand op binnenvaartschip                                                        | 6850        | 03-12-2026 |
 | 322            | Brandende wegberm                                                                | 2350        | 03-12-2026 |
-| 326            | Brand in landbouwschuur                                                          | 5635        | 03-12-2026 |
 | 326-0          | Brand in landbouwschuur                                                          | 6485        | 30-11-2026 |
 | 327            | Brand in landbouwschuur                                                          | 8760        | 01-12-2026 |
 | 327-0          | Brand in landbouwschuur                                                          | 11310       | 03-12-2026 |
@@ -446,7 +455,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 370            | Verkeersongeval met vrachtwagen en fietser                                       | 1200        | 03-12-2026 |
 | 370-0          | Verkeersongeval met vrachtwagen en fietser                                       | 2890        | 03-12-2026 |
 | 371            | Verlaten slee langs waterkant                                                    | 1510        | 03-12-2026 |
-| 375            | Persoon bekneld onder kerstpakketten                                             | 1420        | 03-12-2026 |
 | 376            | Persoon te water                                                                 | 3000        | 01-12-2026 |
 | 377            | Persoon te water                                                                 | 5200        | 02-12-2026 |
 | 377/a          | Persoon te water                                                                 | 6000        | 20-11-2026 |
@@ -460,7 +468,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 391            | Brand bij afvalverwerker (Middel)                                                | 1940        | 02-12-2026 |
 | 392            | Brand bij afvalverwerker (Groot)                                                 | 5600        | 03-12-2026 |
 | 393            | Brand bij afvalverwerker (Zeer Groot)                                            | 7100        | 03-12-2026 |
-| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 03-12-2026 |
 | 394/a          | Brand bij afvalverwerker (Grip 1)                                                | 11637       | 03-12-2026 |
 | 394/ab         | Brand bij afvalverwerker (Grip 1)                                                | 12637       | 02-12-2026 |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
@@ -470,8 +477,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
@@ -505,7 +510,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 432            | Persoon bekneld onder heftruck                                                   | 1050        | 03-12-2026 |
 | 433            | Lekkende tankwagen                                                               | 1200        | 01-12-2026 |
 | 434            | Lekkende tankwagen                                                               | 3800        | 03-12-2026 |
-| 435-0          | Lekkende tankwagen                                                               | 7510        | 03-12-2026 |
 | 436            | Persoon te water                                                                 | 900         | 02-12-2026 |
 | 437            | Persoon te water                                                                 | 1150        | 03-12-2026 |
 | 438            | Duiker vermist                                                                   | 850         | 01-12-2026 |
@@ -524,7 +528,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 462            | Drugsafval aangetroffen                                                          | 3590        | 03-12-2026 |
 | 463            | Verdachte vaten aangetroffen                                                     | 3590        | 03-12-2026 |
 | 463/a          | Verdachte vaten aangetroffen                                                     | 4390        | 01-12-2026 |
-| 464            | Stankoverlast                                                                    | 550         | 03-12-2026 |
 | 465            | Brand in verzorgingshuis                                                         | 950         | 03-12-2026 |
 | 466            | Brand in verzorgingshuis                                                         | 1600        | 02-12-2026 |
 | 467            | Brand in verzorgingshuis                                                         | 2750        | 03-12-2026 |
@@ -559,7 +562,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 508-0          | Brand in fabriekshal                                                             | 8210        | 03-12-2026 |
 | 509-0          | Brand in fabriekshal                                                             | 11630       | 03-12-2026 |
 | 511            | Brand in schuurtje                                                               | 1850        | 03-12-2026 |
-| 513            | Brand in garagebox                                                               | 1900        | 03-12-2026 |
 | 515            | Aanvaring vrachtschip met waterbus (Grip 3)                                      | 4680        | 27-11-2026 |
 | 515/a          | Aanvaring vrachtschip met waterbus (Grip 3)                                      | 6600        | 27-11-2026 |
 | 515/b          | Aanvaring vrachtschip met waterbus (Grip 3)                                      | 5580        | 29-11-2026 |
@@ -571,7 +573,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 519/a          | Aanvaring vrachtschip met passagiersschip (Grip 4)                               | 20162       | 02-12-2026 |
 | 519/ab         | Aanvaring vrachtschip met passagiersschip (Grip 4)                               | 21287       | 27-11-2026 |
 | 542            | Verkeersongeval door gladheid                                                    | 1010        | 03-12-2026 |
-| 543            | Verkeersongeval door gladheid                                                    | 1010        | 03-12-2026 |
 | 548            | Steekincident (groot)                                                            | 6000        | 03-12-2026 |
 | 549            | Steekincident (groot)                                                            | 6000        | 03-12-2026 |
 | 551            | Brand in theater                                                                 | 1600        | 29-11-2026 |
@@ -601,7 +602,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 612            | Brand in nachtclub                                                               | 11350       | 03-12-2026 |
 | 612-0          | Brand in nachtclub                                                               | 12200       | 02-12-2026 |
 | 622            | Auto tankstation ingereden                                                       | 2610        | 03-12-2026 |
-| 623            | Auto tankstation ingereden                                                       | 1930        | 02-12-2026 |
 | 627            | Kind vast in hek                                                                 | 1420        | 03-12-2026 |
 | 628            | Kind vast in klimtoestel                                                         | 1420        | 03-12-2026 |
 | 629            | Lek/zinken plezierjacht                                                          | 2320        | 22-11-2026 |
@@ -632,8 +632,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 714            | Brand in hooischuur                                                              | 13595       | 02-12-2026 |
 | 714-0          | Brand in hooischuur                                                              | 15295       | 03-12-2026 |
 | 715            | Akkerbrand                                                                       | 2515        | 03-12-2026 |
-| 716            | Akkerbrand                                                                       | 10330       | 03-12-2026 |
-| 717            | Akkerbrand                                                                       | 16895       | 03-12-2026 |
 | 722            | Explosie in woonhuis                                                             | 3040        | 03-12-2026 |
 | 723            | Explosie in woonhuis                                                             | 5410        | 03-12-2026 |
 | 723-0          | Explosie in woonhuis                                                             | 6210        | 03-12-2026 |
@@ -687,9 +685,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 871-0          | Brandende tankwagen                                                              | 1280        | 03-12-2026 |
 | 871-1          | Brandende tankwagen                                                              | 1940        | 03-12-2026 |
 | 871-2          | Brandende tankwagen                                                              | 2940        | 02-12-2026 |
-| 871-3          | Brandende tankwagen                                                              | 8980        | 03-12-2026 |
 | 875            | Personen onwel in school                                                         | 10290       | 02-12-2026 |
-| 877-1          | Nablussen                                                                        | 1350        | 03-12-2026 |
 | 880            | Duinbrand (Grip 2)                                                               | 40884       | 03-12-2026 |
 | 880/a          | Duinbrand (Grip 2)                                                               | 51855       | 03-12-2026 |
 | 880/ab         | Duinbrand (Grip 2)                                                               | 52855       | 01-12-2026 |
@@ -720,15 +716,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/f          | Brand in vuurwerkopslag                                                          | 49870       | 25-11-2026 |
 | 885/fg         | Brand in vuurwerkopslag                                                          | 50470       | 03-12-2026 |
 | 885/g          | Brand in vuurwerkopslag                                                          | 49270       | 02-12-2026 |
-| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 03-12-2026 |
 | 888            | 250 Ambulancestandplaats mijlpaal                                                | 20000       | 03-12-2026 |
 | 889            | 500 Ambulancestandplaats mijlpaal                                                | 30000       | 03-12-2026 |
 | 890            | 500 Politiebureau mijlpaal                                                       | 40000       | 03-12-2026 |
 | 891            | 750 Politiebureau mijlpaal                                                       | 45000       | 03-12-2026 |
 | 892            | 1000 Politiebureau mijlpaal                                                      | 50000       | 02-12-2026 |
-| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 03-12-2026 |
 | 894            | 750 Brandweerkazerne mijlpaal                                                    | 38370       | 03-12-2026 |
-| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 03-12-2026 |
 | 899            | Aanrijding bus en tram                                                           | 9620        | 03-12-2026 |
 | 899/a          | Aanrijding bus en tram                                                           | 10620       | 20-11-2026 |
 | 899/ab         | Aanrijding bus en tram                                                           | 15770       | 22-11-2026 |
@@ -800,7 +793,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 948-1          | Brand op windmolenpark                                                           | 11575       | 30-11-2026 |
 | 949            | Personen vast in achtbaan                                                        | 7600        | 02-12-2026 |
 | 952            | Brand in stadion                                                                 | 1520        | 02-12-2026 |
-| 952-0          | Brand in stadion                                                                 | 7980        | 30-11-2026 |
 | 952-1          | Brand in stadion                                                                 | 25160       | 02-12-2026 |
 | 952-2          | Brand in stadion                                                                 | 37440       | 22-11-2026 |
 | 974            | Ontspoorde tram botst tegen gebouw                                               | 19430       | 30-11-2026 |
@@ -924,7 +916,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1125/a         | Vuilniswagen aangestoken                                                         | 4800        | 03-12-2026 |
 | 1128           | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 10970       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1129           | Achtervolging eindigt met botstende verdachte in supermarkt, waterleiding breekt | 4530        | 03-12-2026 |
 | 1135           | Persoon onwel in hijskraan                                                       | 4620        | 01-12-2026 |
@@ -933,7 +924,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1145           | Brand in Bibliotheek                                                             | 7925        | 03-12-2026 |
 | 1154           | Brand in graandroger                                                             | 9500        | 30-11-2026 |
 | 1156           | Brand in serverruimte (Klein)                                                    | 1940        | 03-12-2026 |
-| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 03-12-2026 |
 | 1158           | Brand in serverruimte (Groot)                                                    | 13265       | 03-12-2026 |
 | 1160           | Brandende laadpaal                                                               | 2035        | 03-12-2026 |
 | 1163           | Explosie luchthaven                                                              | 19810       | 03-12-2026 |
@@ -947,11 +937,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1181           | Chloorgas ontsnapt                                                               | 9560        | 03-12-2026 |
 | 1183           | Peperkoekhuis in brand                                                           | 3050        | 03-12-2026 |
 | 1184           | Voetganger aangereden door rendier                                               | 1250        | 03-12-2026 |
-| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 03-12-2026 |
 | 1189           | Aanhanger losgeschoten                                                           | 3450        | 02-12-2026 |
-| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 03-12-2026 |
-| 1191-0         | Nablussen natuur                                                                 | 1770        | 03-12-2026 |
-| 1191-1         | Nablussen natuur                                                                 | 2110        | 03-12-2026 |
 | 1193           | Brand in appartementencomplex                                                    | 4370        | 02-12-2026 |
 | 1196           | Brand in meubelzaak                                                              | 12270       | 02-12-2026 |
 | 1199           | Brand partycentrum                                                               | 10640       | 02-12-2026 |
@@ -1109,7 +1095,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1231/a         | Brand in tram (Middel)                                                           | 3180        | 03-12-2026 |
 | 1232           | Brand in tram (Groot)                                                            | 9240        | 03-12-2026 |
 | 1232/a         | Brand in tram (Groot)                                                            | 13190       | 03-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -1124,19 +1109,15 @@ Seen split: last 30 days, old seen, and never seen.
 | 1233/c         | Brand in tram (Grip 1)                                                           | 22880       | 03-12-2026 |
 | 1233/d         | Brand in tram (Grip 1)                                                           | 18330       | 01-12-2026 |
 | 1234           | Woonhuis ingestort                                                               | 12260       | 03-12-2026 |
-| 1235           | Woningbrand                                                                      | 2540        | 02-12-2026 |
 | 1237           | Personen opgesloten in sauna                                                     | 2610        | 03-12-2026 |
 | 1239           | Brand in diervoerfabriek (Middel)                                                | 2280        | 03-12-2026 |
-| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1243           | Rietkapbrand (Middel)                                                            | 2350        | 03-12-2026 |
 | 1243/a         | Rietkapbrand (Middel)                                                            | 2750        | 03-12-2026 |
 | 1244           | Rietkapbrand (Groot)                                                             | 7830        | 03-12-2026 |
 | 1244/a         | Rietkapbrand (Groot)                                                             | 8230        | 01-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -1149,7 +1130,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -1168,7 +1148,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -1194,7 +1173,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -1226,8 +1204,10 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 26             | Brand in supermarkt                                                              | 3550        | 04-12-2026 |
 | 59             | Brand in opslagloods                                                             | 13710       | 13-10-2026 |
 | 100/abc        | Ammoniakalarm in opslagloods                                                     | 9820        | 16-10-2026 |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 145            | Natuurbrand                                                                      | 70194       | 03-10-2026 |
 | 147            | Brandend pompoenveld                                                             | 1010        | 02-11-2026 |
 | 181/a          | Verkeersongeval met beknelling                                                   | 2890        | 14-08-2026 |
@@ -1235,18 +1215,38 @@ Seen split: last 30 days, old seen, and never seen.
 | 234            | Vliegtuig neergestort                                                            | 15120       | 13-10-2026 |
 | 252/a          | Vrachtwagen te water                                                             | 4630        | 28-07-2026 |
 | 252/ab         | Vrachtwagen te water                                                             | 4930        | 01-09-2026 |
+| 305            | Verkeersongeval met touringcar                                                   | 3190        | 04-12-2026 |
+| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 04-12-2026 |
+| 306            | Verkeersongeval met touringcar                                                   | 4400        | 04-12-2026 |
+| 307            | Verkeersongeval met touringcar                                                   | 7230        | 04-12-2026 |
+| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 04-12-2026 |
+| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 04-12-2026 |
 | 312/ab         | Lekkende goederenwagon (Groot)                                                   | 7070        | 09-10-2026 |
+| 326            | Brand in landbouwschuur                                                          | 5635        | 04-12-2026 |
 | 347            | Brand bij afvalverwerker                                                         | 17500       | 13-10-2026 |
+| 375            | Persoon bekneld onder kerstpakketten                                             | 1420        | 04-12-2026 |
+| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 435            | Lekkende tankwagen                                                               | 6660        | 03-10-2026 |
+| 435-0          | Lekkende tankwagen                                                               | 7510        | 04-12-2026 |
+| 464            | Stankoverlast                                                                    | 550         | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
+| 513            | Brand in garagebox                                                               | 1900        | 04-12-2026 |
 | 518            | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 9200        | 26-10-2026 |
 | 518/a          | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 12250       | 22-10-2026 |
+| 543            | Verkeersongeval door gladheid                                                    | 1010        | 04-12-2026 |
 | 580            | Ingestort konijnenhol                                                            | 2440        | 08-07-2026 |
 | 583            | Lekkende chocoladevrachtwagen                                                    | 5000        | 08-07-2026 |
 | 586            | Gekantelde paaseivrachtwagen                                                     | 1420        | 08-07-2026 |
 | 588            | Paashaas in een kraan                                                            | 1690        | 08-07-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
+| 623            | Auto tankstation ingereden                                                       | 1930        | 04-12-2026 |
+| 716            | Akkerbrand                                                                       | 10330       | 04-12-2026 |
+| 717            | Akkerbrand                                                                       | 16895       | 04-12-2026 |
+| 871-3          | Brandende tankwagen                                                              | 8980        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
+| 877-1          | Nablussen                                                                        | 1350        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
 | 885/acef       | Brand in vuurwerkopslag                                                          | 56670       | 09-07-2026 |
@@ -1262,6 +1262,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/cf         | Brand in vuurwerkopslag                                                          | 55070       | 31-10-2026 |
 | 885/de         | Brand in vuurwerkopslag                                                          | 50120       | 30-10-2026 |
 | 885/df         | Brand in vuurwerkopslag                                                          | 50520       | 02-11-2026 |
+| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 04-12-2026 |
+| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 04-12-2026 |
+| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 04-12-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
 | 901/abcde      | Trein ontspoord                                                                  | 39337       | 28-08-2026 |
@@ -1309,6 +1312,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 929/ce         | Brand in gasverdeelstation                                                       | 32360       | 31-10-2026 |
 | 936            | Bliksem treft konijnenhol                                                        | 2600        | 08-07-2026 |
 | 942/ab         | Schoolbus te water                                                               | 5750        | 16-10-2026 |
+| 952-0          | Brand in stadion                                                                 | 7980        | 04-12-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 965            | Crash op Circuit                                                                 | 2090        | 23-08-2026 |
 | 974/a          | Ontspoorde tram botst tegen gebouw                                               | 20230       | 28-10-2026 |
@@ -1362,8 +1366,14 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1141           | Brand in chocolade-eierenfabriek                                                 | 13755       | 08-07-2026 |
+| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 04-12-2026 |
 | 1177           | Massale paniek bij halloween parade                                              | 5200        | 02-11-2026 |
+| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 04-12-2026 |
+| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 04-12-2026 |
+| 1191-0         | Nablussen natuur                                                                 | 1770        | 04-12-2026 |
+| 1191-1         | Nablussen natuur                                                                 | 2110        | 04-12-2026 |
 | 1197           | Vrachtwagen met eierpunch gekanteld                                              | 1760        | 08-07-2026 |
 | 1202/b         | Brand in ziekenhuis (Grip 1)                                                     | 13380       | 13-08-2026 |
 | 1203/ab        | Brand in ziekenhuis (Grip 2)                                                     | 28562       | 03-10-2026 |
@@ -1435,6 +1445,14 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1235           | Woningbrand                                                                      | 2540        | 04-12-2026 |
+| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -2511,8 +2529,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## bike_police (Count: 99)
 
-- Last seen 30 days: 89
-- Old seen: 4
+- Last seen 30 days: 84
+- Old seen: 9
 - Never seen: 6
 
 ### Last Seen 30 Days
@@ -2523,7 +2541,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 243            | Verdachte situatie                                                               | 750         | 03-12-2026 |
 | 243/a          | Verdachte situatie                                                               | 1550        | 03-12-2026 |
 | 669            | Toezicht Park                                                                    | 2110        | 03-12-2026 |
-| 670            | Toezicht Winkelcentrum                                                           | 2210        | 03-12-2026 |
 | 670/a          | Toezicht Winkelcentrum                                                           | 3010        | 13-11-2026 |
 | 671            | Toezicht Horeca                                                                  | 7245        | 24-11-2026 |
 | 671-0          | Toezicht Horeca                                                                  | 8745        | 26-11-2026 |
@@ -2533,7 +2550,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 687-0          | Brand zonnepanelen                                                               | 12750       | 02-12-2026 |
 | 687-1          | Brand zonnepanelen                                                               | 19100       | 02-12-2026 |
 | 687-2          | Brand zonnepanelen                                                               | 26740       | 03-12-2026 |
-| 721            | Spontane opstand                                                                 | 9380        | 03-12-2026 |
 | 721/a          | Spontane opstand                                                                 | 10180       | 27-11-2026 |
 | 763            | Toezicht bij manifestatie                                                        | 4715        | 02-12-2026 |
 | 763/a          | Toezicht bij manifestatie                                                        | 5515        | 04-11-2026 |
@@ -2581,7 +2597,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 948-1          | Brand op windmolenpark                                                           | 11575       | 30-11-2026 |
 | 951            | Vechtpartij horecagebied                                                         | 2570        | 03-12-2026 |
 | 951/a          | Vechtpartij horecagebied                                                         | 3570        | 01-12-2026 |
-| 952-0          | Brand in stadion                                                                 | 7980        | 30-11-2026 |
 | 952-1          | Brand in stadion                                                                 | 25160       | 02-12-2026 |
 | 952-2          | Brand in stadion                                                                 | 37440       | 22-11-2026 |
 | 955            | Verkeersruzie loopt uit de hand                                                  | 3955        | 03-12-2026 |
@@ -2592,13 +2607,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 1019-1         | Brand in sauna                                                                   | 13015       | 03-12-2026 |
 | 1022-0         | Omgevallen hijskraan                                                             | 10890       | 03-12-2026 |
 | 1026-1         | Brand in bioscoop                                                                | 24370       | 03-12-2026 |
-| 1031           | Festival                                                                         | 31020       | 03-12-2026 |
 | 1052-2         | Brand overheidsgebouw                                                            | 18620       | 03-12-2026 |
 | 1052-3         | Brand overheidsgebouw                                                            | 26540       | 03-12-2026 |
 | 1052-4         | Brand overheidsgebouw                                                            | 36110       | 03-12-2026 |
 | 1054-0         | Explosief gevonden in winkelcentrum                                              | 6645        | 03-12-2026 |
 | 1054-1         | Explosief gevonden in winkelcentrum                                              | 20280       | 02-12-2026 |
-| 1062-0         | School shooting                                                                  | 9130        | 03-12-2026 |
 | 1062-1         | School shooting                                                                  | 12570       | 29-11-2026 |
 | 1134           | Scootmobiel te water                                                             | 4240        | 30-11-2026 |
 | 1135           | Persoon onwel in hijskraan                                                       | 4620        | 01-12-2026 |
@@ -2613,10 +2626,15 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 670            | Toezicht Winkelcentrum                                                           | 2210        | 04-12-2026 |
+| 721            | Spontane opstand                                                                 | 9380        | 04-12-2026 |
 | 897-0/a        | Rellen na stadsderby                                                             | 17355       | 27-08-2026 |
+| 952-0          | Brand in stadion                                                                 | 7980        | 04-12-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 963            | Grote alcoholcontrole bij race-evenement                                         | 12390       | 23-08-2026 |
 | 966            | Aanhouding persoon zonder geldig toegangsbewijs                                  | 775         | 24-08-2026 |
+| 1031           | Festival                                                                         | 31020       | 04-12-2026 |
+| 1062-0         | School shooting                                                                  | 9130        | 04-12-2026 |
 
 ### Never Seen
 
@@ -2923,8 +2941,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## brush_truck (Count: 62)
 
-- Last seen 30 days: 61
-- Old seen: 1
+- Last seen 30 days: 60
+- Old seen: 2
 
 ### Last Seen 30 Days
 
@@ -2943,7 +2961,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 214            | Bosbrand (Middel)                                                                | 1420        | 03-12-2026 |
@@ -2996,6 +3013,7 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 145            | Natuurbrand                                                                      | 70194       | 03-10-2026 |
 
 
@@ -3128,8 +3146,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## care_service_command (Count: 812)
 
-- Last seen 30 days: 216
-- Old seen: 85
+- Last seen 30 days: 211
+- Old seen: 90
 - Never seen: 511
 
 ### Last Seen 30 Days
@@ -3138,7 +3156,6 @@ Seen split: last 30 days, old seen, and never seen.
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
 | 143/a          | Natuurbrand (Grip 1)                                                             | 30252       | 03-12-2026 |
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 209/a          | Aanvaring vrachtschip met vlet (Grip 3)                                          | 4912        | 26-11-2026 |
 | 210/a          | Aanvaring vrachtschip met kajuitboot (Grip 3)                                    | 5975        | 23-11-2026 |
@@ -3161,8 +3178,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
 | 394/ac         | Brand bij afvalverwerker (Grip 1)                                                | 12387       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 428/a          | Brand in bouwmarkt (Grip 1)                                                      | 12187       | 03-12-2026 |
 | 428/ab         | Brand in bouwmarkt (Grip 1)                                                      | 13187       | 01-12-2026 |
@@ -3318,7 +3333,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1245/bd        | Rietkapbrand (Grip 1)                                                            | 25025       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
 | 1246/bc        | Rietkapbrand (Grip 2)                                                            | 29325       | 27-11-2026 |
 | 1250/ab        | Blikseminslag rietenkap (Grip 1)                                                 | 26312       | 03-12-2026 |
@@ -3337,7 +3351,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1255/bc        | Brand in rietenkap na werkzaamheden (Grip 1)                                     | 24200       | 02-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
 | 1256/bd        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30962       | 03-12-2026 |
@@ -3357,6 +3370,9 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 518/a          | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 12250       | 22-10-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/bc         | Brand in vuurwerkopslag                                                          | 71025       | 21-10-2026 |
@@ -3442,6 +3458,8 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/be        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 44675       | 07-08-2026 |
 | 1229/bef       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 51800       | 21-10-2026 |
 | 1229/bfg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 62800       | 02-10-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -3962,7 +3980,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## coastal_boat (Count: 25)
 
-- Last seen 30 days: 21
+- Last seen 30 days: 18
+- Old seen: 3
 - Never seen: 4
 
 ### Last Seen 30 Days
@@ -3977,7 +3996,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 796-1          | Zoekactie vermist persoon                                                        | 5740        | 10-11-2026 |
 | 804-1          | Grote zoekactie vermist persoon                                                  | 9550        | 29-11-2026 |
 | 854-0          | Ongeval waterscooter                                                             | 4980        | 28-11-2026 |
-| 983            | Zeiljacht in problemen                                                           | 3080        | 03-12-2026 |
 | 985            | Olietanker in de problemen                                                       | 19360       | 03-12-2026 |
 | 986            | Surfer vermist                                                                   | 4080        | 01-12-2026 |
 | 987            | Schipbreukeling vermist                                                          | 5880        | 02-12-2026 |
@@ -3985,11 +4003,17 @@ Seen split: last 30 days, old seen, and never seen.
 | 1016           | Aanvaring veerpont                                                               | 14730       | 01-12-2026 |
 | 1016/a         | Aanvaring veerpont                                                               | 15530       | 29-11-2026 |
 | 1016/b         | Aanvaring veerpont                                                               | 15630       | 03-12-2026 |
-| 1035           | Verward persoon dreigt van boord te springen                                     | 1230        | 03-12-2026 |
 | 1035/a         | Verward persoon dreigt van boord te springen                                     | 2030        | 29-11-2026 |
 | 1046           | Verstekeling aan boord                                                           | 3030        | 03-12-2026 |
-| 1053           | Zuurstofgebrek aan boord schip                                                   | 4480        | 03-12-2026 |
 | 1137           | Man over boord                                                                   | 5780        | 03-12-2026 |
+
+### Old Seen
+
+| ID             | Name                                                                             | Avg Credits | Last Seen  |
+| -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 983            | Zeiljacht in problemen                                                           | 3080        | 04-12-2026 |
+| 1035           | Verward persoon dreigt van boord te springen                                     | 1230        | 04-12-2026 |
+| 1053           | Zuurstofgebrek aan boord schip                                                   | 4480        | 04-12-2026 |
 
 ### Never Seen
 
@@ -4003,7 +4027,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## coastal_guard_boat (Count: 20)
 
-- Last seen 30 days: 18
+- Last seen 30 days: 17
+- Old seen: 1
 - Never seen: 2
 
 ### Last Seen 30 Days
@@ -4025,9 +4050,14 @@ Seen split: last 30 days, old seen, and never seen.
 | 1016/a         | Aanvaring veerpont                                                               | 15530       | 29-11-2026 |
 | 1016/b         | Aanvaring veerpont                                                               | 15630       | 03-12-2026 |
 | 1046           | Verstekeling aan boord                                                           | 3030        | 03-12-2026 |
-| 1053           | Zuurstofgebrek aan boord schip                                                   | 4480        | 03-12-2026 |
 | 1137           | Man over boord                                                                   | 5780        | 03-12-2026 |
 | 1166           | Diepzeemijn aangetroffen                                                         | 4810        | 01-12-2026 |
+
+### Old Seen
+
+| ID             | Name                                                                             | Avg Credits | Last Seen  |
+| -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 1053           | Zuurstofgebrek aan boord schip                                                   | 4480        | 04-12-2026 |
 
 ### Never Seen
 
@@ -4039,7 +4069,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## coastal_helicopter (Count: 23)
 
-- Last seen 30 days: 20
+- Last seen 30 days: 18
+- Old seen: 2
 - Never seen: 3
 
 ### Last Seen 30 Days
@@ -4057,15 +4088,20 @@ Seen split: last 30 days, old seen, and never seen.
 | 796-1          | Zoekactie vermist persoon                                                        | 5740        | 10-11-2026 |
 | 804-1          | Grote zoekactie vermist persoon                                                  | 9550        | 29-11-2026 |
 | 854-0          | Ongeval waterscooter                                                             | 4980        | 28-11-2026 |
-| 983            | Zeiljacht in problemen                                                           | 3080        | 03-12-2026 |
 | 984            | Drugssmokkel op zee                                                              | 4980        | 03-12-2026 |
 | 986            | Surfer vermist                                                                   | 4080        | 01-12-2026 |
 | 987            | Schipbreukeling vermist                                                          | 5880        | 02-12-2026 |
 | 1016           | Aanvaring veerpont                                                               | 14730       | 01-12-2026 |
 | 1016/a         | Aanvaring veerpont                                                               | 15530       | 29-11-2026 |
 | 1016/b         | Aanvaring veerpont                                                               | 15630       | 03-12-2026 |
-| 1053           | Zuurstofgebrek aan boord schip                                                   | 4480        | 03-12-2026 |
 | 1137           | Man over boord                                                                   | 5780        | 03-12-2026 |
+
+### Old Seen
+
+| ID             | Name                                                                             | Avg Credits | Last Seen  |
+| -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 983            | Zeiljacht in problemen                                                           | 3080        | 04-12-2026 |
+| 1053           | Zuurstofgebrek aan boord schip                                                   | 4480        | 04-12-2026 |
 
 ### Never Seen
 
@@ -4078,8 +4114,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## detention_unit (Count: 52)
 
-- Last seen 30 days: 45
-- Old seen: 6
+- Last seen 30 days: 43
+- Old seen: 8
 - Never seen: 1
 
 ### Last Seen 30 Days
@@ -4100,7 +4136,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 493-1          | Ongeregeldheden voetbalsupporters horeca                                         | 3720        | 03-12-2026 |
 | 493-2          | Ongeregeldheden voetbalsupporters horeca                                         | 4720        | 22-11-2026 |
 | 594            | Begeleiding demonstratie (groot)                                                 | 35910       | 25-11-2026 |
-| 721            | Spontane opstand                                                                 | 9380        | 03-12-2026 |
 | 721/a          | Spontane opstand                                                                 | 10180       | 27-11-2026 |
 | 764            | Opbreken manifestatie                                                            | 10365       | 03-12-2026 |
 | 764/a          | Opbreken manifestatie                                                            | 11165       | 28-11-2026 |
@@ -4130,18 +4165,19 @@ Seen split: last 30 days, old seen, and never seen.
 | 992/a          | Gijzeling                                                                        | 10730       | 03-12-2026 |
 | 1002           | Blokkade door boze menigte                                                       | 14530       | 03-12-2026 |
 | 1002/a         | Blokkade door boze menigte                                                       | 15330       | 03-12-2026 |
-| 1185           | Protesterende elven                                                              | 5640        | 03-12-2026 |
 
 ### Old Seen
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 721            | Spontane opstand                                                                 | 9380        | 04-12-2026 |
 | 897-0/a        | Rellen na stadsderby                                                             | 17355       | 27-08-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 968            | Uit de handgelopen overwinningsfeest                                             | 7740        | 24-08-2026 |
 | 980            | Uit de hand gelopen manifestatie                                                 | 45080       | 17-09-2026 |
 | 1084           | Supporters met vuurwerk op tribune                                               | 1200        | 20-07-2026 |
 | 1142           | Onaangekondigde paashaasstaking                                                  | 7500        | 08-07-2026 |
+| 1185           | Protesterende elven                                                              | 5640        | 04-12-2026 |
 
 ### Never Seen
 
@@ -4873,8 +4909,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## drone_fire (Count: 828)
 
-- Last seen 30 days: 214
-- Old seen: 97
+- Last seen 30 days: 209
+- Old seen: 102
 - Never seen: 517
 
 ### Last Seen 30 Days
@@ -4901,8 +4937,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
 | 394/b          | Brand bij afvalverwerker (Grip 1)                                                | 9510        | 03-12-2026 |
 | 394/bc         | Brand bij afvalverwerker (Grip 1)                                                | 10110       | 30-11-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 428/ab         | Brand in bouwmarkt (Grip 1)                                                      | 13187       | 01-12-2026 |
 | 428/b          | Brand in bouwmarkt (Grip 1)                                                      | 9950        | 23-11-2026 |
@@ -5053,7 +5087,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1233/bc        | Brand in tram (Grip 1)                                                           | 23680       | 03-12-2026 |
 | 1233/bcd       | Brand in tram (Grip 1)                                                           | 24280       | 03-12-2026 |
 | 1233/bd        | Brand in tram (Grip 1)                                                           | 19130       | 30-11-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -5061,7 +5094,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1250/a         | Blikseminslag rietenkap (Grip 1)                                                 | 18100       | 02-12-2026 |
@@ -5082,7 +5114,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1262/ab        | Dijk dreigt door te breken                                                       | 16550       | 20-11-2026 |
 | 1262/b         | Dijk dreigt door te breken                                                       | 11290       | 03-12-2026 |
@@ -5100,6 +5131,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
 | 885/acef       | Brand in vuurwerkopslag                                                          | 56670       | 09-07-2026 |
@@ -5197,6 +5230,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/adg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 44090       | 03-11-2026 |
 | 1229/ae        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 33590       | 19-08-2026 |
 | 1229/af        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 37490       | 28-10-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -5723,8 +5759,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## drone_police (Count: 315)
 
-- Last seen 30 days: 113
-- Old seen: 30
+- Last seen 30 days: 110
+- Old seen: 33
 - Never seen: 172
 
 ### Last Seen 30 Days
@@ -5739,10 +5775,8 @@ Seen split: last 30 days, old seen, and never seen.
 | 243/a          | Verdachte situatie                                                               | 1550        | 03-12-2026 |
 | 248/a          | Persoon vermist                                                                  | 6240        | 01-12-2026 |
 | 274/a          | Klein vliegtuig neergestort                                                      | 6570        | 23-11-2026 |
-| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 03-12-2026 |
 | 307-1/a        | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2/a        | Verkeersongeval met touringcar                                                   | 15070       | 03-12-2026 |
-| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 03-12-2026 |
 | 351/a          | Inbraakalarm woning                                                              | 2300        | 03-12-2026 |
 | 377/a          | Persoon te water                                                                 | 6000        | 20-11-2026 |
 | 463/a          | Verdachte vaten aangetroffen                                                     | 4390        | 01-12-2026 |
@@ -5817,7 +5851,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/cde       | Aanrijding trein & betonmixer                                                    | 22680       | 06-11-2026 |
 | 1104/ce        | Aanrijding trein & betonmixer                                                    | 22080       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1228/a         | Trein ontspoord na botsing met goederentrein                                     | 26940       | 26-11-2026 |
 | 1228/abcd      | Trein ontspoord na botsing met goederentrein                                     | 40612       | 29-11-2026 |
 | 1228/abcdefgh  | Trein ontspoord na botsing met goederentrein                                     | 61925       | 17-11-2026 |
@@ -5853,6 +5886,8 @@ Seen split: last 30 days, old seen, and never seen.
 | 181/ab         | Verkeersongeval met beknelling                                                   | 3290        | 05-10-2026 |
 | 252/a          | Vrachtwagen te water                                                             | 4630        | 28-07-2026 |
 | 252/ab         | Vrachtwagen te water                                                             | 4930        | 01-09-2026 |
+| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 04-12-2026 |
+| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 04-12-2026 |
 | 897-0/a        | Rellen na stadsderby                                                             | 17355       | 27-08-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
@@ -5872,6 +5907,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 901/adf        | Trein ontspoord                                                                  | 28520       | 25-10-2026 |
 | 942/ab         | Schoolbus te water                                                               | 5750        | 16-10-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1228/abcdefh   | Trein ontspoord na botsing met goederentrein                                     | 59925       | 31-10-2026 |
 | 1228/abcdfh    | Trein ontspoord na botsing met goederentrein                                     | 57425       | 30-10-2026 |
 | 1228/abcfg     | Trein ontspoord na botsing met goederentrein                                     | 42862       | 27-09-2026 |
@@ -6060,8 +6096,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## elw3 (Count: 1844)
 
-- Last seen 30 days: 630
-- Old seen: 190
+- Last seen 30 days: 607
+- Old seen: 213
 - Never seen: 1024
 
 ### Last Seen 30 Days
@@ -6085,7 +6121,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 155            | Gaslekkage                                                                       | 890         | 03-12-2026 |
@@ -6110,14 +6145,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 291            | Brand in magazijn                                                                | 9080        | 03-12-2026 |
 | 291-0          | Brand in magazijn                                                                | 10780       | 03-12-2026 |
 | 298            | Brand in museum                                                                  | 2200        | 02-12-2026 |
-| 307            | Verkeersongeval met touringcar                                                   | 7230        | 03-12-2026 |
 | 307-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 03-12-2026 |
 | 307-1          | Verkeersongeval met touringcar                                                   | 13470       | 03-12-2026 |
 | 307-1/a        | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2          | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2/a        | Verkeersongeval met touringcar                                                   | 15070       | 03-12-2026 |
-| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 03-12-2026 |
 | 308            | Natuurbrand (Grip 3)                                                             | 35822       | 02-12-2026 |
 | 308/a          | Natuurbrand (Grip 3)                                                             | 48465       | 03-12-2026 |
 | 308/ab         | Natuurbrand (Grip 3)                                                             | 49465       | 03-12-2026 |
@@ -6150,7 +6182,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 386-0          | Brand in parkeergarage                                                           | 6940        | 02-12-2026 |
 | 392            | Brand bij afvalverwerker (Groot)                                                 | 5600        | 03-12-2026 |
 | 393            | Brand bij afvalverwerker (Zeer Groot)                                            | 7100        | 03-12-2026 |
-| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 03-12-2026 |
 | 394/a          | Brand bij afvalverwerker (Grip 1)                                                | 11637       | 03-12-2026 |
 | 394/ab         | Brand bij afvalverwerker (Grip 1)                                                | 12637       | 02-12-2026 |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
@@ -6160,8 +6191,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
@@ -6183,7 +6212,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 429/a          | Brand in bouwmarkt (Grip 2)                                                      | 18562       | 03-12-2026 |
 | 429/ab         | Brand in bouwmarkt (Grip 2)                                                      | 19562       | 02-12-2026 |
 | 429/b          | Brand in bouwmarkt (Grip 2)                                                      | 15050       | 30-11-2026 |
-| 435-0          | Lekkende tankwagen                                                               | 7510        | 03-12-2026 |
 | 442            | Brand in gevangenis                                                              | 8040        | 03-12-2026 |
 | 446            | Brand in hotel                                                                   | 2600        | 03-12-2026 |
 | 447            | Brand in hotel                                                                   | 4900        | 03-12-2026 |
@@ -6225,8 +6253,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 711            | Brand in boerderij                                                               | 12540       | 03-12-2026 |
 | 714            | Brand in hooischuur                                                              | 13595       | 02-12-2026 |
 | 714-0          | Brand in hooischuur                                                              | 15295       | 03-12-2026 |
-| 716            | Akkerbrand                                                                       | 10330       | 03-12-2026 |
-| 717            | Akkerbrand                                                                       | 16895       | 03-12-2026 |
 | 724            | Explosie in woonhuis                                                             | 11420       | 03-12-2026 |
 | 724-0          | Explosie in woonhuis                                                             | 14820       | 03-12-2026 |
 | 780            | Brand in houtzagerij                                                             | 9670        | 03-12-2026 |
@@ -6243,7 +6269,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 868/a          | Duinbrand (Grip 1)                                                               | 26683       | 03-12-2026 |
 | 868/ab         | Duinbrand (Grip 1)                                                               | 27683       | 03-12-2026 |
 | 868/b          | Duinbrand (Grip 1)                                                               | 21547       | 02-12-2026 |
-| 871-3          | Brandende tankwagen                                                              | 8980        | 03-12-2026 |
 | 875            | Personen onwel in school                                                         | 10290       | 02-12-2026 |
 | 880            | Duinbrand (Grip 2)                                                               | 40884       | 03-12-2026 |
 | 880/a          | Duinbrand (Grip 2)                                                               | 51855       | 03-12-2026 |
@@ -6275,15 +6300,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/f          | Brand in vuurwerkopslag                                                          | 49870       | 25-11-2026 |
 | 885/fg         | Brand in vuurwerkopslag                                                          | 50470       | 03-12-2026 |
 | 885/g          | Brand in vuurwerkopslag                                                          | 49270       | 02-12-2026 |
-| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 03-12-2026 |
 | 888            | 250 Ambulancestandplaats mijlpaal                                                | 20000       | 03-12-2026 |
 | 889            | 500 Ambulancestandplaats mijlpaal                                                | 30000       | 03-12-2026 |
 | 890            | 500 Politiebureau mijlpaal                                                       | 40000       | 03-12-2026 |
 | 891            | 750 Politiebureau mijlpaal                                                       | 45000       | 03-12-2026 |
 | 892            | 1000 Politiebureau mijlpaal                                                      | 50000       | 02-12-2026 |
-| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 03-12-2026 |
 | 894            | 750 Brandweerkazerne mijlpaal                                                    | 38370       | 03-12-2026 |
-| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 03-12-2026 |
 | 899            | Aanrijding bus en tram                                                           | 9620        | 03-12-2026 |
 | 899/a          | Aanrijding bus en tram                                                           | 10620       | 20-11-2026 |
 | 899/ab         | Aanrijding bus en tram                                                           | 15770       | 22-11-2026 |
@@ -6343,7 +6365,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 939-1          | Schrootbrand op schip                                                            | 23560       | 03-12-2026 |
 | 945-0          | Gevel dreigt in te storten                                                       | 10205       | 03-12-2026 |
 | 949            | Personen vast in achtbaan                                                        | 7600        | 02-12-2026 |
-| 952-0          | Brand in stadion                                                                 | 7980        | 30-11-2026 |
 | 952-1          | Brand in stadion                                                                 | 25160       | 02-12-2026 |
 | 952-2          | Brand in stadion                                                                 | 37440       | 22-11-2026 |
 | 974            | Ontspoorde tram botst tegen gebouw                                               | 19430       | 30-11-2026 |
@@ -6447,9 +6468,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/e         | Aanrijding trein & betonmixer                                                    | 21080       | 02-12-2026 |
 | 1128           | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 10970       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
-| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 03-12-2026 |
 | 1158           | Brand in serverruimte (Groot)                                                    | 13265       | 03-12-2026 |
 | 1163           | Explosie luchthaven                                                              | 19810       | 03-12-2026 |
 | 1168           | Explosie in woonwijk                                                             | 19810       | 30-11-2026 |
@@ -6602,7 +6621,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/f         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 36690       | 02-12-2026 |
 | 1229/fg        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 47290       | 02-12-2026 |
 | 1229/g         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 41590       | 01-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -6619,9 +6637,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1234           | Woonhuis ingestort                                                               | 12260       | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -6634,7 +6650,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -6649,7 +6664,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -6671,7 +6685,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -6705,14 +6718,25 @@ Seen split: last 30 days, old seen, and never seen.
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
 | 59             | Brand in opslagloods                                                             | 13710       | 13-10-2026 |
 | 100/abc        | Ammoniakalarm in opslagloods                                                     | 9820        | 16-10-2026 |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 145            | Natuurbrand                                                                      | 70194       | 03-10-2026 |
 | 234            | Vliegtuig neergestort                                                            | 15120       | 13-10-2026 |
+| 307            | Verkeersongeval met touringcar                                                   | 7230        | 04-12-2026 |
+| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 04-12-2026 |
+| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 04-12-2026 |
 | 347            | Brand bij afvalverwerker                                                         | 17500       | 13-10-2026 |
+| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 435            | Lekkende tankwagen                                                               | 6660        | 03-10-2026 |
+| 435-0          | Lekkende tankwagen                                                               | 7510        | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
 | 518            | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 9200        | 26-10-2026 |
 | 518/a          | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 12250       | 22-10-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
+| 716            | Akkerbrand                                                                       | 10330       | 04-12-2026 |
+| 717            | Akkerbrand                                                                       | 16895       | 04-12-2026 |
+| 871-3          | Brandende tankwagen                                                              | 8980        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
@@ -6729,6 +6753,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/cf         | Brand in vuurwerkopslag                                                          | 55070       | 31-10-2026 |
 | 885/de         | Brand in vuurwerkopslag                                                          | 50120       | 30-10-2026 |
 | 885/df         | Brand in vuurwerkopslag                                                          | 50520       | 02-11-2026 |
+| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 04-12-2026 |
+| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 04-12-2026 |
+| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 04-12-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
 | 901/abcde      | Trein ontspoord                                                                  | 39337       | 28-08-2026 |
@@ -6774,6 +6801,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 929/bde        | Brand in gasverdeelstation                                                       | 38637       | 21-07-2026 |
 | 929/cde        | Brand in gasverdeelstation                                                       | 33160       | 02-10-2026 |
 | 929/ce         | Brand in gasverdeelstation                                                       | 32360       | 31-10-2026 |
+| 952-0          | Brand in stadion                                                                 | 7980        | 04-12-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 974/a          | Ontspoorde tram botst tegen gebouw                                               | 20230       | 28-10-2026 |
 | 974/abd        | Ontspoorde tram botst tegen gebouw                                               | 37100       | 09-10-2026 |
@@ -6823,6 +6851,8 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
+| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 04-12-2026 |
 | 1202/b         | Brand in ziekenhuis (Grip 1)                                                     | 13380       | 13-08-2026 |
 | 1203/ab        | Brand in ziekenhuis (Grip 2)                                                     | 28562       | 03-10-2026 |
 | 1203/b         | Brand in ziekenhuis (Grip 2)                                                     | 20850       | 27-08-2026 |
@@ -6893,6 +6923,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -8045,7 +8081,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## fire_extinguisher_robot (Count: 484)
 
-- Last seen 30 days: 40
+- Last seen 30 days: 36
+- Old seen: 4
 - Never seen: 444
 
 ### Last Seen 30 Days
@@ -8056,7 +8093,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/ac         | Brand bij afvalverwerker (Grip 1)                                                | 12387       | 03-12-2026 |
 | 394/bc         | Brand bij afvalverwerker (Grip 1)                                                | 10110       | 30-11-2026 |
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
 | 885/efg        | Brand in vuurwerkopslag                                                          | 51270       | 02-12-2026 |
@@ -8081,17 +8117,23 @@ Seen split: last 30 days, old seen, and never seen.
 | 1233/bcd       | Brand in tram (Grip 1)                                                           | 24280       | 03-12-2026 |
 | 1233/bd        | Brand in tram (Grip 1)                                                           | 19130       | 30-11-2026 |
 | 1233/d         | Brand in tram (Grip 1)                                                           | 18330       | 01-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
 | 1245/bd        | Rietkapbrand (Grip 1)                                                            | 25025       | 03-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1250/ad        | Blikseminslag rietenkap (Grip 1)                                                 | 18700       | 03-12-2026 |
 | 1251/abd       | Blikseminslag rietenkap (Grip 2)                                                 | 31887       | 03-12-2026 |
 | 1255/abd       | Brand in rietenkap na werkzaamheden (Grip 1)                                     | 25450       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/bd        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30962       | 03-12-2026 |
 | 1256/d         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 21820       | 03-12-2026 |
+
+### Old Seen
+
+| ID             | Name                                                                             | Avg Credits | Last Seen  |
+| -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -8545,8 +8587,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## firetrucks (Count: 2501)
 
-- Last seen 30 days: 1173
-- Old seen: 229
+- Last seen 30 days: 1121
+- Old seen: 281
 - Never seen: 1099
 
 ### Last Seen 30 Days
@@ -8561,7 +8603,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 5              | Brand in woonkamer                                                               | 1520        | 03-12-2026 |
 | 6              | Brand in tuinhuis                                                                | 600         | 03-12-2026 |
 | 7              | Brandende boom                                                                   | 840         | 03-12-2026 |
-| 8              | Brandend afval                                                                   | 500         | 03-12-2026 |
 | 9              | Brandend hooi                                                                    | 500         | 03-12-2026 |
 | 10             | Brandende traktor                                                                | 500         | 03-12-2026 |
 | 11             | Brandende bromfiets                                                              | 500         | 03-12-2026 |
@@ -8582,7 +8623,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 24             | Brandend bushokje                                                                | 900         | 03-12-2026 |
 | 25             | Verkeersongeval met beknelling                                                   | 2440        | 03-12-2026 |
 | 25/a           | Verkeersongeval met beknelling                                                   | 3240        | 03-12-2026 |
-| 26             | Brand in supermarkt                                                              | 3550        | 03-12-2026 |
 | 28             | Brand in landbouwschuur                                                          | 1600        | 01-12-2026 |
 | 29             | Brand in werkplaats (Groot)                                                      | 4640        | 03-12-2026 |
 | 30             | Lekkende dieseltank                                                              | 910         | 03-12-2026 |
@@ -8590,7 +8630,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 32             | Schoorsteenbrand woning met rietenkap                                            | 1350        | 03-12-2026 |
 | 32/a           | Schoorsteenbrand woning met rietenkap                                            | 1750        | 02-12-2026 |
 | 33             | Brandende landbouwmachine                                                        | 500         | 03-12-2026 |
-| 34             | Brand in supermarkt                                                              | 1580        | 03-12-2026 |
 | 35             | Brand in ziekenhuis (Middel)                                                     | 4090        | 03-12-2026 |
 | 36             | Brandende goederenwagon (Groot)                                                  | 5970        | 03-12-2026 |
 | 36/a           | Brandende goederenwagon (Groot)                                                  | 7770        | 30-11-2026 |
@@ -8622,7 +8661,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 69             | Persoon bekneld onder boom                                                       | 1420        | 03-12-2026 |
 | 76             | Klein vliegtuig neergestort                                                      | 3480        | 03-12-2026 |
 | 77             | Klein vliegtuig neergestort                                                      | 1590        | 03-12-2026 |
-| 78             | Rookontwikkeling in winkel                                                       | 840         | 03-12-2026 |
 | 82             | Vrachtwagen gekanteld                                                            | 2170        | 03-12-2026 |
 | 82/a           | Vrachtwagen gekanteld                                                            | 2970        | 25-11-2026 |
 | 82/ab          | Vrachtwagen gekanteld                                                            | 3270        | 03-12-2026 |
@@ -8671,9 +8709,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 157            | Brand in ziekenhuis (Groot)                                                      | 8600        | 03-12-2026 |
 | 158            | Brand in ziekenhuis (Klein)                                                      | 500         | 03-12-2026 |
 | 159            | Brand in sporthal                                                                | 2790        | 03-12-2026 |
-| 160            | Brandende cadeautjes                                                             | 500         | 03-12-2026 |
-| 165            | Piet klem in schoorsteen                                                         | 670         | 03-12-2026 |
-| 169            | Brandende kerstboom                                                              | 500         | 03-12-2026 |
 | 170            | Brandende kerstboom                                                              | 500         | 03-12-2026 |
 | 171            | Verkeersongeval door gladheid                                                    | 1010        | 03-12-2026 |
 | 180            | Bergen object uit water voor politie                                             | 2140        | 01-12-2026 |
@@ -8787,18 +8822,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 302            | Brand in kantoorgebouw                                                           | 840         | 01-12-2026 |
 | 303            | Brand in kantoorgebouw                                                           | 2200        | 03-12-2026 |
 | 304            | Brand in kantoorgebouw                                                           | 4730        | 03-12-2026 |
-| 305            | Verkeersongeval met touringcar                                                   | 3190        | 03-12-2026 |
-| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 03-12-2026 |
-| 306            | Verkeersongeval met touringcar                                                   | 4400        | 03-12-2026 |
 | 306-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307            | Verkeersongeval met touringcar                                                   | 7230        | 03-12-2026 |
 | 307-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 03-12-2026 |
 | 307-1          | Verkeersongeval met touringcar                                                   | 13470       | 03-12-2026 |
 | 307-1/a        | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2          | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2/a        | Verkeersongeval met touringcar                                                   | 15070       | 03-12-2026 |
-| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 03-12-2026 |
 | 312            | Lekkende goederenwagon (Groot)                                                   | 5720        | 03-12-2026 |
 | 312/a          | Lekkende goederenwagon (Groot)                                                   | 6420        | 03-12-2026 |
 | 312/abc        | Lekkende goederenwagon (Groot)                                                   | 7870        | 08-11-2026 |
@@ -8818,7 +8847,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 320-0          | Brand op binnenvaartschip                                                        | 6850        | 03-12-2026 |
 | 321            | Brandende wegberm                                                                | 1250        | 01-12-2026 |
 | 322            | Brandende wegberm                                                                | 2350        | 03-12-2026 |
-| 326            | Brand in landbouwschuur                                                          | 5635        | 03-12-2026 |
 | 326-0          | Brand in landbouwschuur                                                          | 6485        | 30-11-2026 |
 | 327            | Brand in landbouwschuur                                                          | 8760        | 01-12-2026 |
 | 327-0          | Brand in landbouwschuur                                                          | 11310       | 03-12-2026 |
@@ -8829,7 +8857,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 339            | Lekkende LPG installatie                                                         | 1150        | 03-12-2026 |
 | 340            | Lekkende LPG installatie                                                         | 2500        | 02-12-2026 |
 | 341            | Nacontrole brand                                                                 | 500         | 03-12-2026 |
-| 342            | Nacontrole brand                                                                 | 500         | 03-12-2026 |
 | 343            | Nacontrole brand                                                                 | 500         | 03-12-2026 |
 | 344            | Vreemde lucht in kantoorgebouw                                                   | 1375        | 30-11-2026 |
 | 345            | Vreemde lucht in kantoorgebouw                                                   | 2850        | 02-12-2026 |
@@ -8851,7 +8878,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 370-0          | Verkeersongeval met vrachtwagen en fietser                                       | 2890        | 03-12-2026 |
 | 371            | Verlaten slee langs waterkant                                                    | 1510        | 03-12-2026 |
 | 372            | Brandende kerststal                                                              | 500         | 03-12-2026 |
-| 375            | Persoon bekneld onder kerstpakketten                                             | 1420        | 03-12-2026 |
 | 376            | Persoon te water                                                                 | 3000        | 01-12-2026 |
 | 377            | Persoon te water                                                                 | 5200        | 02-12-2026 |
 | 377/a          | Persoon te water                                                                 | 6000        | 20-11-2026 |
@@ -8868,7 +8894,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 391            | Brand bij afvalverwerker (Middel)                                                | 1940        | 02-12-2026 |
 | 392            | Brand bij afvalverwerker (Groot)                                                 | 5600        | 03-12-2026 |
 | 393            | Brand bij afvalverwerker (Zeer Groot)                                            | 7100        | 03-12-2026 |
-| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 03-12-2026 |
 | 394/a          | Brand bij afvalverwerker (Grip 1)                                                | 11637       | 03-12-2026 |
 | 394/ab         | Brand bij afvalverwerker (Grip 1)                                                | 12637       | 02-12-2026 |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
@@ -8878,8 +8903,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
@@ -8916,7 +8939,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 432            | Persoon bekneld onder heftruck                                                   | 1050        | 03-12-2026 |
 | 433            | Lekkende tankwagen                                                               | 1200        | 01-12-2026 |
 | 434            | Lekkende tankwagen                                                               | 3800        | 03-12-2026 |
-| 435-0          | Lekkende tankwagen                                                               | 7510        | 03-12-2026 |
 | 436            | Persoon te water                                                                 | 900         | 02-12-2026 |
 | 437            | Persoon te water                                                                 | 1150        | 03-12-2026 |
 | 438            | Duiker vermist                                                                   | 850         | 01-12-2026 |
@@ -8944,7 +8966,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 462            | Drugsafval aangetroffen                                                          | 3590        | 03-12-2026 |
 | 463            | Verdachte vaten aangetroffen                                                     | 3590        | 03-12-2026 |
 | 463/a          | Verdachte vaten aangetroffen                                                     | 4390        | 01-12-2026 |
-| 464            | Stankoverlast                                                                    | 550         | 03-12-2026 |
 | 465            | Brand in verzorgingshuis                                                         | 950         | 03-12-2026 |
 | 466            | Brand in verzorgingshuis                                                         | 1600        | 02-12-2026 |
 | 467            | Brand in verzorgingshuis                                                         | 2750        | 03-12-2026 |
@@ -8988,7 +9009,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 510            | Brand in schuurtje                                                               | 600         | 03-12-2026 |
 | 511            | Brand in schuurtje                                                               | 1850        | 03-12-2026 |
 | 512            | Brand in garagebox                                                               | 700         | 03-12-2026 |
-| 513            | Brand in garagebox                                                               | 1900        | 03-12-2026 |
 | 514            | Aanvaring vrachtschip met watertaxi (Grip 3)                                     | 2940        | 30-11-2026 |
 | 514/a          | Aanvaring vrachtschip met watertaxi (Grip 3)                                     | 4425        | 30-11-2026 |
 | 515            | Aanvaring vrachtschip met waterbus (Grip 3)                                      | 4680        | 27-11-2026 |
@@ -9002,7 +9022,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 519/a          | Aanvaring vrachtschip met passagiersschip (Grip 4)                               | 20162       | 02-12-2026 |
 | 519/ab         | Aanvaring vrachtschip met passagiersschip (Grip 4)                               | 21287       | 27-11-2026 |
 | 542            | Verkeersongeval door gladheid                                                    | 1010        | 03-12-2026 |
-| 543            | Verkeersongeval door gladheid                                                    | 1010        | 03-12-2026 |
 | 550            | Brand in theater                                                                 | 850         | 02-12-2026 |
 | 551            | Brand in theater                                                                 | 1600        | 29-11-2026 |
 | 552            | Brand in theater                                                                 | 2200        | 02-12-2026 |
@@ -9039,7 +9058,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 614            | Verward persoon op dak                                                           | 4390        | 03-12-2026 |
 | 614/a          | Verward persoon op dak                                                           | 5190        | 03-12-2026 |
 | 622            | Auto tankstation ingereden                                                       | 2610        | 03-12-2026 |
-| 623            | Auto tankstation ingereden                                                       | 1930        | 02-12-2026 |
 | 627            | Kind vast in hek                                                                 | 1420        | 03-12-2026 |
 | 628            | Kind vast in klimtoestel                                                         | 1420        | 03-12-2026 |
 | 629            | Lek/zinken plezierjacht                                                          | 2320        | 22-11-2026 |
@@ -9077,8 +9095,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 714            | Brand in hooischuur                                                              | 13595       | 02-12-2026 |
 | 714-0          | Brand in hooischuur                                                              | 15295       | 03-12-2026 |
 | 715            | Akkerbrand                                                                       | 2515        | 03-12-2026 |
-| 716            | Akkerbrand                                                                       | 10330       | 03-12-2026 |
-| 717            | Akkerbrand                                                                       | 16895       | 03-12-2026 |
 | 722            | Explosie in woonhuis                                                             | 3040        | 03-12-2026 |
 | 723            | Explosie in woonhuis                                                             | 5410        | 03-12-2026 |
 | 723-0          | Explosie in woonhuis                                                             | 6210        | 03-12-2026 |
@@ -9133,11 +9149,8 @@ Seen split: last 30 days, old seen, and never seen.
 | 853-1          | Vliegtuig neergestort                                                            | 23660       | 03-12-2026 |
 | 853-1/a        | Vliegtuig neergestort                                                            | 24460       | 03-12-2026 |
 | 853/a          | Vliegtuig neergestort                                                            | 7690        | 29-11-2026 |
-| 857            | Verkeersongeval door gevallen bladeren                                           | 2600        | 03-12-2026 |
 | 860            | Afvoerput verstopt met bladeren                                                  | 500         | 03-12-2026 |
 | 862            | Ongeluk op mistige weg                                                           | 1580        | 03-12-2026 |
-| 863            | Ongeluk met overstekend hert                                                     | 1750        | 03-12-2026 |
-| 864            | Brandende hoop bladeren                                                          | 670         | 03-12-2026 |
 | 865            | Bladeren op spoor                                                                | 1080        | 03-12-2026 |
 | 869            | Aanrijding hulpverleningsvoertuig                                                | 2100        | 03-12-2026 |
 | 869/a          | Aanrijding hulpverleningsvoertuig                                                | 2400        | 03-12-2026 |
@@ -9148,12 +9161,10 @@ Seen split: last 30 days, old seen, and never seen.
 | 871-0          | Brandende tankwagen                                                              | 1280        | 03-12-2026 |
 | 871-1          | Brandende tankwagen                                                              | 1940        | 03-12-2026 |
 | 871-2          | Brandende tankwagen                                                              | 2940        | 02-12-2026 |
-| 871-3          | Brandende tankwagen                                                              | 8980        | 03-12-2026 |
 | 874            | Paraglider neergestort                                                           | 2550        | 03-12-2026 |
 | 875            | Personen onwel in school                                                         | 10290       | 02-12-2026 |
 | 877            | Nablussen                                                                        | 500         | 03-12-2026 |
 | 877-0          | Nablussen                                                                        | 840         | 03-12-2026 |
-| 877-1          | Nablussen                                                                        | 1350        | 03-12-2026 |
 | 885            | Brand in vuurwerkopslag                                                          | 48670       | 02-12-2026 |
 | 885/a          | Brand in vuurwerkopslag                                                          | 49470       | 30-11-2026 |
 | 885/ab         | Brand in vuurwerkopslag                                                          | 65525       | 23-11-2026 |
@@ -9172,15 +9183,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/f          | Brand in vuurwerkopslag                                                          | 49870       | 25-11-2026 |
 | 885/fg         | Brand in vuurwerkopslag                                                          | 50470       | 03-12-2026 |
 | 885/g          | Brand in vuurwerkopslag                                                          | 49270       | 02-12-2026 |
-| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 03-12-2026 |
 | 888            | 250 Ambulancestandplaats mijlpaal                                                | 20000       | 03-12-2026 |
 | 889            | 500 Ambulancestandplaats mijlpaal                                                | 30000       | 03-12-2026 |
 | 890            | 500 Politiebureau mijlpaal                                                       | 40000       | 03-12-2026 |
 | 891            | 750 Politiebureau mijlpaal                                                       | 45000       | 03-12-2026 |
 | 892            | 1000 Politiebureau mijlpaal                                                      | 50000       | 02-12-2026 |
-| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 03-12-2026 |
 | 894            | 750 Brandweerkazerne mijlpaal                                                    | 38370       | 03-12-2026 |
-| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 03-12-2026 |
 | 898            | Accu ontploft                                                                    | 1750        | 02-12-2026 |
 | 899            | Aanrijding bus en tram                                                           | 9620        | 03-12-2026 |
 | 899/a          | Aanrijding bus en tram                                                           | 10620       | 20-11-2026 |
@@ -9258,7 +9266,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 948-1          | Brand op windmolenpark                                                           | 11575       | 30-11-2026 |
 | 949            | Personen vast in achtbaan                                                        | 7600        | 02-12-2026 |
 | 952            | Brand in stadion                                                                 | 1520        | 02-12-2026 |
-| 952-0          | Brand in stadion                                                                 | 7980        | 30-11-2026 |
 | 952-1          | Brand in stadion                                                                 | 25160       | 02-12-2026 |
 | 952-2          | Brand in stadion                                                                 | 37440       | 22-11-2026 |
 | 956            | Brand in station (Klein)                                                         | 500         | 02-12-2026 |
@@ -9356,7 +9363,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1034/i         | Brand in nucleaire installatie                                                   | 70010       | 02-12-2026 |
 | 1042           | Scootmobiel door winkelruit                                                      | 670         | 03-12-2026 |
 | 1045           | Brandende airco unit                                                             | 500         | 03-12-2026 |
-| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 03-12-2026 |
 | 1052           | Brand overheidsgebouw                                                            | 500         | 03-12-2026 |
 | 1052-0         | Brand overheidsgebouw                                                            | 1690        | 03-12-2026 |
 | 1052-1         | Brand overheidsgebouw                                                            | 7940        | 03-12-2026 |
@@ -9370,7 +9376,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1057           | Autobrand op snelweg                                                             | 2550        | 03-12-2026 |
 | 1063           | Ontplofte gasfles                                                                | 1680        | 01-12-2026 |
 | 1072           | Kerstman vast in schoorsteen                                                     | 1250        | 03-12-2026 |
-| 1073           | Kerstdecoratie op de weg                                                         | 500         | 03-12-2026 |
 | 1104           | Aanrijding trein & betonmixer                                                    | 14380       | 02-12-2026 |
 | 1104/a         | Aanrijding trein & betonmixer                                                    | 15180       | 26-11-2026 |
 | 1104/abc       | Aanrijding trein & betonmixer                                                    | 23912       | 03-12-2026 |
@@ -9400,7 +9405,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1125/a         | Vuilniswagen aangestoken                                                         | 4800        | 03-12-2026 |
 | 1128           | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 10970       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1129           | Achtervolging eindigt met botstende verdachte in supermarkt, waterleiding breekt | 4530        | 03-12-2026 |
 | 1134           | Scootmobiel te water                                                             | 4240        | 30-11-2026 |
@@ -9409,7 +9413,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1145           | Brand in Bibliotheek                                                             | 7925        | 03-12-2026 |
 | 1154           | Brand in graandroger                                                             | 9500        | 30-11-2026 |
 | 1156           | Brand in serverruimte (Klein)                                                    | 1940        | 03-12-2026 |
-| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 03-12-2026 |
 | 1158           | Brand in serverruimte (Groot)                                                    | 13265       | 03-12-2026 |
 | 1160           | Brandende laadpaal                                                               | 2035        | 03-12-2026 |
 | 1163           | Explosie luchthaven                                                              | 19810       | 03-12-2026 |
@@ -9425,12 +9428,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1181           | Chloorgas ontsnapt                                                               | 9560        | 03-12-2026 |
 | 1182           | Bootje op drift                                                                  | 3250        | 03-12-2026 |
 | 1183           | Peperkoekhuis in brand                                                           | 3050        | 03-12-2026 |
-| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 03-12-2026 |
 | 1189           | Aanhanger losgeschoten                                                           | 3450        | 02-12-2026 |
-| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 03-12-2026 |
-| 1191           | Nablussen natuur                                                                 | 500         | 03-12-2026 |
-| 1191-0         | Nablussen natuur                                                                 | 1770        | 03-12-2026 |
-| 1191-1         | Nablussen natuur                                                                 | 2110        | 03-12-2026 |
 | 1193           | Brand in appartementencomplex                                                    | 4370        | 02-12-2026 |
 | 1196           | Brand in meubelzaak                                                              | 12270       | 02-12-2026 |
 | 1199           | Brand partycentrum                                                               | 10640       | 02-12-2026 |
@@ -9599,7 +9597,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1231/a         | Brand in tram (Middel)                                                           | 3180        | 03-12-2026 |
 | 1232           | Brand in tram (Groot)                                                            | 9240        | 03-12-2026 |
 | 1232/a         | Brand in tram (Groot)                                                            | 13190       | 03-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -9614,15 +9611,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 1233/c         | Brand in tram (Grip 1)                                                           | 22880       | 03-12-2026 |
 | 1233/d         | Brand in tram (Grip 1)                                                           | 18330       | 01-12-2026 |
 | 1234           | Woonhuis ingestort                                                               | 12260       | 03-12-2026 |
-| 1235           | Woningbrand                                                                      | 2540        | 02-12-2026 |
 | 1236           | Persoon opgesloten in sauna                                                      | 1080        | 03-12-2026 |
 | 1237           | Personen opgesloten in sauna                                                     | 2610        | 03-12-2026 |
 | 1238           | Brand in diervoerfabriek (Klein)                                                 | 500         | 03-12-2026 |
 | 1239           | Brand in diervoerfabriek (Middel)                                                | 2280        | 03-12-2026 |
-| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1242           | Rietenkapbrand (Klein)                                                           | 500         | 03-12-2026 |
 | 1242/a         | Rietenkapbrand (Klein)                                                           | 900         | 02-12-2026 |
 | 1243           | Rietkapbrand (Middel)                                                            | 2350        | 03-12-2026 |
@@ -9630,7 +9624,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1244           | Rietkapbrand (Groot)                                                             | 7830        | 03-12-2026 |
 | 1244/a         | Rietkapbrand (Groot)                                                             | 8230        | 01-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -9643,7 +9636,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -9664,7 +9656,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -9692,7 +9683,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -9731,13 +9721,20 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 8              | Brandend afval                                                                   | 500         | 04-12-2026 |
+| 26             | Brand in supermarkt                                                              | 3550        | 04-12-2026 |
+| 34             | Brand in supermarkt                                                              | 1580        | 04-12-2026 |
 | 59             | Brand in opslagloods                                                             | 13710       | 13-10-2026 |
+| 78             | Rookontwikkeling in winkel                                                       | 840         | 04-12-2026 |
 | 100/abc        | Ammoniakalarm in opslagloods                                                     | 9820        | 16-10-2026 |
 | 106/a          | Schaap in sloot                                                                  | 900         | 24-10-2026 |
 | 146            | Brandende vogelverschrikker                                                      | 500         | 02-11-2026 |
 | 147            | Brandend pompoenveld                                                             | 1010        | 02-11-2026 |
 | 148            | Overkookte pompoensoep                                                           | 500         | 02-11-2026 |
 | 149            | Heks vast in boom                                                                | 840         | 02-11-2026 |
+| 160            | Brandende cadeautjes                                                             | 500         | 04-12-2026 |
+| 165            | Piet klem in schoorsteen                                                         | 670         | 04-12-2026 |
+| 169            | Brandende kerstboom                                                              | 500         | 04-12-2026 |
 | 175            | Brandende kerstmarktkraam                                                        | 500         | 04-12-2026 |
 | 181/a          | Verkeersongeval met beknelling                                                   | 2890        | 14-08-2026 |
 | 181/ab         | Verkeersongeval met beknelling                                                   | 3290        | 05-10-2026 |
@@ -9745,24 +9742,48 @@ Seen split: last 30 days, old seen, and never seen.
 | 238            | Brand in werkplaats (Klein)                                                      | 500         | 04-12-2026 |
 | 252/a          | Vrachtwagen te water                                                             | 4630        | 28-07-2026 |
 | 252/ab         | Vrachtwagen te water                                                             | 4930        | 01-09-2026 |
+| 305            | Verkeersongeval met touringcar                                                   | 3190        | 04-12-2026 |
+| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 04-12-2026 |
+| 306            | Verkeersongeval met touringcar                                                   | 4400        | 04-12-2026 |
+| 307            | Verkeersongeval met touringcar                                                   | 7230        | 04-12-2026 |
+| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 04-12-2026 |
+| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 04-12-2026 |
 | 312/ab         | Lekkende goederenwagon (Groot)                                                   | 7070        | 09-10-2026 |
+| 326            | Brand in landbouwschuur                                                          | 5635        | 04-12-2026 |
+| 342            | Nacontrole brand                                                                 | 500         | 04-12-2026 |
 | 347            | Brand bij afvalverwerker                                                         | 17500       | 13-10-2026 |
+| 375            | Persoon bekneld onder kerstpakketten                                             | 1420        | 04-12-2026 |
+| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 435            | Lekkende tankwagen                                                               | 6660        | 03-10-2026 |
+| 435-0          | Lekkende tankwagen                                                               | 7510        | 04-12-2026 |
+| 464            | Stankoverlast                                                                    | 550         | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
+| 513            | Brand in garagebox                                                               | 1900        | 04-12-2026 |
 | 518            | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 9200        | 26-10-2026 |
 | 518/a          | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 12250       | 22-10-2026 |
+| 543            | Verkeersongeval door gladheid                                                    | 1010        | 04-12-2026 |
 | 580            | Ingestort konijnenhol                                                            | 2440        | 08-07-2026 |
 | 583            | Lekkende chocoladevrachtwagen                                                    | 5000        | 08-07-2026 |
 | 586            | Gekantelde paaseivrachtwagen                                                     | 1420        | 08-07-2026 |
 | 588            | Paashaas in een kraan                                                            | 1690        | 08-07-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
 | 621            | Barbecuebrand                                                                    | 500         | 29-08-2026 |
+| 623            | Auto tankstation ingereden                                                       | 1930        | 04-12-2026 |
+| 716            | Akkerbrand                                                                       | 10330       | 04-12-2026 |
+| 717            | Akkerbrand                                                                       | 16895       | 04-12-2026 |
 | 787/abc        | Persoon bekneld in gierput                                                       | 7110        | 01-11-2026 |
 | 820            | Opblazen wedstrijdbal                                                            | 500         | 20-07-2026 |
 | 824            | Doel omgevallen                                                                  | 500         | 20-07-2026 |
 | 829            | Brandende cornervlag                                                             | 670         | 20-07-2026 |
 | 832            | Illegaal kampvuur in park                                                        | 670         | 29-08-2026 |
+| 857            | Verkeersongeval door gevallen bladeren                                           | 2600        | 04-12-2026 |
+| 863            | Ongeluk met overstekend hert                                                     | 1750        | 04-12-2026 |
+| 864            | Brandende hoop bladeren                                                          | 670         | 04-12-2026 |
+| 871-3          | Brandende tankwagen                                                              | 8980        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
+| 877-1          | Nablussen                                                                        | 1350        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
 | 885/acef       | Brand in vuurwerkopslag                                                          | 56670       | 09-07-2026 |
@@ -9778,6 +9799,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/cf         | Brand in vuurwerkopslag                                                          | 55070       | 31-10-2026 |
 | 885/de         | Brand in vuurwerkopslag                                                          | 50120       | 30-10-2026 |
 | 885/df         | Brand in vuurwerkopslag                                                          | 50520       | 02-11-2026 |
+| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 04-12-2026 |
+| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 04-12-2026 |
+| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 04-12-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
 | 901/abcde      | Trein ontspoord                                                                  | 39337       | 28-08-2026 |
@@ -9827,6 +9851,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 936            | Bliksem treft konijnenhol                                                        | 2600        | 08-07-2026 |
 | 937            | Chocolade haas opgesloten in auto                                                | 250         | 08-07-2026 |
 | 942/ab         | Schoolbus te water                                                               | 5750        | 16-10-2026 |
+| 952-0          | Brand in stadion                                                                 | 7980        | 04-12-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 964            | Racewagen brand                                                                  | 500         | 24-08-2026 |
 | 965            | Crash op Circuit                                                                 | 2090        | 23-08-2026 |
@@ -9873,9 +9898,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 1034/fgh       | Brand in nucleaire installatie                                                   | 73060       | 02-10-2026 |
 | 1037           | Barbecuebrand                                                                    | 500         | 22-06-2026 |
 | 1038           | Slaapkamerbrand door kaars                                                       | 500         | 22-06-2026 |
+| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 04-12-2026 |
 | 1058           | Halloween decoratie in brand                                                     | 500         | 02-11-2026 |
 | 1060           | Voedselvergiftiging door vergiftigd snoep                                        | 1860        | 02-11-2026 |
 | 1061           | Vermist persoon op begraafplaats                                                 | 1010        | 02-11-2026 |
+| 1073           | Kerstdecoratie op de weg                                                         | 500         | 04-12-2026 |
 | 1083           | Brand in stadion                                                                 | 9000        | 20-07-2026 |
 | 1098           | Brand op zomerkamp                                                               | 3180        | 29-08-2026 |
 | 1099           | Storing in attractie pretpark                                                    | 1420        | 28-08-2026 |
@@ -9886,8 +9913,15 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1141           | Brand in chocolade-eierenfabriek                                                 | 13755       | 08-07-2026 |
+| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 04-12-2026 |
 | 1177           | Massale paniek bij halloween parade                                              | 5200        | 02-11-2026 |
+| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 04-12-2026 |
+| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 04-12-2026 |
+| 1191           | Nablussen natuur                                                                 | 500         | 04-12-2026 |
+| 1191-0         | Nablussen natuur                                                                 | 1770        | 04-12-2026 |
+| 1191-1         | Nablussen natuur                                                                 | 2110        | 04-12-2026 |
 | 1197           | Vrachtwagen met eierpunch gekanteld                                              | 1760        | 08-07-2026 |
 | 1202/b         | Brand in ziekenhuis (Grip 1)                                                     | 13380       | 13-08-2026 |
 | 1203/ab        | Brand in ziekenhuis (Grip 2)                                                     | 28562       | 03-10-2026 |
@@ -9959,6 +9993,14 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1235           | Woningbrand                                                                      | 2540        | 04-12-2026 |
+| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 | 1259/ab        | Ezel in sloot                                                                    | 1810        | 19-10-2026 |
 
 ### Never Seen
@@ -11068,8 +11110,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## foam (Count: 740)
 
-- Last seen 30 days: 187
-- Old seen: 83
+- Last seen 30 days: 186
+- Old seen: 84
 - Never seen: 470
 
 ### Last Seen 30 Days
@@ -11092,7 +11134,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 386-0          | Brand in parkeergarage                                                           | 6940        | 02-12-2026 |
 | 412-0          | Brand in kerkgebouw                                                              | 7920        | 02-12-2026 |
 | 413-0          | Brand in kerkgebouw                                                              | 10930       | 03-12-2026 |
-| 435-0          | Lekkende tankwagen                                                               | 7510        | 03-12-2026 |
 | 458-0          | Brand in manege                                                                  | 3830        | 01-12-2026 |
 | 484-0          | Vat met gevaarlijke stoffen omgevallen                                           | 4730        | 02-12-2026 |
 | 485-0          | Vat met gevaarlijke stoffen omgevallen                                           | 7510        | 02-12-2026 |
@@ -11269,6 +11310,7 @@ Seen split: last 30 days, old seen, and never seen.
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
 | 59             | Brand in opslagloods                                                             | 13710       | 13-10-2026 |
+| 435-0          | Lekkende tankwagen                                                               | 7510        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
 | 885/acef       | Brand in vuurwerkopslag                                                          | 56670       | 09-07-2026 |
@@ -11830,8 +11872,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## foam_needed (Count: 1110)
 
-- Last seen 30 days: 249
-- Old seen: 131
+- Last seen 30 days: 246
+- Old seen: 134
 - Never seen: 730
 
 ### Last Seen 30 Days
@@ -11855,15 +11897,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 386-0          | Brand in parkeergarage                                                           | 6940        | 02-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
 | 412-0          | Brand in kerkgebouw                                                              | 7920        | 02-12-2026 |
 | 413-0          | Brand in kerkgebouw                                                              | 10930       | 03-12-2026 |
 | 416-0          | Brand in transformatorhuisje                                                     | 5230        | 02-12-2026 |
-| 435-0          | Lekkende tankwagen                                                               | 7510        | 03-12-2026 |
 | 458-0          | Brand in manege                                                                  | 3830        | 01-12-2026 |
 | 484-0          | Vat met gevaarlijke stoffen omgevallen                                           | 4730        | 02-12-2026 |
 | 485-0          | Vat met gevaarlijke stoffen omgevallen                                           | 7510        | 02-12-2026 |
@@ -12093,6 +12132,9 @@ Seen split: last 30 days, old seen, and never seen.
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
 | 59             | Brand in opslagloods                                                             | 13710       | 13-10-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
+| 435-0          | Lekkende tankwagen                                                               | 7510        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
@@ -12962,8 +13004,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## gefkw (Count: 72)
 
-- Last seen 30 days: 59
-- Old seen: 8
+- Last seen 30 days: 57
+- Old seen: 10
 - Never seen: 5
 
 ### Last Seen 30 Days
@@ -12987,7 +13029,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 493-2          | Ongeregeldheden voetbalsupporters horeca                                         | 4720        | 22-11-2026 |
 | 594            | Begeleiding demonstratie (groot)                                                 | 35910       | 25-11-2026 |
 | 637            | Personen aangetroffen in vrachtwagen                                             | 6380        | 02-12-2026 |
-| 721            | Spontane opstand                                                                 | 9380        | 03-12-2026 |
 | 721/a          | Spontane opstand                                                                 | 10180       | 27-11-2026 |
 | 764            | Opbreken manifestatie                                                            | 10365       | 03-12-2026 |
 | 764/a          | Opbreken manifestatie                                                            | 11165       | 28-11-2026 |
@@ -13023,7 +13064,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1002           | Blokkade door boze menigte                                                       | 14530       | 03-12-2026 |
 | 1002/a         | Blokkade door boze menigte                                                       | 15330       | 03-12-2026 |
 | 1021           | Alcoholcontrole                                                                  | 4020        | 03-12-2026 |
-| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 03-12-2026 |
 | 1052-4         | Brand overheidsgebouw                                                            | 36110       | 03-12-2026 |
 | 1054-1         | Explosief gevonden in winkelcentrum                                              | 20280       | 02-12-2026 |
 | 1167           | Vermoeden van opslag grote partij illegaal vuurwerk                              | 8380        | 03-12-2026 |
@@ -13034,11 +13074,13 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 721            | Spontane opstand                                                                 | 9380        | 04-12-2026 |
 | 897-0/a        | Rellen na stadsderby                                                             | 17355       | 27-08-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 963            | Grote alcoholcontrole bij race-evenement                                         | 12390       | 23-08-2026 |
 | 968            | Uit de handgelopen overwinningsfeest                                             | 7740        | 24-08-2026 |
 | 980            | Uit de hand gelopen manifestatie                                                 | 45080       | 17-09-2026 |
+| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 04-12-2026 |
 | 1084           | Supporters met vuurwerk op tribune                                               | 1200        | 20-07-2026 |
 | 1086           | Paniek op de tribune                                                             | 1200        | 20-07-2026 |
 | 1142           | Onaangekondigde paashaasstaking                                                  | 7500        | 08-07-2026 |
@@ -13056,8 +13098,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## grukw (Count: 77)
 
-- Last seen 30 days: 66
-- Old seen: 7
+- Last seen 30 days: 62
+- Old seen: 11
 - Never seen: 4
 
 ### Last Seen 30 Days
@@ -13070,7 +13112,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 117-0          | Voetbalwedstrijd, risicowedstrijd                                                | 20910       | 01-12-2026 |
 | 166            | Toezicht manifestatie pietendiscussie                                            | 29430       | 01-12-2026 |
 | 245            | Ontruimen kraakpand                                                              | 7365        | 02-12-2026 |
-| 247            | Persoon vermist                                                                  | 3580        | 03-12-2026 |
 | 248            | Persoon vermist                                                                  | 5440        | 03-12-2026 |
 | 248/a          | Persoon vermist                                                                  | 6240        | 01-12-2026 |
 | 492            | Ongeregeldheden voetbalsupporters horeca                                         | 6010        | 02-12-2026 |
@@ -13087,7 +13128,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 493-2          | Ongeregeldheden voetbalsupporters horeca                                         | 4720        | 22-11-2026 |
 | 593            | Begeleiding demonstratie (klein)                                                 | 9720        | 30-11-2026 |
 | 594            | Begeleiding demonstratie (groot)                                                 | 35910       | 25-11-2026 |
-| 721            | Spontane opstand                                                                 | 9380        | 03-12-2026 |
 | 721/a          | Spontane opstand                                                                 | 10180       | 27-11-2026 |
 | 763            | Toezicht bij manifestatie                                                        | 4715        | 02-12-2026 |
 | 763/a          | Toezicht bij manifestatie                                                        | 5515        | 04-11-2026 |
@@ -13126,22 +13166,24 @@ Seen split: last 30 days, old seen, and never seen.
 | 992/a          | Gijzeling                                                                        | 10730       | 03-12-2026 |
 | 1002           | Blokkade door boze menigte                                                       | 14530       | 03-12-2026 |
 | 1002/a         | Blokkade door boze menigte                                                       | 15330       | 03-12-2026 |
-| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 03-12-2026 |
 | 1172           | Illegale plantage (klein)                                                        | 5000        | 03-12-2026 |
-| 1185           | Protesterende elven                                                              | 5640        | 03-12-2026 |
 | 1200           | Rellen tijdens voetbal wedstrijd                                                 | 19680       | 03-12-2026 |
 
 ### Old Seen
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 247            | Persoon vermist                                                                  | 3580        | 04-12-2026 |
+| 721            | Spontane opstand                                                                 | 9380        | 04-12-2026 |
 | 897-0/a        | Rellen na stadsderby                                                             | 17355       | 27-08-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 968            | Uit de handgelopen overwinningsfeest                                             | 7740        | 24-08-2026 |
 | 971-0          | Protest voor racecircuit                                                         | 5230        | 22-08-2026 |
 | 980            | Uit de hand gelopen manifestatie                                                 | 45080       | 17-09-2026 |
+| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 04-12-2026 |
 | 1084           | Supporters met vuurwerk op tribune                                               | 1200        | 20-07-2026 |
 | 1142           | Onaangekondigde paashaasstaking                                                  | 7500        | 08-07-2026 |
+| 1185           | Protesterende elven                                                              | 5640        | 04-12-2026 |
 
 ### Never Seen
 
@@ -13155,8 +13197,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## gwmess (Count: 1786)
 
-- Last seen 30 days: 579
-- Old seen: 186
+- Last seen 30 days: 561
+- Old seen: 204
 - Never seen: 1021
 
 ### Last Seen 30 Days
@@ -13201,7 +13243,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 312/b          | Lekkende goederenwagon (Groot)                                                   | 6370        | 01-12-2026 |
 | 312/bc         | Lekkende goederenwagon (Groot)                                                   | 7170        | 23-11-2026 |
 | 312/c          | Lekkende goederenwagon (Groot)                                                   | 6520        | 02-12-2026 |
-| 326            | Brand in landbouwschuur                                                          | 5635        | 03-12-2026 |
 | 326-0          | Brand in landbouwschuur                                                          | 6485        | 30-11-2026 |
 | 327            | Brand in landbouwschuur                                                          | 8760        | 01-12-2026 |
 | 327-0          | Brand in landbouwschuur                                                          | 11310       | 03-12-2026 |
@@ -13224,7 +13265,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 379            | Vreemde lucht in winkelcentrum                                                   | 4000        | 03-12-2026 |
 | 392            | Brand bij afvalverwerker (Groot)                                                 | 5600        | 03-12-2026 |
 | 393            | Brand bij afvalverwerker (Zeer Groot)                                            | 7100        | 03-12-2026 |
-| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 03-12-2026 |
 | 394/a          | Brand bij afvalverwerker (Grip 1)                                                | 11637       | 03-12-2026 |
 | 394/ab         | Brand bij afvalverwerker (Grip 1)                                                | 12637       | 02-12-2026 |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
@@ -13234,8 +13274,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
@@ -13250,7 +13288,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 429/b          | Brand in bouwmarkt (Grip 2)                                                      | 15050       | 30-11-2026 |
 | 433            | Lekkende tankwagen                                                               | 1200        | 01-12-2026 |
 | 434            | Lekkende tankwagen                                                               | 3800        | 03-12-2026 |
-| 435-0          | Lekkende tankwagen                                                               | 7510        | 03-12-2026 |
 | 462            | Drugsafval aangetroffen                                                          | 3590        | 03-12-2026 |
 | 463            | Verdachte vaten aangetroffen                                                     | 3590        | 03-12-2026 |
 | 463/a          | Verdachte vaten aangetroffen                                                     | 4390        | 01-12-2026 |
@@ -13286,8 +13323,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 711            | Brand in boerderij                                                               | 12540       | 03-12-2026 |
 | 714            | Brand in hooischuur                                                              | 13595       | 02-12-2026 |
 | 714-0          | Brand in hooischuur                                                              | 15295       | 03-12-2026 |
-| 716            | Akkerbrand                                                                       | 10330       | 03-12-2026 |
-| 717            | Akkerbrand                                                                       | 16895       | 03-12-2026 |
 | 724            | Explosie in woonhuis                                                             | 11420       | 03-12-2026 |
 | 724-0          | Explosie in woonhuis                                                             | 14820       | 03-12-2026 |
 | 780            | Brand in houtzagerij                                                             | 9670        | 03-12-2026 |
@@ -13300,7 +13335,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 868/a          | Duinbrand (Grip 1)                                                               | 26683       | 03-12-2026 |
 | 868/ab         | Duinbrand (Grip 1)                                                               | 27683       | 03-12-2026 |
 | 868/b          | Duinbrand (Grip 1)                                                               | 21547       | 02-12-2026 |
-| 871-3          | Brandende tankwagen                                                              | 8980        | 03-12-2026 |
 | 875            | Personen onwel in school                                                         | 10290       | 02-12-2026 |
 | 880            | Duinbrand (Grip 2)                                                               | 40884       | 03-12-2026 |
 | 880/a          | Duinbrand (Grip 2)                                                               | 51855       | 03-12-2026 |
@@ -13332,9 +13366,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/f          | Brand in vuurwerkopslag                                                          | 49870       | 25-11-2026 |
 | 885/fg         | Brand in vuurwerkopslag                                                          | 50470       | 03-12-2026 |
 | 885/g          | Brand in vuurwerkopslag                                                          | 49270       | 02-12-2026 |
-| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 03-12-2026 |
 | 894            | 750 Brandweerkazerne mijlpaal                                                    | 38370       | 03-12-2026 |
-| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 03-12-2026 |
 | 901            | Trein ontspoord                                                                  | 24120       | 29-11-2026 |
 | 901/a          | Trein ontspoord                                                                  | 24920       | 28-11-2026 |
 | 901/abcd       | Trein ontspoord                                                                  | 38087       | 30-11-2026 |
@@ -13487,7 +13519,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/d         | Aanrijding trein & betonmixer                                                    | 14980       | 26-11-2026 |
 | 1104/de        | Aanrijding trein & betonmixer                                                    | 21680       | 03-12-2026 |
 | 1104/e         | Aanrijding trein & betonmixer                                                    | 21080       | 02-12-2026 |
-| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 03-12-2026 |
 | 1158           | Brand in serverruimte (Groot)                                                    | 13265       | 03-12-2026 |
 | 1163           | Explosie luchthaven                                                              | 19810       | 03-12-2026 |
 | 1168           | Explosie in woonwijk                                                             | 19810       | 30-11-2026 |
@@ -13643,7 +13674,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/f         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 36690       | 02-12-2026 |
 | 1229/fg        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 47290       | 02-12-2026 |
 | 1229/g         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 41590       | 01-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -13657,14 +13687,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 1233/bd        | Brand in tram (Grip 1)                                                           | 19130       | 30-11-2026 |
 | 1233/c         | Brand in tram (Grip 1)                                                           | 22880       | 03-12-2026 |
 | 1233/d         | Brand in tram (Grip 1)                                                           | 18330       | 01-12-2026 |
-| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1244           | Rietkapbrand (Groot)                                                             | 7830        | 03-12-2026 |
 | 1244/a         | Rietkapbrand (Groot)                                                             | 8230        | 01-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -13677,7 +13704,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -13694,7 +13720,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -13718,7 +13743,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -13749,10 +13773,18 @@ Seen split: last 30 days, old seen, and never seen.
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
 | 100/abc        | Ammoniakalarm in opslagloods                                                     | 9820        | 16-10-2026 |
 | 312/ab         | Lekkende goederenwagon (Groot)                                                   | 7070        | 09-10-2026 |
+| 326            | Brand in landbouwschuur                                                          | 5635        | 04-12-2026 |
 | 347            | Brand bij afvalverwerker                                                         | 17500       | 13-10-2026 |
+| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 435            | Lekkende tankwagen                                                               | 6660        | 03-10-2026 |
+| 435-0          | Lekkende tankwagen                                                               | 7510        | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
+| 716            | Akkerbrand                                                                       | 10330       | 04-12-2026 |
+| 717            | Akkerbrand                                                                       | 16895       | 04-12-2026 |
+| 871-3          | Brandende tankwagen                                                              | 8980        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
@@ -13769,6 +13801,8 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/cf         | Brand in vuurwerkopslag                                                          | 55070       | 31-10-2026 |
 | 885/de         | Brand in vuurwerkopslag                                                          | 50120       | 30-10-2026 |
 | 885/df         | Brand in vuurwerkopslag                                                          | 50520       | 02-11-2026 |
+| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 04-12-2026 |
+| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 04-12-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
 | 901/abcde      | Trein ontspoord                                                                  | 39337       | 28-08-2026 |
@@ -13863,6 +13897,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 04-12-2026 |
 | 1202/b         | Brand in ziekenhuis (Grip 1)                                                     | 13380       | 13-08-2026 |
 | 1203/ab        | Brand in ziekenhuis (Grip 2)                                                     | 28562       | 03-10-2026 |
 | 1203/b         | Brand in ziekenhuis (Grip 2)                                                     | 20850       | 27-08-2026 |
@@ -13933,6 +13968,13 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -16528,8 +16570,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## hazmat_vehicles (Count: 1780)
 
-- Last seen 30 days: 581
-- Old seen: 189
+- Last seen 30 days: 563
+- Old seen: 207
 - Never seen: 1010
 
 ### Last Seen 30 Days
@@ -16580,7 +16622,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 312/c          | Lekkende goederenwagon (Groot)                                                   | 6520        | 02-12-2026 |
 | 320            | Brand op binnenvaartschip                                                        | 5150        | 02-12-2026 |
 | 320-0          | Brand op binnenvaartschip                                                        | 6850        | 03-12-2026 |
-| 326            | Brand in landbouwschuur                                                          | 5635        | 03-12-2026 |
 | 326-0          | Brand in landbouwschuur                                                          | 6485        | 30-11-2026 |
 | 327            | Brand in landbouwschuur                                                          | 8760        | 01-12-2026 |
 | 327-0          | Brand in landbouwschuur                                                          | 11310       | 03-12-2026 |
@@ -16593,7 +16634,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 379            | Vreemde lucht in winkelcentrum                                                   | 4000        | 03-12-2026 |
 | 392            | Brand bij afvalverwerker (Groot)                                                 | 5600        | 03-12-2026 |
 | 393            | Brand bij afvalverwerker (Zeer Groot)                                            | 7100        | 03-12-2026 |
-| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 03-12-2026 |
 | 394/a          | Brand bij afvalverwerker (Grip 1)                                                | 11637       | 03-12-2026 |
 | 394/ab         | Brand bij afvalverwerker (Grip 1)                                                | 12637       | 02-12-2026 |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
@@ -16603,8 +16643,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
@@ -16617,12 +16655,10 @@ Seen split: last 30 days, old seen, and never seen.
 | 429/b          | Brand in bouwmarkt (Grip 2)                                                      | 15050       | 30-11-2026 |
 | 433            | Lekkende tankwagen                                                               | 1200        | 01-12-2026 |
 | 434            | Lekkende tankwagen                                                               | 3800        | 03-12-2026 |
-| 435-0          | Lekkende tankwagen                                                               | 7510        | 03-12-2026 |
 | 461            | Vliegtuig met motorisch probleem                                                 | 8570        | 30-11-2026 |
 | 462            | Drugsafval aangetroffen                                                          | 3590        | 03-12-2026 |
 | 463            | Verdachte vaten aangetroffen                                                     | 3590        | 03-12-2026 |
 | 463/a          | Verdachte vaten aangetroffen                                                     | 4390        | 01-12-2026 |
-| 464            | Stankoverlast                                                                    | 550         | 03-12-2026 |
 | 483            | Vat met gevaarlijke stoffen omgevallen                                           | 1150        | 02-12-2026 |
 | 484-0          | Vat met gevaarlijke stoffen omgevallen                                           | 4730        | 02-12-2026 |
 | 485-0          | Vat met gevaarlijke stoffen omgevallen                                           | 7510        | 02-12-2026 |
@@ -16657,8 +16693,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 711            | Brand in boerderij                                                               | 12540       | 03-12-2026 |
 | 714            | Brand in hooischuur                                                              | 13595       | 02-12-2026 |
 | 714-0          | Brand in hooischuur                                                              | 15295       | 03-12-2026 |
-| 716            | Akkerbrand                                                                       | 10330       | 03-12-2026 |
-| 717            | Akkerbrand                                                                       | 16895       | 03-12-2026 |
 | 724            | Explosie in woonhuis                                                             | 11420       | 03-12-2026 |
 | 724-0          | Explosie in woonhuis                                                             | 14820       | 03-12-2026 |
 | 761            | Lekkage gevaarlijke stoffen (Klein)                                              | 2570        | 03-12-2026 |
@@ -16691,7 +16725,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 868/a          | Duinbrand (Grip 1)                                                               | 26683       | 03-12-2026 |
 | 868/ab         | Duinbrand (Grip 1)                                                               | 27683       | 03-12-2026 |
 | 868/b          | Duinbrand (Grip 1)                                                               | 21547       | 02-12-2026 |
-| 871-3          | Brandende tankwagen                                                              | 8980        | 03-12-2026 |
 | 875            | Personen onwel in school                                                         | 10290       | 02-12-2026 |
 | 880            | Duinbrand (Grip 2)                                                               | 40884       | 03-12-2026 |
 | 880/a          | Duinbrand (Grip 2)                                                               | 51855       | 03-12-2026 |
@@ -16723,9 +16756,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/f          | Brand in vuurwerkopslag                                                          | 49870       | 25-11-2026 |
 | 885/fg         | Brand in vuurwerkopslag                                                          | 50470       | 03-12-2026 |
 | 885/g          | Brand in vuurwerkopslag                                                          | 49270       | 02-12-2026 |
-| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 03-12-2026 |
 | 894            | 750 Brandweerkazerne mijlpaal                                                    | 38370       | 03-12-2026 |
-| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 03-12-2026 |
 | 901            | Trein ontspoord                                                                  | 24120       | 29-11-2026 |
 | 901/a          | Trein ontspoord                                                                  | 24920       | 28-11-2026 |
 | 901/abcd       | Trein ontspoord                                                                  | 38087       | 30-11-2026 |
@@ -17030,7 +17061,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/f         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 36690       | 02-12-2026 |
 | 1229/fg        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 47290       | 02-12-2026 |
 | 1229/g         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 41590       | 01-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -17045,14 +17075,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 1233/c         | Brand in tram (Grip 1)                                                           | 22880       | 03-12-2026 |
 | 1233/d         | Brand in tram (Grip 1)                                                           | 18330       | 01-12-2026 |
 | 1234           | Woonhuis ingestort                                                               | 12260       | 03-12-2026 |
-| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1244           | Rietkapbrand (Groot)                                                             | 7830        | 03-12-2026 |
 | 1244/a         | Rietkapbrand (Groot)                                                             | 8230        | 01-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -17065,7 +17092,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -17080,7 +17106,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -17093,7 +17118,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -17125,12 +17149,21 @@ Seen split: last 30 days, old seen, and never seen.
 | 100/abc        | Ammoniakalarm in opslagloods                                                     | 9820        | 16-10-2026 |
 | 234            | Vliegtuig neergestort                                                            | 15120       | 13-10-2026 |
 | 312/ab         | Lekkende goederenwagon (Groot)                                                   | 7070        | 09-10-2026 |
+| 326            | Brand in landbouwschuur                                                          | 5635        | 04-12-2026 |
 | 347            | Brand bij afvalverwerker                                                         | 17500       | 13-10-2026 |
+| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 435            | Lekkende tankwagen                                                               | 6660        | 03-10-2026 |
+| 435-0          | Lekkende tankwagen                                                               | 7510        | 04-12-2026 |
+| 464            | Stankoverlast                                                                    | 550         | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
 | 583            | Lekkende chocoladevrachtwagen                                                    | 5000        | 08-07-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
+| 716            | Akkerbrand                                                                       | 10330       | 04-12-2026 |
+| 717            | Akkerbrand                                                                       | 16895       | 04-12-2026 |
 | 787/abc        | Persoon bekneld in gierput                                                       | 7110        | 01-11-2026 |
+| 871-3          | Brandende tankwagen                                                              | 8980        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
@@ -17147,6 +17180,8 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/cf         | Brand in vuurwerkopslag                                                          | 55070       | 31-10-2026 |
 | 885/de         | Brand in vuurwerkopslag                                                          | 50120       | 30-10-2026 |
 | 885/df         | Brand in vuurwerkopslag                                                          | 50520       | 02-11-2026 |
+| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 04-12-2026 |
+| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 04-12-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
 | 901/abcde      | Trein ontspoord                                                                  | 39337       | 28-08-2026 |
@@ -17311,6 +17346,13 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -18330,8 +18372,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## heavy_rescue_vehicles (Count: 1973)
 
-- Last seen 30 days: 750
-- Old seen: 202
+- Last seen 30 days: 726
+- Old seen: 226
 - Never seen: 1021
 
 ### Last Seen 30 Days
@@ -18382,7 +18424,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 155            | Gaslekkage                                                                       | 890         | 03-12-2026 |
@@ -18442,18 +18483,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 293/a          | Ongeval met trein en vrachtwagen (THV Middel)                                    | 3030        | 03-12-2026 |
 | 293/ab         | Ongeval met trein en vrachtwagen (THV Middel)                                    | 7830        | 02-12-2026 |
 | 293/b          | Ongeval met trein en vrachtwagen (THV Middel)                                    | 7230        | 01-12-2026 |
-| 305            | Verkeersongeval met touringcar                                                   | 3190        | 03-12-2026 |
-| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 03-12-2026 |
-| 306            | Verkeersongeval met touringcar                                                   | 4400        | 03-12-2026 |
 | 306-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307            | Verkeersongeval met touringcar                                                   | 7230        | 03-12-2026 |
 | 307-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 03-12-2026 |
 | 307-1          | Verkeersongeval met touringcar                                                   | 13470       | 03-12-2026 |
 | 307-1/a        | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2          | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2/a        | Verkeersongeval met touringcar                                                   | 15070       | 03-12-2026 |
-| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 03-12-2026 |
 | 308            | Natuurbrand (Grip 3)                                                             | 35822       | 02-12-2026 |
 | 308/a          | Natuurbrand (Grip 3)                                                             | 48465       | 03-12-2026 |
 | 308/ab         | Natuurbrand (Grip 3)                                                             | 49465       | 03-12-2026 |
@@ -18475,7 +18510,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 315/a          | Brand in passagierstrein (Groot)                                                 | 12620       | 03-12-2026 |
 | 320            | Brand op binnenvaartschip                                                        | 5150        | 02-12-2026 |
 | 320-0          | Brand op binnenvaartschip                                                        | 6850        | 03-12-2026 |
-| 326            | Brand in landbouwschuur                                                          | 5635        | 03-12-2026 |
 | 326-0          | Brand in landbouwschuur                                                          | 6485        | 30-11-2026 |
 | 327            | Brand in landbouwschuur                                                          | 8760        | 01-12-2026 |
 | 327-0          | Brand in landbouwschuur                                                          | 11310       | 03-12-2026 |
@@ -18503,7 +18537,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 365            | Brand op passagiersschip                                                         | 4800        | 03-12-2026 |
 | 370            | Verkeersongeval met vrachtwagen en fietser                                       | 1200        | 03-12-2026 |
 | 370-0          | Verkeersongeval met vrachtwagen en fietser                                       | 2890        | 03-12-2026 |
-| 375            | Persoon bekneld onder kerstpakketten                                             | 1420        | 03-12-2026 |
 | 376            | Persoon te water                                                                 | 3000        | 01-12-2026 |
 | 377            | Persoon te water                                                                 | 5200        | 02-12-2026 |
 | 377/a          | Persoon te water                                                                 | 6000        | 20-11-2026 |
@@ -18516,7 +18549,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 389            | Bouwvakker bekneld onder bouwmateriaal                                           | 900         | 29-11-2026 |
 | 392            | Brand bij afvalverwerker (Groot)                                                 | 5600        | 03-12-2026 |
 | 393            | Brand bij afvalverwerker (Zeer Groot)                                            | 7100        | 03-12-2026 |
-| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 03-12-2026 |
 | 394/a          | Brand bij afvalverwerker (Grip 1)                                                | 11637       | 03-12-2026 |
 | 394/ab         | Brand bij afvalverwerker (Grip 1)                                                | 12637       | 02-12-2026 |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
@@ -18526,8 +18558,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
@@ -18556,7 +18586,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 432            | Persoon bekneld onder heftruck                                                   | 1050        | 03-12-2026 |
 | 433            | Lekkende tankwagen                                                               | 1200        | 01-12-2026 |
 | 434            | Lekkende tankwagen                                                               | 3800        | 03-12-2026 |
-| 435-0          | Lekkende tankwagen                                                               | 7510        | 03-12-2026 |
 | 437            | Persoon te water                                                                 | 1150        | 03-12-2026 |
 | 439            | Duiker vermist                                                                   | 1100        | 29-11-2026 |
 | 452            | Vogel vast in schoorsteen                                                        | 1250        | 03-12-2026 |
@@ -18610,7 +18639,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 605            | Brand in Silo                                                                    | 11760       | 02-12-2026 |
 | 605-0          | Brand in Silo                                                                    | 13460       | 03-12-2026 |
 | 622            | Auto tankstation ingereden                                                       | 2610        | 03-12-2026 |
-| 623            | Auto tankstation ingereden                                                       | 1930        | 02-12-2026 |
 | 627            | Kind vast in hek                                                                 | 1420        | 03-12-2026 |
 | 628            | Kind vast in klimtoestel                                                         | 1420        | 03-12-2026 |
 | 629            | Lek/zinken plezierjacht                                                          | 2320        | 22-11-2026 |
@@ -18663,9 +18691,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 853-1          | Vliegtuig neergestort                                                            | 23660       | 03-12-2026 |
 | 853-1/a        | Vliegtuig neergestort                                                            | 24460       | 03-12-2026 |
 | 853/a          | Vliegtuig neergestort                                                            | 7690        | 29-11-2026 |
-| 857            | Verkeersongeval door gevallen bladeren                                           | 2600        | 03-12-2026 |
 | 862            | Ongeluk op mistige weg                                                           | 1580        | 03-12-2026 |
-| 863            | Ongeluk met overstekend hert                                                     | 1750        | 03-12-2026 |
 | 865            | Bladeren op spoor                                                                | 1080        | 03-12-2026 |
 | 869            | Aanrijding hulpverleningsvoertuig                                                | 2100        | 03-12-2026 |
 | 869/a          | Aanrijding hulpverleningsvoertuig                                                | 2400        | 03-12-2026 |
@@ -18692,7 +18718,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/f          | Brand in vuurwerkopslag                                                          | 49870       | 25-11-2026 |
 | 885/fg         | Brand in vuurwerkopslag                                                          | 50470       | 03-12-2026 |
 | 885/g          | Brand in vuurwerkopslag                                                          | 49270       | 02-12-2026 |
-| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 03-12-2026 |
 | 888            | 250 Ambulancestandplaats mijlpaal                                                | 20000       | 03-12-2026 |
 | 889            | 500 Ambulancestandplaats mijlpaal                                                | 30000       | 03-12-2026 |
 | 890            | 500 Politiebureau mijlpaal                                                       | 40000       | 03-12-2026 |
@@ -18847,7 +18872,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1034/gh        | Brand in nucleaire installatie                                                   | 71860       | 29-11-2026 |
 | 1034/h         | Brand in nucleaire installatie                                                   | 70260       | 02-12-2026 |
 | 1034/i         | Brand in nucleaire installatie                                                   | 70010       | 02-12-2026 |
-| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 03-12-2026 |
 | 1052-1         | Brand overheidsgebouw                                                            | 7940        | 03-12-2026 |
 | 1052-2         | Brand overheidsgebouw                                                            | 18620       | 03-12-2026 |
 | 1052-3         | Brand overheidsgebouw                                                            | 26540       | 03-12-2026 |
@@ -18880,7 +18904,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1124           | Vrachtwagen omgevallen in de greppel                                             | 2150        | 03-12-2026 |
 | 1128           | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 10970       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1129           | Achtervolging eindigt met botstende verdachte in supermarkt, waterleiding breekt | 4530        | 03-12-2026 |
 | 1134           | Scootmobiel te water                                                             | 4240        | 30-11-2026 |
@@ -18888,7 +18911,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1143           | Ambulance betrokken bij ongeluk                                                  | 5950        | 03-12-2026 |
 | 1145           | Brand in Bibliotheek                                                             | 7925        | 03-12-2026 |
 | 1154           | Brand in graandroger                                                             | 9500        | 30-11-2026 |
-| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 03-12-2026 |
 | 1158           | Brand in serverruimte (Groot)                                                    | 13265       | 03-12-2026 |
 | 1160           | Brandende laadpaal                                                               | 2035        | 03-12-2026 |
 | 1163           | Explosie luchthaven                                                              | 19810       | 03-12-2026 |
@@ -18899,8 +18921,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1180/a         | Brand in snackbar (Grip 1)                                                       | 14000       | 03-12-2026 |
 | 1181           | Chloorgas ontsnapt                                                               | 9560        | 03-12-2026 |
 | 1184           | Voetganger aangereden door rendier                                               | 1250        | 03-12-2026 |
-| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 03-12-2026 |
-| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 03-12-2026 |
 | 1203           | Brand in ziekenhuis (Grip 2)                                                     | 20050       | 28-11-2026 |
 | 1203/a         | Brand in ziekenhuis (Grip 2)                                                     | 27562       | 26-11-2026 |
 | 1203/abc       | Brand in ziekenhuis (Grip 2)                                                     | 29562       | 15-11-2026 |
@@ -19024,7 +19044,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/f         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 36690       | 02-12-2026 |
 | 1229/fg        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 47290       | 02-12-2026 |
 | 1229/g         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 41590       | 01-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -19054,7 +19073,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -19095,22 +19113,38 @@ Seen split: last 30 days, old seen, and never seen.
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
 | 59             | Brand in opslagloods                                                             | 13710       | 13-10-2026 |
 | 100/abc        | Ammoniakalarm in opslagloods                                                     | 9820        | 16-10-2026 |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 145            | Natuurbrand                                                                      | 70194       | 03-10-2026 |
 | 181/a          | Verkeersongeval met beknelling                                                   | 2890        | 14-08-2026 |
 | 181/ab         | Verkeersongeval met beknelling                                                   | 3290        | 05-10-2026 |
 | 234            | Vliegtuig neergestort                                                            | 15120       | 13-10-2026 |
 | 252/a          | Vrachtwagen te water                                                             | 4630        | 28-07-2026 |
 | 252/ab         | Vrachtwagen te water                                                             | 4930        | 01-09-2026 |
+| 305            | Verkeersongeval met touringcar                                                   | 3190        | 04-12-2026 |
+| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 04-12-2026 |
+| 306            | Verkeersongeval met touringcar                                                   | 4400        | 04-12-2026 |
+| 307            | Verkeersongeval met touringcar                                                   | 7230        | 04-12-2026 |
+| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 04-12-2026 |
+| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 04-12-2026 |
 | 312/ab         | Lekkende goederenwagon (Groot)                                                   | 7070        | 09-10-2026 |
+| 326            | Brand in landbouwschuur                                                          | 5635        | 04-12-2026 |
 | 347            | Brand bij afvalverwerker                                                         | 17500       | 13-10-2026 |
+| 375            | Persoon bekneld onder kerstpakketten                                             | 1420        | 04-12-2026 |
+| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 435            | Lekkende tankwagen                                                               | 6660        | 03-10-2026 |
+| 435-0          | Lekkende tankwagen                                                               | 7510        | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
 | 518            | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 9200        | 26-10-2026 |
 | 518/a          | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 12250       | 22-10-2026 |
 | 580            | Ingestort konijnenhol                                                            | 2440        | 08-07-2026 |
 | 583            | Lekkende chocoladevrachtwagen                                                    | 5000        | 08-07-2026 |
 | 586            | Gekantelde paaseivrachtwagen                                                     | 1420        | 08-07-2026 |
+| 623            | Auto tankstation ingereden                                                       | 1930        | 04-12-2026 |
 | 787/abc        | Persoon bekneld in gierput                                                       | 7110        | 01-11-2026 |
+| 857            | Verkeersongeval door gevallen bladeren                                           | 2600        | 04-12-2026 |
+| 863            | Ongeluk met overstekend hert                                                     | 1750        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
 | 885/acef       | Brand in vuurwerkopslag                                                          | 56670       | 09-07-2026 |
@@ -19126,6 +19160,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/cf         | Brand in vuurwerkopslag                                                          | 55070       | 31-10-2026 |
 | 885/de         | Brand in vuurwerkopslag                                                          | 50120       | 30-10-2026 |
 | 885/df         | Brand in vuurwerkopslag                                                          | 50520       | 02-11-2026 |
+| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 04-12-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
 | 901/abcde      | Trein ontspoord                                                                  | 39337       | 28-08-2026 |
@@ -19216,6 +19251,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1034/dg        | Brand in nucleaire installatie                                                   | 72410       | 07-10-2026 |
 | 1034/efh       | Brand in nucleaire installatie                                                   | 72760       | 29-10-2026 |
 | 1034/fgh       | Brand in nucleaire installatie                                                   | 73060       | 02-10-2026 |
+| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 04-12-2026 |
 | 1098           | Brand op zomerkamp                                                               | 3180        | 29-08-2026 |
 | 1099           | Storing in attractie pretpark                                                    | 1420        | 28-08-2026 |
 | 1104/ab        | Aanrijding trein & betonmixer                                                    | 22662       | 02-11-2026 |
@@ -19225,6 +19261,10 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
+| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 04-12-2026 |
+| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 04-12-2026 |
+| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 04-12-2026 |
 | 1197           | Vrachtwagen met eierpunch gekanteld                                              | 1760        | 08-07-2026 |
 | 1203/ab        | Brand in ziekenhuis (Grip 2)                                                     | 28562       | 03-10-2026 |
 | 1203/b         | Brand in ziekenhuis (Grip 2)                                                     | 20850       | 27-08-2026 |
@@ -19294,6 +19334,8 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
 | 1259/ab        | Ezel in sloot                                                                    | 1810        | 19-10-2026 |
 
 ### Never Seen
@@ -20325,8 +20367,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## hondengeleider (Count: 121)
 
-- Last seen 30 days: 104
-- Old seen: 9
+- Last seen 30 days: 97
+- Old seen: 16
 - Never seen: 8
 
 ### Last Seen 30 Days
@@ -20375,14 +20417,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 684            | Geweld tegen hulpverleners                                                       | 1510        | 03-12-2026 |
 | 685            | Geweld tegen hulpverleners                                                       | 3150        | 03-12-2026 |
 | 687-2          | Brand zonnepanelen                                                               | 26740       | 03-12-2026 |
-| 720            | Grote vechtpartij                                                                | 2650        | 03-12-2026 |
-| 721            | Spontane opstand                                                                 | 9380        | 03-12-2026 |
 | 721/a          | Spontane opstand                                                                 | 10180       | 27-11-2026 |
 | 764            | Opbreken manifestatie                                                            | 10365       | 03-12-2026 |
 | 764/a          | Opbreken manifestatie                                                            | 11165       | 28-11-2026 |
 | 765            | Onaangekondigde demonstratie                                                     | 6955        | 02-12-2026 |
 | 765/a          | Onaangekondigde demonstratie                                                     | 7755        | 30-11-2026 |
-| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 03-12-2026 |
 | 771            | Aanhouding georganiseerde misdaad                                                | 6230        | 03-12-2026 |
 | 846/a          | Woningoverval                                                                    | 3480        | 30-11-2026 |
 | 850            | Ramkraak                                                                         | 2310        | 03-12-2026 |
@@ -20421,27 +20460,26 @@ Seen split: last 30 days, old seen, and never seen.
 | 1002/a         | Blokkade door boze menigte                                                       | 15330       | 03-12-2026 |
 | 1028           | Terroristische aanslag                                                           | 28860       | 03-12-2026 |
 | 1028/a         | Terroristische aanslag                                                           | 29660       | 02-12-2026 |
-| 1031           | Festival                                                                         | 31020       | 03-12-2026 |
 | 1044           | Overval tankstation met gijzeling                                                | 7400        | 03-12-2026 |
 | 1044/a         | Overval tankstation met gijzeling                                                | 8200        | 03-12-2026 |
-| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 03-12-2026 |
 | 1052-2         | Brand overheidsgebouw                                                            | 18620       | 03-12-2026 |
 | 1052-3         | Brand overheidsgebouw                                                            | 26540       | 03-12-2026 |
 | 1052-4         | Brand overheidsgebouw                                                            | 36110       | 03-12-2026 |
 | 1054-0         | Explosief gevonden in winkelcentrum                                              | 6645        | 03-12-2026 |
 | 1054-1         | Explosief gevonden in winkelcentrum                                              | 20280       | 02-12-2026 |
 | 1062           | School shooting                                                                  | 1970        | 03-12-2026 |
-| 1062-0         | School shooting                                                                  | 9130        | 03-12-2026 |
 | 1062-1         | School shooting                                                                  | 12570       | 29-11-2026 |
 | 1119           | Gestolen vrachtwagen botst in een casino                                         | 5450        | 02-12-2026 |
 | 1172           | Illegale plantage (klein)                                                        | 5000        | 03-12-2026 |
-| 1185           | Protesterende elven                                                              | 5640        | 03-12-2026 |
 | 1200           | Rellen tijdens voetbal wedstrijd                                                 | 19680       | 03-12-2026 |
 
 ### Old Seen
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 720            | Grote vechtpartij                                                                | 2650        | 04-12-2026 |
+| 721            | Spontane opstand                                                                 | 9380        | 04-12-2026 |
+| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 04-12-2026 |
 | 897-0/a        | Rellen na stadsderby                                                             | 17355       | 27-08-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 963            | Grote alcoholcontrole bij race-evenement                                         | 12390       | 23-08-2026 |
@@ -20450,7 +20488,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 971            | Protest voor racecircuit                                                         | 2530        | 24-08-2026 |
 | 971-0          | Protest voor racecircuit                                                         | 5230        | 22-08-2026 |
 | 980            | Uit de hand gelopen manifestatie                                                 | 45080       | 17-09-2026 |
+| 1031           | Festival                                                                         | 31020       | 04-12-2026 |
 | 1039-0         | Vader vermist                                                                    | 3480        | 22-06-2026 |
+| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 04-12-2026 |
+| 1062-0         | School shooting                                                                  | 9130        | 04-12-2026 |
+| 1185           | Protesterende elven                                                              | 5640        | 04-12-2026 |
 
 ### Never Seen
 
@@ -21330,8 +21372,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## lebefkw (Count: 73)
 
-- Last seen 30 days: 63
-- Old seen: 6
+- Last seen 30 days: 59
+- Old seen: 10
 - Never seen: 4
 
 ### Last Seen 30 Days
@@ -21344,7 +21386,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 117-0          | Voetbalwedstrijd, risicowedstrijd                                                | 20910       | 01-12-2026 |
 | 166            | Toezicht manifestatie pietendiscussie                                            | 29430       | 01-12-2026 |
 | 245            | Ontruimen kraakpand                                                              | 7365        | 02-12-2026 |
-| 247            | Persoon vermist                                                                  | 3580        | 03-12-2026 |
 | 248            | Persoon vermist                                                                  | 5440        | 03-12-2026 |
 | 248/a          | Persoon vermist                                                                  | 6240        | 01-12-2026 |
 | 492            | Ongeregeldheden voetbalsupporters horeca                                         | 6010        | 02-12-2026 |
@@ -21361,7 +21402,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 493-2          | Ongeregeldheden voetbalsupporters horeca                                         | 4720        | 22-11-2026 |
 | 593            | Begeleiding demonstratie (klein)                                                 | 9720        | 30-11-2026 |
 | 594            | Begeleiding demonstratie (groot)                                                 | 35910       | 25-11-2026 |
-| 721            | Spontane opstand                                                                 | 9380        | 03-12-2026 |
 | 721/a          | Spontane opstand                                                                 | 10180       | 27-11-2026 |
 | 763            | Toezicht bij manifestatie                                                        | 4715        | 02-12-2026 |
 | 763/a          | Toezicht bij manifestatie                                                        | 5515        | 04-11-2026 |
@@ -21398,20 +21438,22 @@ Seen split: last 30 days, old seen, and never seen.
 | 977            | Begeleiding demonstratie (groot)                                                 | 43135       | 30-11-2026 |
 | 1002           | Blokkade door boze menigte                                                       | 14530       | 03-12-2026 |
 | 1002/a         | Blokkade door boze menigte                                                       | 15330       | 03-12-2026 |
-| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 03-12-2026 |
-| 1185           | Protesterende elven                                                              | 5640        | 03-12-2026 |
 | 1200           | Rellen tijdens voetbal wedstrijd                                                 | 19680       | 03-12-2026 |
 
 ### Old Seen
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 247            | Persoon vermist                                                                  | 3580        | 04-12-2026 |
+| 721            | Spontane opstand                                                                 | 9380        | 04-12-2026 |
 | 897-0/a        | Rellen na stadsderby                                                             | 17355       | 27-08-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 968            | Uit de handgelopen overwinningsfeest                                             | 7740        | 24-08-2026 |
 | 971-0          | Protest voor racecircuit                                                         | 5230        | 22-08-2026 |
 | 980            | Uit de hand gelopen manifestatie                                                 | 45080       | 17-09-2026 |
+| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 04-12-2026 |
 | 1142           | Onaangekondigde paashaasstaking                                                  | 7500        | 08-07-2026 |
+| 1185           | Protesterende elven                                                              | 5640        | 04-12-2026 |
 
 ### Never Seen
 
@@ -23695,7 +23737,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## military_police (Count: 45)
 
-- Last seen 30 days: 26
+- Last seen 30 days: 25
+- Old seen: 1
 - Never seen: 19
 
 ### Last Seen 30 Days
@@ -23709,7 +23752,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1150           | Verdovende middelen aangetroffen in bagage                                       | 600         | 03-12-2026 |
 | 1151           | Verdacht vaartuig in de haven                                                    | 1170        | 03-12-2026 |
 | 1152           | Drugs aangetroffen in pakket                                                     | 600         | 03-12-2026 |
-| 1153           | Militair betrokken bij verkeersongeluk                                           | 940         | 03-12-2026 |
 | 1161           | Verdachte situatie luchthaven                                                    | 970         | 03-12-2026 |
 | 1162           | Verdacht pakket luchthaven                                                       | 2840        | 03-12-2026 |
 | 1163           | Explosie luchthaven                                                              | 19810       | 03-12-2026 |
@@ -23728,6 +23770,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 1263/de        | Dijkdoorbraak                                                                    | 51390       | 29-11-2026 |
 | 1263/def       | Dijkdoorbraak                                                                    | 52790       | 30-11-2026 |
 | 1263/df        | Dijkdoorbraak                                                                    | 47390       | 24-11-2026 |
+
+### Old Seen
+
+| ID             | Name                                                                             | Avg Credits | Last Seen  |
+| -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 1153           | Militair betrokken bij verkeersongeluk                                           | 940         | 04-12-2026 |
 
 ### Never Seen
 
@@ -23785,8 +23833,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## mobile_air_vehicles (Count: 1727)
 
-- Last seen 30 days: 575
-- Old seen: 183
+- Last seen 30 days: 554
+- Old seen: 204
 - Never seen: 969
 
 ### Last Seen 30 Days
@@ -23794,9 +23842,7 @@ Seen split: last 30 days, old seen, and never seen.
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
 | 20             | Brand in kelder                                                                  | 3210        | 03-12-2026 |
-| 26             | Brand in supermarkt                                                              | 3550        | 03-12-2026 |
 | 29             | Brand in werkplaats (Groot)                                                      | 4640        | 03-12-2026 |
-| 34             | Brand in supermarkt                                                              | 1580        | 03-12-2026 |
 | 42             | Brand in tankstation                                                             | 6510        | 03-12-2026 |
 | 42-0           | Brand in tankstation                                                             | 7360        | 03-12-2026 |
 | 53             | Brand in sporthal                                                                | 5240        | 02-12-2026 |
@@ -23807,7 +23853,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 157            | Brand in ziekenhuis (Groot)                                                      | 8600        | 03-12-2026 |
@@ -23845,7 +23890,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 315/a          | Brand in passagierstrein (Groot)                                                 | 12620       | 03-12-2026 |
 | 320            | Brand op binnenvaartschip                                                        | 5150        | 02-12-2026 |
 | 320-0          | Brand op binnenvaartschip                                                        | 6850        | 03-12-2026 |
-| 326            | Brand in landbouwschuur                                                          | 5635        | 03-12-2026 |
 | 326-0          | Brand in landbouwschuur                                                          | 6485        | 30-11-2026 |
 | 327            | Brand in landbouwschuur                                                          | 8760        | 01-12-2026 |
 | 327-0          | Brand in landbouwschuur                                                          | 11310       | 03-12-2026 |
@@ -23870,7 +23914,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 386            | Brand in parkeergarage                                                           | 5240        | 03-12-2026 |
 | 386-0          | Brand in parkeergarage                                                           | 6940        | 02-12-2026 |
 | 393            | Brand bij afvalverwerker (Zeer Groot)                                            | 7100        | 03-12-2026 |
-| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 03-12-2026 |
 | 394/a          | Brand bij afvalverwerker (Grip 1)                                                | 11637       | 03-12-2026 |
 | 394/ab         | Brand bij afvalverwerker (Grip 1)                                                | 12637       | 02-12-2026 |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
@@ -23880,8 +23923,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
@@ -23937,8 +23978,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 711            | Brand in boerderij                                                               | 12540       | 03-12-2026 |
 | 714            | Brand in hooischuur                                                              | 13595       | 02-12-2026 |
 | 714-0          | Brand in hooischuur                                                              | 15295       | 03-12-2026 |
-| 716            | Akkerbrand                                                                       | 10330       | 03-12-2026 |
-| 717            | Akkerbrand                                                                       | 16895       | 03-12-2026 |
 | 724            | Explosie in woonhuis                                                             | 11420       | 03-12-2026 |
 | 724-0          | Explosie in woonhuis                                                             | 14820       | 03-12-2026 |
 | 780            | Brand in houtzagerij                                                             | 9670        | 03-12-2026 |
@@ -23954,7 +23993,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 868/a          | Duinbrand (Grip 1)                                                               | 26683       | 03-12-2026 |
 | 868/ab         | Duinbrand (Grip 1)                                                               | 27683       | 03-12-2026 |
 | 868/b          | Duinbrand (Grip 1)                                                               | 21547       | 02-12-2026 |
-| 871-3          | Brandende tankwagen                                                              | 8980        | 03-12-2026 |
 | 875            | Personen onwel in school                                                         | 10290       | 02-12-2026 |
 | 880            | Duinbrand (Grip 2)                                                               | 40884       | 03-12-2026 |
 | 880/a          | Duinbrand (Grip 2)                                                               | 51855       | 03-12-2026 |
@@ -23986,15 +24024,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/f          | Brand in vuurwerkopslag                                                          | 49870       | 25-11-2026 |
 | 885/fg         | Brand in vuurwerkopslag                                                          | 50470       | 03-12-2026 |
 | 885/g          | Brand in vuurwerkopslag                                                          | 49270       | 02-12-2026 |
-| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 03-12-2026 |
 | 888            | 250 Ambulancestandplaats mijlpaal                                                | 20000       | 03-12-2026 |
 | 889            | 500 Ambulancestandplaats mijlpaal                                                | 30000       | 03-12-2026 |
 | 890            | 500 Politiebureau mijlpaal                                                       | 40000       | 03-12-2026 |
 | 891            | 750 Politiebureau mijlpaal                                                       | 45000       | 03-12-2026 |
 | 892            | 1000 Politiebureau mijlpaal                                                      | 50000       | 02-12-2026 |
-| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 03-12-2026 |
 | 894            | 750 Brandweerkazerne mijlpaal                                                    | 38370       | 03-12-2026 |
-| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 03-12-2026 |
 | 901            | Trein ontspoord                                                                  | 24120       | 29-11-2026 |
 | 901/a          | Trein ontspoord                                                                  | 24920       | 28-11-2026 |
 | 901/abcd       | Trein ontspoord                                                                  | 38087       | 30-11-2026 |
@@ -24127,7 +24162,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1054-1         | Explosief gevonden in winkelcentrum                                              | 20280       | 02-12-2026 |
 | 1136           | Koolmonoxidevergiftiging in een school                                           | 6000        | 03-12-2026 |
 | 1154           | Brand in graandroger                                                             | 9500        | 30-11-2026 |
-| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 03-12-2026 |
 | 1158           | Brand in serverruimte (Groot)                                                    | 13265       | 03-12-2026 |
 | 1163           | Explosie luchthaven                                                              | 19810       | 03-12-2026 |
 | 1168           | Explosie in woonwijk                                                             | 19810       | 30-11-2026 |
@@ -24285,7 +24319,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/g         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 41590       | 01-12-2026 |
 | 1232           | Brand in tram (Groot)                                                            | 9240        | 03-12-2026 |
 | 1232/a         | Brand in tram (Groot)                                                            | 13190       | 03-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -24300,14 +24333,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 1233/c         | Brand in tram (Grip 1)                                                           | 22880       | 03-12-2026 |
 | 1233/d         | Brand in tram (Grip 1)                                                           | 18330       | 01-12-2026 |
 | 1234           | Woonhuis ingestort                                                               | 12260       | 03-12-2026 |
-| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1244           | Rietkapbrand (Groot)                                                             | 7830        | 03-12-2026 |
 | 1244/a         | Rietkapbrand (Groot)                                                             | 8230        | 01-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -24320,7 +24350,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -24337,7 +24366,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -24361,7 +24389,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -24373,13 +24400,23 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 26             | Brand in supermarkt                                                              | 3550        | 04-12-2026 |
+| 34             | Brand in supermarkt                                                              | 1580        | 04-12-2026 |
 | 59             | Brand in opslagloods                                                             | 13710       | 13-10-2026 |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 145            | Natuurbrand                                                                      | 70194       | 03-10-2026 |
 | 312/ab         | Lekkende goederenwagon (Groot)                                                   | 7070        | 09-10-2026 |
+| 326            | Brand in landbouwschuur                                                          | 5635        | 04-12-2026 |
 | 347            | Brand bij afvalverwerker                                                         | 17500       | 13-10-2026 |
+| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
+| 716            | Akkerbrand                                                                       | 10330       | 04-12-2026 |
+| 717            | Akkerbrand                                                                       | 16895       | 04-12-2026 |
 | 787/abc        | Persoon bekneld in gierput                                                       | 7110        | 01-11-2026 |
+| 871-3          | Brandende tankwagen                                                              | 8980        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
@@ -24396,6 +24433,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/cf         | Brand in vuurwerkopslag                                                          | 55070       | 31-10-2026 |
 | 885/de         | Brand in vuurwerkopslag                                                          | 50120       | 30-10-2026 |
 | 885/df         | Brand in vuurwerkopslag                                                          | 50520       | 02-11-2026 |
+| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 04-12-2026 |
+| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 04-12-2026 |
+| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 04-12-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
 | 901/abcde      | Trein ontspoord                                                                  | 39337       | 28-08-2026 |
@@ -24486,6 +24526,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1083           | Brand in stadion                                                                 | 9000        | 20-07-2026 |
 | 1098           | Brand op zomerkamp                                                               | 3180        | 29-08-2026 |
 | 1141           | Brand in chocolade-eierenfabriek                                                 | 13755       | 08-07-2026 |
+| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 04-12-2026 |
 | 1202/b         | Brand in ziekenhuis (Grip 1)                                                     | 13380       | 13-08-2026 |
 | 1203/ab        | Brand in ziekenhuis (Grip 2)                                                     | 28562       | 03-10-2026 |
 | 1203/b         | Brand in ziekenhuis (Grip 2)                                                     | 20850       | 27-08-2026 |
@@ -24556,6 +24597,13 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -25534,8 +25582,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## mobile_command_vehicles (Count: 1923)
 
-- Last seen 30 days: 697
-- Old seen: 194
+- Last seen 30 days: 672
+- Old seen: 219
 - Never seen: 1032
 
 ### Last Seen 30 Days
@@ -25544,7 +25592,6 @@ Seen split: last 30 days, old seen, and never seen.
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
 | 20             | Brand in kelder                                                                  | 3210        | 03-12-2026 |
 | 22             | Brandend dak                                                                     | 2700        | 03-12-2026 |
-| 26             | Brand in supermarkt                                                              | 3550        | 03-12-2026 |
 | 29             | Brand in werkplaats (Groot)                                                      | 4640        | 03-12-2026 |
 | 35             | Brand in ziekenhuis (Middel)                                                     | 4090        | 03-12-2026 |
 | 36             | Brandende goederenwagon (Groot)                                                  | 5970        | 03-12-2026 |
@@ -25572,7 +25619,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 155            | Gaslekkage                                                                       | 890         | 03-12-2026 |
@@ -25605,16 +25651,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 291-0          | Brand in magazijn                                                                | 10780       | 03-12-2026 |
 | 298            | Brand in museum                                                                  | 2200        | 02-12-2026 |
 | 304            | Brand in kantoorgebouw                                                           | 4730        | 03-12-2026 |
-| 306            | Verkeersongeval met touringcar                                                   | 4400        | 03-12-2026 |
 | 306-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307            | Verkeersongeval met touringcar                                                   | 7230        | 03-12-2026 |
 | 307-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 03-12-2026 |
 | 307-1          | Verkeersongeval met touringcar                                                   | 13470       | 03-12-2026 |
 | 307-1/a        | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2          | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2/a        | Verkeersongeval met touringcar                                                   | 15070       | 03-12-2026 |
-| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 03-12-2026 |
 | 308            | Natuurbrand (Grip 3)                                                             | 35822       | 02-12-2026 |
 | 308/a          | Natuurbrand (Grip 3)                                                             | 48465       | 03-12-2026 |
 | 308/ab         | Natuurbrand (Grip 3)                                                             | 49465       | 03-12-2026 |
@@ -25632,7 +25674,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 312/c          | Lekkende goederenwagon (Groot)                                                   | 6520        | 02-12-2026 |
 | 320            | Brand op binnenvaartschip                                                        | 5150        | 02-12-2026 |
 | 320-0          | Brand op binnenvaartschip                                                        | 6850        | 03-12-2026 |
-| 326            | Brand in landbouwschuur                                                          | 5635        | 03-12-2026 |
 | 326-0          | Brand in landbouwschuur                                                          | 6485        | 30-11-2026 |
 | 327            | Brand in landbouwschuur                                                          | 8760        | 01-12-2026 |
 | 327-0          | Brand in landbouwschuur                                                          | 11310       | 03-12-2026 |
@@ -25663,7 +25704,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 386-0          | Brand in parkeergarage                                                           | 6940        | 02-12-2026 |
 | 392            | Brand bij afvalverwerker (Groot)                                                 | 5600        | 03-12-2026 |
 | 393            | Brand bij afvalverwerker (Zeer Groot)                                            | 7100        | 03-12-2026 |
-| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 03-12-2026 |
 | 394/a          | Brand bij afvalverwerker (Grip 1)                                                | 11637       | 03-12-2026 |
 | 394/ab         | Brand bij afvalverwerker (Grip 1)                                                | 12637       | 02-12-2026 |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
@@ -25673,8 +25713,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
@@ -25698,7 +25736,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 429/a          | Brand in bouwmarkt (Grip 2)                                                      | 18562       | 03-12-2026 |
 | 429/ab         | Brand in bouwmarkt (Grip 2)                                                      | 19562       | 02-12-2026 |
 | 429/b          | Brand in bouwmarkt (Grip 2)                                                      | 15050       | 30-11-2026 |
-| 435-0          | Lekkende tankwagen                                                               | 7510        | 03-12-2026 |
 | 441            | Brand in gevangenis                                                              | 1950        | 02-12-2026 |
 | 442            | Brand in gevangenis                                                              | 8040        | 03-12-2026 |
 | 445            | Brand in hotel                                                                   | 2500        | 29-11-2026 |
@@ -25751,8 +25788,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 713-0          | Brand in hooischuur                                                              | 5365        | 03-12-2026 |
 | 714            | Brand in hooischuur                                                              | 13595       | 02-12-2026 |
 | 714-0          | Brand in hooischuur                                                              | 15295       | 03-12-2026 |
-| 716            | Akkerbrand                                                                       | 10330       | 03-12-2026 |
-| 717            | Akkerbrand                                                                       | 16895       | 03-12-2026 |
 | 723            | Explosie in woonhuis                                                             | 5410        | 03-12-2026 |
 | 723-0          | Explosie in woonhuis                                                             | 6210        | 03-12-2026 |
 | 724            | Explosie in woonhuis                                                             | 11420       | 03-12-2026 |
@@ -25775,7 +25810,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 868/a          | Duinbrand (Grip 1)                                                               | 26683       | 03-12-2026 |
 | 868/ab         | Duinbrand (Grip 1)                                                               | 27683       | 03-12-2026 |
 | 868/b          | Duinbrand (Grip 1)                                                               | 21547       | 02-12-2026 |
-| 871-3          | Brandende tankwagen                                                              | 8980        | 03-12-2026 |
 | 875            | Personen onwel in school                                                         | 10290       | 02-12-2026 |
 | 880            | Duinbrand (Grip 2)                                                               | 40884       | 03-12-2026 |
 | 880/a          | Duinbrand (Grip 2)                                                               | 51855       | 03-12-2026 |
@@ -25807,15 +25841,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/f          | Brand in vuurwerkopslag                                                          | 49870       | 25-11-2026 |
 | 885/fg         | Brand in vuurwerkopslag                                                          | 50470       | 03-12-2026 |
 | 885/g          | Brand in vuurwerkopslag                                                          | 49270       | 02-12-2026 |
-| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 03-12-2026 |
 | 888            | 250 Ambulancestandplaats mijlpaal                                                | 20000       | 03-12-2026 |
 | 889            | 500 Ambulancestandplaats mijlpaal                                                | 30000       | 03-12-2026 |
 | 890            | 500 Politiebureau mijlpaal                                                       | 40000       | 03-12-2026 |
 | 891            | 750 Politiebureau mijlpaal                                                       | 45000       | 03-12-2026 |
 | 892            | 1000 Politiebureau mijlpaal                                                      | 50000       | 02-12-2026 |
-| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 03-12-2026 |
 | 894            | 750 Brandweerkazerne mijlpaal                                                    | 38370       | 03-12-2026 |
-| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 03-12-2026 |
 | 899            | Aanrijding bus en tram                                                           | 9620        | 03-12-2026 |
 | 899/a          | Aanrijding bus en tram                                                           | 10620       | 20-11-2026 |
 | 899/ab         | Aanrijding bus en tram                                                           | 15770       | 22-11-2026 |
@@ -25877,7 +25908,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 945-0          | Gevel dreigt in te storten                                                       | 10205       | 03-12-2026 |
 | 948-1          | Brand op windmolenpark                                                           | 11575       | 30-11-2026 |
 | 949            | Personen vast in achtbaan                                                        | 7600        | 02-12-2026 |
-| 952-0          | Brand in stadion                                                                 | 7980        | 30-11-2026 |
 | 952-1          | Brand in stadion                                                                 | 25160       | 02-12-2026 |
 | 952-2          | Brand in stadion                                                                 | 37440       | 22-11-2026 |
 | 974            | Ontspoorde tram botst tegen gebouw                                               | 19430       | 30-11-2026 |
@@ -25981,7 +26011,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/e         | Aanrijding trein & betonmixer                                                    | 21080       | 02-12-2026 |
 | 1128           | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 10970       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1134           | Scootmobiel te water                                                             | 4240        | 30-11-2026 |
 | 1135           | Persoon onwel in hijskraan                                                       | 4620        | 01-12-2026 |
@@ -26143,7 +26172,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/f         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 36690       | 02-12-2026 |
 | 1229/fg        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 47290       | 02-12-2026 |
 | 1229/g         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 41590       | 01-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -26160,9 +26188,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1234           | Woonhuis ingestort                                                               | 12260       | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -26175,7 +26201,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -26190,7 +26215,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -26212,7 +26236,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -26244,17 +26267,31 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 26             | Brand in supermarkt                                                              | 3550        | 04-12-2026 |
 | 59             | Brand in opslagloods                                                             | 13710       | 13-10-2026 |
 | 100/abc        | Ammoniakalarm in opslagloods                                                     | 9820        | 16-10-2026 |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 145            | Natuurbrand                                                                      | 70194       | 03-10-2026 |
 | 234            | Vliegtuig neergestort                                                            | 15120       | 13-10-2026 |
+| 306            | Verkeersongeval met touringcar                                                   | 4400        | 04-12-2026 |
+| 307            | Verkeersongeval met touringcar                                                   | 7230        | 04-12-2026 |
+| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 04-12-2026 |
+| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 04-12-2026 |
 | 312/ab         | Lekkende goederenwagon (Groot)                                                   | 7070        | 09-10-2026 |
+| 326            | Brand in landbouwschuur                                                          | 5635        | 04-12-2026 |
 | 347            | Brand bij afvalverwerker                                                         | 17500       | 13-10-2026 |
+| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 435            | Lekkende tankwagen                                                               | 6660        | 03-10-2026 |
+| 435-0          | Lekkende tankwagen                                                               | 7510        | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
 | 518            | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 9200        | 26-10-2026 |
 | 518/a          | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 12250       | 22-10-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
+| 716            | Akkerbrand                                                                       | 10330       | 04-12-2026 |
+| 717            | Akkerbrand                                                                       | 16895       | 04-12-2026 |
+| 871-3          | Brandende tankwagen                                                              | 8980        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
@@ -26271,6 +26308,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/cf         | Brand in vuurwerkopslag                                                          | 55070       | 31-10-2026 |
 | 885/de         | Brand in vuurwerkopslag                                                          | 50120       | 30-10-2026 |
 | 885/df         | Brand in vuurwerkopslag                                                          | 50520       | 02-11-2026 |
+| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 04-12-2026 |
+| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 04-12-2026 |
+| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 04-12-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
 | 901/abcde      | Trein ontspoord                                                                  | 39337       | 28-08-2026 |
@@ -26316,6 +26356,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 929/bde        | Brand in gasverdeelstation                                                       | 38637       | 21-07-2026 |
 | 929/cde        | Brand in gasverdeelstation                                                       | 33160       | 02-10-2026 |
 | 929/ce         | Brand in gasverdeelstation                                                       | 32360       | 31-10-2026 |
+| 952-0          | Brand in stadion                                                                 | 7980        | 04-12-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 974/a          | Ontspoorde tram botst tegen gebouw                                               | 20230       | 28-10-2026 |
 | 974/abd        | Ontspoorde tram botst tegen gebouw                                               | 37100       | 09-10-2026 |
@@ -26366,6 +26407,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1141           | Brand in chocolade-eierenfabriek                                                 | 13755       | 08-07-2026 |
 | 1177           | Massale paniek bij halloween parade                                              | 5200        | 02-11-2026 |
 | 1202/b         | Brand in ziekenhuis (Grip 1)                                                     | 13380       | 13-08-2026 |
@@ -26438,6 +26480,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -27543,8 +27591,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## ovdp (Count: 1966)
 
-- Last seen 30 days: 733
-- Old seen: 197
+- Last seen 30 days: 707
+- Old seen: 223
 - Never seen: 1036
 
 ### Last Seen 30 Days
@@ -27576,7 +27624,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 157            | Brand in ziekenhuis (Groot)                                                      | 8600        | 03-12-2026 |
@@ -27597,7 +27644,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 229-1          | Brand in tankstation                                                             | 14910       | 02-12-2026 |
 | 236            | Schietincident                                                                   | 2480        | 03-12-2026 |
 | 245            | Ontruimen kraakpand                                                              | 7365        | 02-12-2026 |
-| 247            | Persoon vermist                                                                  | 3580        | 03-12-2026 |
 | 248            | Persoon vermist                                                                  | 5440        | 03-12-2026 |
 | 248/a          | Persoon vermist                                                                  | 6240        | 01-12-2026 |
 | 249-1          | Straatroof                                                                       | 3480        | 03-12-2026 |
@@ -27606,14 +27652,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 274            | Klein vliegtuig neergestort                                                      | 5770        | 26-11-2026 |
 | 274/a          | Klein vliegtuig neergestort                                                      | 6570        | 23-11-2026 |
 | 276            | Brandend klein vliegtuig                                                         | 3570        | 25-11-2026 |
-| 307            | Verkeersongeval met touringcar                                                   | 7230        | 03-12-2026 |
 | 307-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 03-12-2026 |
 | 307-1          | Verkeersongeval met touringcar                                                   | 13470       | 03-12-2026 |
 | 307-1/a        | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2          | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2/a        | Verkeersongeval met touringcar                                                   | 15070       | 03-12-2026 |
-| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 03-12-2026 |
 | 308            | Natuurbrand (Grip 3)                                                             | 35822       | 02-12-2026 |
 | 308/a          | Natuurbrand (Grip 3)                                                             | 48465       | 03-12-2026 |
 | 308/ab         | Natuurbrand (Grip 3)                                                             | 49465       | 03-12-2026 |
@@ -27647,7 +27690,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 429/a          | Brand in bouwmarkt (Grip 2)                                                      | 18562       | 03-12-2026 |
 | 429/ab         | Brand in bouwmarkt (Grip 2)                                                      | 19562       | 02-12-2026 |
 | 429/b          | Brand in bouwmarkt (Grip 2)                                                      | 15050       | 30-11-2026 |
-| 435-0          | Lekkende tankwagen                                                               | 7510        | 03-12-2026 |
 | 442            | Brand in gevangenis                                                              | 8040        | 03-12-2026 |
 | 446            | Brand in hotel                                                                   | 2600        | 03-12-2026 |
 | 447            | Brand in hotel                                                                   | 4900        | 03-12-2026 |
@@ -27722,10 +27764,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 711            | Brand in boerderij                                                               | 12540       | 03-12-2026 |
 | 714            | Brand in hooischuur                                                              | 13595       | 02-12-2026 |
 | 714-0          | Brand in hooischuur                                                              | 15295       | 03-12-2026 |
-| 716            | Akkerbrand                                                                       | 10330       | 03-12-2026 |
-| 717            | Akkerbrand                                                                       | 16895       | 03-12-2026 |
-| 720            | Grote vechtpartij                                                                | 2650        | 03-12-2026 |
-| 721            | Spontane opstand                                                                 | 9380        | 03-12-2026 |
 | 721/a          | Spontane opstand                                                                 | 10180       | 27-11-2026 |
 | 724            | Explosie in woonhuis                                                             | 11420       | 03-12-2026 |
 | 724-0          | Explosie in woonhuis                                                             | 14820       | 03-12-2026 |
@@ -27737,7 +27775,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 764/a          | Opbreken manifestatie                                                            | 11165       | 28-11-2026 |
 | 765            | Onaangekondigde demonstratie                                                     | 6955        | 02-12-2026 |
 | 765/a          | Onaangekondigde demonstratie                                                     | 7755        | 30-11-2026 |
-| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 03-12-2026 |
 | 771            | Aanhouding georganiseerde misdaad                                                | 6230        | 03-12-2026 |
 | 773            | Vrachtwagen op file ingereden                                                    | 7710        | 03-12-2026 |
 | 773-0          | Vrachtwagen op file ingereden                                                    | 9010        | 03-12-2026 |
@@ -27775,7 +27812,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 868/a          | Duinbrand (Grip 1)                                                               | 26683       | 03-12-2026 |
 | 868/ab         | Duinbrand (Grip 1)                                                               | 27683       | 03-12-2026 |
 | 868/b          | Duinbrand (Grip 1)                                                               | 21547       | 02-12-2026 |
-| 871-3          | Brandende tankwagen                                                              | 8980        | 03-12-2026 |
 | 874            | Paraglider neergestort                                                           | 2550        | 03-12-2026 |
 | 875            | Personen onwel in school                                                         | 10290       | 02-12-2026 |
 | 880            | Duinbrand (Grip 2)                                                               | 40884       | 03-12-2026 |
@@ -27888,7 +27924,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 949            | Personen vast in achtbaan                                                        | 7600        | 02-12-2026 |
 | 950            | Achtervolging gestolen scooter                                                   | 2810        | 03-12-2026 |
 | 950/a          | Achtervolging gestolen scooter                                                   | 3010        | 03-12-2026 |
-| 952-0          | Brand in stadion                                                                 | 7980        | 30-11-2026 |
 | 952-1          | Brand in stadion                                                                 | 25160       | 02-12-2026 |
 | 952-2          | Brand in stadion                                                                 | 37440       | 22-11-2026 |
 | 954            | Verkeersruzie                                                                    | 1640        | 03-12-2026 |
@@ -27943,7 +27978,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1030/ce        | Brand bij papierrecyclaar                                                        | 48960       | 02-12-2026 |
 | 1030/d         | Brand bij papierrecyclaar                                                        | 41760       | 02-12-2026 |
 | 1030/e         | Brand bij papierrecyclaar                                                        | 40760       | 02-12-2026 |
-| 1031           | Festival                                                                         | 31020       | 03-12-2026 |
 | 1034           | Brand in nucleaire installatie                                                   | 69410       | 03-12-2026 |
 | 1034/a         | Brand in nucleaire installatie                                                   | 70210       | 02-12-2026 |
 | 1034/ab        | Brand in nucleaire installatie                                                   | 91450       | 28-11-2026 |
@@ -27985,7 +28019,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1034/i         | Brand in nucleaire installatie                                                   | 70010       | 02-12-2026 |
 | 1044           | Overval tankstation met gijzeling                                                | 7400        | 03-12-2026 |
 | 1044/a         | Overval tankstation met gijzeling                                                | 8200        | 03-12-2026 |
-| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 03-12-2026 |
 | 1052-1         | Brand overheidsgebouw                                                            | 7940        | 03-12-2026 |
 | 1052-2         | Brand overheidsgebouw                                                            | 18620       | 03-12-2026 |
 | 1052-3         | Brand overheidsgebouw                                                            | 26540       | 03-12-2026 |
@@ -27995,7 +28028,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1054-1         | Explosief gevonden in winkelcentrum                                              | 20280       | 02-12-2026 |
 | 1056           | Ontruimingsoefening                                                              | 13170       | 03-12-2026 |
 | 1062           | School shooting                                                                  | 1970        | 03-12-2026 |
-| 1062-0         | School shooting                                                                  | 9130        | 03-12-2026 |
 | 1062-1         | School shooting                                                                  | 12570       | 29-11-2026 |
 | 1064           | Veiligheidsbeugel kermisattractie schiet los                                     | 2150        | 03-12-2026 |
 | 1104           | Aanrijding trein & betonmixer                                                    | 14380       | 02-12-2026 |
@@ -28022,7 +28054,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1119           | Gestolen vrachtwagen botst in een casino                                         | 5450        | 02-12-2026 |
 | 1128           | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 10970       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1129           | Achtervolging eindigt met botstende verdachte in supermarkt, waterleiding breekt | 4530        | 03-12-2026 |
 | 1143           | Ambulance betrokken bij ongeluk                                                  | 5950        | 03-12-2026 |
@@ -28036,9 +28067,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1180           | Brand in snackbar (Grip 1)                                                       | 13200       | 02-12-2026 |
 | 1180/a         | Brand in snackbar (Grip 1)                                                       | 14000       | 03-12-2026 |
 | 1181           | Chloorgas ontsnapt                                                               | 9560        | 03-12-2026 |
-| 1185           | Protesterende elven                                                              | 5640        | 03-12-2026 |
-| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 03-12-2026 |
-| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 03-12-2026 |
 | 1196           | Brand in meubelzaak                                                              | 12270       | 02-12-2026 |
 | 1199           | Brand partycentrum                                                               | 10640       | 02-12-2026 |
 | 1200           | Rellen tijdens voetbal wedstrijd                                                 | 19680       | 03-12-2026 |
@@ -28188,7 +28216,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/f         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 36690       | 02-12-2026 |
 | 1229/fg        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 47290       | 02-12-2026 |
 | 1229/g         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 41590       | 01-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -28205,9 +28232,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1234           | Woonhuis ingestort                                                               | 12260       | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -28220,7 +28245,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -28235,7 +28259,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -28257,7 +28280,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -28290,11 +28312,23 @@ Seen split: last 30 days, old seen, and never seen.
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
 | 100/abc        | Ammoniakalarm in opslagloods                                                     | 9820        | 16-10-2026 |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
+| 247            | Persoon vermist                                                                  | 3580        | 04-12-2026 |
+| 307            | Verkeersongeval met touringcar                                                   | 7230        | 04-12-2026 |
+| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 04-12-2026 |
+| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 04-12-2026 |
 | 435            | Lekkende tankwagen                                                               | 6660        | 03-10-2026 |
+| 435-0          | Lekkende tankwagen                                                               | 7510        | 04-12-2026 |
 | 518            | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 9200        | 26-10-2026 |
 | 518/a          | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 12250       | 22-10-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
+| 716            | Akkerbrand                                                                       | 10330       | 04-12-2026 |
+| 717            | Akkerbrand                                                                       | 16895       | 04-12-2026 |
+| 720            | Grote vechtpartij                                                                | 2650        | 04-12-2026 |
+| 721            | Spontane opstand                                                                 | 9380        | 04-12-2026 |
+| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 04-12-2026 |
 | 787/abc        | Persoon bekneld in gierput                                                       | 7110        | 01-11-2026 |
+| 871-3          | Brandende tankwagen                                                              | 8980        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
@@ -28358,6 +28392,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 929/cde        | Brand in gasverdeelstation                                                       | 33160       | 02-10-2026 |
 | 929/ce         | Brand in gasverdeelstation                                                       | 32360       | 31-10-2026 |
 | 942/ab         | Schoolbus te water                                                               | 5750        | 16-10-2026 |
+| 952-0          | Brand in stadion                                                                 | 7980        | 04-12-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 963            | Grote alcoholcontrole bij race-evenement                                         | 12390       | 23-08-2026 |
 | 968            | Uit de handgelopen overwinningsfeest                                             | 7740        | 24-08-2026 |
@@ -28371,6 +28406,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 980            | Uit de hand gelopen manifestatie                                                 | 45080       | 17-09-2026 |
 | 1030/ad        | Brand bij papierrecyclaar                                                        | 42560       | 28-10-2026 |
 | 1030/bc        | Brand bij papierrecyclaar                                                        | 64137       | 31-10-2026 |
+| 1031           | Festival                                                                         | 31020       | 04-12-2026 |
 | 1034/abcg      | Brand in nucleaire installatie                                                   | 101450      | 07-10-2026 |
 | 1034/abde      | Brand in nucleaire installatie                                                   | 94825       | 15-09-2026 |
 | 1034/abeh      | Brand in nucleaire installatie                                                   | 94137       | 27-08-2026 |
@@ -28405,7 +28441,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 1034/efh       | Brand in nucleaire installatie                                                   | 72760       | 29-10-2026 |
 | 1034/fgh       | Brand in nucleaire installatie                                                   | 73060       | 02-10-2026 |
 | 1039-0         | Vader vermist                                                                    | 3480        | 22-06-2026 |
+| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 04-12-2026 |
 | 1049           | Racefans houden straatrace                                                       | 2640        | 24-08-2026 |
+| 1062-0         | School shooting                                                                  | 9130        | 04-12-2026 |
 | 1084           | Supporters met vuurwerk op tribune                                               | 1200        | 20-07-2026 |
 | 1104/ab        | Aanrijding trein & betonmixer                                                    | 22662       | 02-11-2026 |
 | 1104/abe       | Aanrijding trein & betonmixer                                                    | 31037       | 04-10-2026 |
@@ -28414,8 +28452,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1142           | Onaangekondigde paashaasstaking                                                  | 7500        | 08-07-2026 |
 | 1177           | Massale paniek bij halloween parade                                              | 5200        | 02-11-2026 |
+| 1185           | Protesterende elven                                                              | 5640        | 04-12-2026 |
+| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 04-12-2026 |
+| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 04-12-2026 |
 | 1202/b         | Brand in ziekenhuis (Grip 1)                                                     | 13380       | 13-08-2026 |
 | 1203/ab        | Brand in ziekenhuis (Grip 2)                                                     | 28562       | 03-10-2026 |
 | 1203/b         | Brand in ziekenhuis (Grip 2)                                                     | 20850       | 27-08-2026 |
@@ -28486,6 +28528,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -29531,8 +29579,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## personnel_educations (Count: 51)
 
-- Last seen 30 days: 50
-- Old seen: 1
+- Last seen 30 days: 49
+- Old seen: 2
 
 ### Last Seen 30 Days
 
@@ -29543,7 +29591,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 215            | Bosbrand (Groot)                                                                 | 8732        | 03-12-2026 |
@@ -29593,13 +29640,14 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 145            | Natuurbrand                                                                      | 70194       | 03-10-2026 |
 
 
 ## platform_trucks (Count: 2001)
 
-- Last seen 30 days: 757
-- Old seen: 195
+- Last seen 30 days: 735
+- Old seen: 217
 - Never seen: 1049
 
 ### Last Seen 30 Days
@@ -29612,11 +29660,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 21             | Schoorsteenbrand                                                                 | 840         | 03-12-2026 |
 | 22             | Brandend dak                                                                     | 2700        | 03-12-2026 |
 | 23             | Brand in cafetaria (Klein)                                                       | 840         | 03-12-2026 |
-| 26             | Brand in supermarkt                                                              | 3550        | 03-12-2026 |
 | 28             | Brand in landbouwschuur                                                          | 1600        | 01-12-2026 |
 | 32             | Schoorsteenbrand woning met rietenkap                                            | 1350        | 03-12-2026 |
 | 32/a           | Schoorsteenbrand woning met rietenkap                                            | 1750        | 02-12-2026 |
-| 34             | Brand in supermarkt                                                              | 1580        | 03-12-2026 |
 | 35             | Brand in ziekenhuis (Middel)                                                     | 4090        | 03-12-2026 |
 | 42             | Brand in tankstation                                                             | 6510        | 03-12-2026 |
 | 42-0           | Brand in tankstation                                                             | 7360        | 03-12-2026 |
@@ -29631,7 +29677,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 62             | Brand in keuken (Groot)                                                          | 3720        | 03-12-2026 |
 | 64             | Brand in keuken (Middel)                                                         | 1940        | 03-12-2026 |
 | 67             | Omgewaaide bouwsteiger                                                           | 840         | 03-12-2026 |
-| 78             | Rookontwikkeling in winkel                                                       | 840         | 03-12-2026 |
 | 103            | Schoorsteenbrand                                                                 | 840         | 03-12-2026 |
 | 110            | Brand in vakantiewoning                                                          | 840         | 03-12-2026 |
 | 111            | Brand in vakantiewoning                                                          | 1940        | 03-12-2026 |
@@ -29643,7 +29688,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 131            | Brand in cafetaria (Groot)                                                       | 3150        | 03-12-2026 |
 | 157            | Brand in ziekenhuis (Groot)                                                      | 8600        | 03-12-2026 |
 | 159            | Brand in sporthal                                                                | 2790        | 03-12-2026 |
-| 165            | Piet klem in schoorsteen                                                         | 670         | 03-12-2026 |
 | 188            | Gevaarlijk hangende tak                                                          | 840         | 03-12-2026 |
 | 189            | Boom op dak                                                                      | 1250        | 03-12-2026 |
 | 191            | Losgewaaide dakbedekking                                                         | 840         | 03-12-2026 |
@@ -29699,7 +29743,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 307-1/a        | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2          | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2/a        | Verkeersongeval met touringcar                                                   | 15070       | 03-12-2026 |
-| 326            | Brand in landbouwschuur                                                          | 5635        | 03-12-2026 |
 | 326-0          | Brand in landbouwschuur                                                          | 6485        | 30-11-2026 |
 | 327            | Brand in landbouwschuur                                                          | 8760        | 01-12-2026 |
 | 327-0          | Brand in landbouwschuur                                                          | 11310       | 03-12-2026 |
@@ -29732,7 +29775,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 391            | Brand bij afvalverwerker (Middel)                                                | 1940        | 02-12-2026 |
 | 392            | Brand bij afvalverwerker (Groot)                                                 | 5600        | 03-12-2026 |
 | 393            | Brand bij afvalverwerker (Zeer Groot)                                            | 7100        | 03-12-2026 |
-| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 03-12-2026 |
 | 394/a          | Brand bij afvalverwerker (Grip 1)                                                | 11637       | 03-12-2026 |
 | 394/ab         | Brand bij afvalverwerker (Grip 1)                                                | 12637       | 02-12-2026 |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
@@ -29742,8 +29784,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
@@ -29808,7 +29848,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 510            | Brand in schuurtje                                                               | 600         | 03-12-2026 |
 | 511            | Brand in schuurtje                                                               | 1850        | 03-12-2026 |
 | 512            | Brand in garagebox                                                               | 700         | 03-12-2026 |
-| 513            | Brand in garagebox                                                               | 1900        | 03-12-2026 |
 | 514            | Aanvaring vrachtschip met watertaxi (Grip 3)                                     | 2940        | 30-11-2026 |
 | 514/a          | Aanvaring vrachtschip met watertaxi (Grip 3)                                     | 4425        | 30-11-2026 |
 | 515            | Aanvaring vrachtschip met waterbus (Grip 3)                                      | 4680        | 27-11-2026 |
@@ -29880,7 +29919,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 870            | Persoon bekneld in bouwkraan                                                     | 2430        | 03-12-2026 |
 | 875            | Personen onwel in school                                                         | 10290       | 02-12-2026 |
 | 877-0          | Nablussen                                                                        | 840         | 03-12-2026 |
-| 877-1          | Nablussen                                                                        | 1350        | 03-12-2026 |
 | 885            | Brand in vuurwerkopslag                                                          | 48670       | 02-12-2026 |
 | 885/a          | Brand in vuurwerkopslag                                                          | 49470       | 30-11-2026 |
 | 885/ab         | Brand in vuurwerkopslag                                                          | 65525       | 23-11-2026 |
@@ -29899,15 +29937,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/f          | Brand in vuurwerkopslag                                                          | 49870       | 25-11-2026 |
 | 885/fg         | Brand in vuurwerkopslag                                                          | 50470       | 03-12-2026 |
 | 885/g          | Brand in vuurwerkopslag                                                          | 49270       | 02-12-2026 |
-| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 03-12-2026 |
 | 888            | 250 Ambulancestandplaats mijlpaal                                                | 20000       | 03-12-2026 |
 | 889            | 500 Ambulancestandplaats mijlpaal                                                | 30000       | 03-12-2026 |
 | 890            | 500 Politiebureau mijlpaal                                                       | 40000       | 03-12-2026 |
 | 891            | 750 Politiebureau mijlpaal                                                       | 45000       | 03-12-2026 |
 | 892            | 1000 Politiebureau mijlpaal                                                      | 50000       | 02-12-2026 |
-| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 03-12-2026 |
 | 894            | 750 Brandweerkazerne mijlpaal                                                    | 38370       | 03-12-2026 |
-| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 03-12-2026 |
 | 899            | Aanrijding bus en tram                                                           | 9620        | 03-12-2026 |
 | 899/a          | Aanrijding bus en tram                                                           | 10620       | 20-11-2026 |
 | 899/ab         | Aanrijding bus en tram                                                           | 15770       | 22-11-2026 |
@@ -29975,7 +30010,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 948-1          | Brand op windmolenpark                                                           | 11575       | 30-11-2026 |
 | 949            | Personen vast in achtbaan                                                        | 7600        | 02-12-2026 |
 | 952            | Brand in stadion                                                                 | 1520        | 02-12-2026 |
-| 952-0          | Brand in stadion                                                                 | 7980        | 30-11-2026 |
 | 952-1          | Brand in stadion                                                                 | 25160       | 02-12-2026 |
 | 952-2          | Brand in stadion                                                                 | 37440       | 22-11-2026 |
 | 957-0          | Persoon onwel in attractie                                                       | 1760        | 01-12-2026 |
@@ -30252,7 +30286,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/g         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 41590       | 01-12-2026 |
 | 1232           | Brand in tram (Groot)                                                            | 9240        | 03-12-2026 |
 | 1232/a         | Brand in tram (Groot)                                                            | 13190       | 03-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -30267,18 +30300,14 @@ Seen split: last 30 days, old seen, and never seen.
 | 1233/c         | Brand in tram (Grip 1)                                                           | 22880       | 03-12-2026 |
 | 1233/d         | Brand in tram (Grip 1)                                                           | 18330       | 01-12-2026 |
 | 1234           | Woonhuis ingestort                                                               | 12260       | 03-12-2026 |
-| 1235           | Woningbrand                                                                      | 2540        | 02-12-2026 |
 | 1239           | Brand in diervoerfabriek (Middel)                                                | 2280        | 03-12-2026 |
-| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1243           | Rietkapbrand (Middel)                                                            | 2350        | 03-12-2026 |
 | 1243/a         | Rietkapbrand (Middel)                                                            | 2750        | 03-12-2026 |
 | 1244           | Rietkapbrand (Groot)                                                             | 7830        | 03-12-2026 |
 | 1244/a         | Rietkapbrand (Groot)                                                             | 8230        | 01-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -30291,7 +30320,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -30310,7 +30338,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -30336,7 +30363,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -30368,17 +30394,27 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 26             | Brand in supermarkt                                                              | 3550        | 04-12-2026 |
+| 34             | Brand in supermarkt                                                              | 1580        | 04-12-2026 |
 | 59             | Brand in opslagloods                                                             | 13710       | 13-10-2026 |
+| 78             | Rookontwikkeling in winkel                                                       | 840         | 04-12-2026 |
 | 149            | Heks vast in boom                                                                | 840         | 02-11-2026 |
+| 165            | Piet klem in schoorsteen                                                         | 670         | 04-12-2026 |
 | 234            | Vliegtuig neergestort                                                            | 15120       | 13-10-2026 |
 | 252/a          | Vrachtwagen te water                                                             | 4630        | 28-07-2026 |
 | 252/ab         | Vrachtwagen te water                                                             | 4930        | 01-09-2026 |
+| 326            | Brand in landbouwschuur                                                          | 5635        | 04-12-2026 |
 | 347            | Brand bij afvalverwerker                                                         | 17500       | 13-10-2026 |
+| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
+| 513            | Brand in garagebox                                                               | 1900        | 04-12-2026 |
 | 518            | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 9200        | 26-10-2026 |
 | 518/a          | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 12250       | 22-10-2026 |
 | 588            | Paashaas in een kraan                                                            | 1690        | 08-07-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
+| 877-1          | Nablussen                                                                        | 1350        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
 | 885/acef       | Brand in vuurwerkopslag                                                          | 56670       | 09-07-2026 |
@@ -30394,6 +30430,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/cf         | Brand in vuurwerkopslag                                                          | 55070       | 31-10-2026 |
 | 885/de         | Brand in vuurwerkopslag                                                          | 50120       | 30-10-2026 |
 | 885/df         | Brand in vuurwerkopslag                                                          | 50520       | 02-11-2026 |
+| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 04-12-2026 |
+| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 04-12-2026 |
+| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 04-12-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
 | 901/abcde      | Trein ontspoord                                                                  | 39337       | 28-08-2026 |
@@ -30440,6 +30479,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 929/cde        | Brand in gasverdeelstation                                                       | 33160       | 02-10-2026 |
 | 929/ce         | Brand in gasverdeelstation                                                       | 32360       | 31-10-2026 |
 | 936            | Bliksem treft konijnenhol                                                        | 2600        | 08-07-2026 |
+| 952-0          | Brand in stadion                                                                 | 7980        | 04-12-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 974/a          | Ontspoorde tram botst tegen gebouw                                               | 20230       | 28-10-2026 |
 | 974/abd        | Ontspoorde tram botst tegen gebouw                                               | 37100       | 09-10-2026 |
@@ -30563,6 +30603,14 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1235           | Woningbrand                                                                      | 2540        | 04-12-2026 |
+| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -31621,8 +31669,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## police_cars (Count: 2685)
 
-- Last seen 30 days: 1331
-- Old seen: 250
+- Last seen 30 days: 1275
+- Old seen: 306
 - Never seen: 1104
 
 ### Last Seen 30 Days
@@ -31640,9 +31688,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 22             | Brandend dak                                                                     | 2700        | 03-12-2026 |
 | 25             | Verkeersongeval met beknelling                                                   | 2440        | 03-12-2026 |
 | 25/a           | Verkeersongeval met beknelling                                                   | 3240        | 03-12-2026 |
-| 26             | Brand in supermarkt                                                              | 3550        | 03-12-2026 |
 | 29             | Brand in werkplaats (Groot)                                                      | 4640        | 03-12-2026 |
-| 34             | Brand in supermarkt                                                              | 1580        | 03-12-2026 |
 | 35             | Brand in ziekenhuis (Middel)                                                     | 4090        | 03-12-2026 |
 | 36             | Brandende goederenwagon (Groot)                                                  | 5970        | 03-12-2026 |
 | 36/a           | Brandende goederenwagon (Groot)                                                  | 7770        | 30-11-2026 |
@@ -31709,11 +31755,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 157            | Brand in ziekenhuis (Groot)                                                      | 8600        | 03-12-2026 |
-| 163            | Piet bestolen                                                                    | 500         | 03-12-2026 |
 | 166            | Toezicht manifestatie pietendiscussie                                            | 29430       | 01-12-2026 |
 | 167            | Schoenen dief                                                                    | 500         | 03-12-2026 |
 | 168            | Verstikking in pepernoot                                                         | 500         | 03-12-2026 |
@@ -31774,13 +31818,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 243/a          | Verdachte situatie                                                               | 1550        | 03-12-2026 |
 | 245            | Ontruimen kraakpand                                                              | 7365        | 02-12-2026 |
 | 246            | Persoon vermist                                                                  | 600         | 03-12-2026 |
-| 247            | Persoon vermist                                                                  | 3580        | 03-12-2026 |
 | 248            | Persoon vermist                                                                  | 5440        | 03-12-2026 |
 | 248/a          | Persoon vermist                                                                  | 6240        | 01-12-2026 |
 | 249            | Straatroof                                                                       | 840         | 02-12-2026 |
 | 249-0          | Straatroof                                                                       | 1840        | 03-12-2026 |
 | 249-1          | Straatroof                                                                       | 3480        | 03-12-2026 |
-| 250            | Opnemen aangifte inbraak                                                         | 500         | 03-12-2026 |
 | 251            | Vrachtwagen te water                                                             | 2660        | 22-11-2026 |
 | 251/a          | Vrachtwagen te water                                                             | 2960        | 30-11-2026 |
 | 252            | Vrachtwagen te water                                                             | 3830        | 01-12-2026 |
@@ -31806,7 +31848,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 281            | Brand in garagebedrijf                                                           | 2700        | 02-12-2026 |
 | 282            | Brand in garagebedrijf                                                           | 6340        | 03-12-2026 |
 | 282-0          | Brand in garagebedrijf                                                           | 7190        | 02-12-2026 |
-| 284            | Gevaarlijk rijgedrag                                                             | 500         | 03-12-2026 |
 | 289            | Brand in magazijn                                                                | 2150        | 03-12-2026 |
 | 290            | Brand in magazijn                                                                | 3000        | 02-12-2026 |
 | 291            | Brand in magazijn                                                                | 9080        | 03-12-2026 |
@@ -31827,18 +31868,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 300            | Brandend plezierjacht                                                            | 1450        | 02-12-2026 |
 | 301            | Inbraakalarm                                                                     | 670         | 03-12-2026 |
 | 301/a          | Inbraakalarm                                                                     | 1170        | 03-12-2026 |
-| 305            | Verkeersongeval met touringcar                                                   | 3190        | 03-12-2026 |
-| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 03-12-2026 |
-| 306            | Verkeersongeval met touringcar                                                   | 4400        | 03-12-2026 |
 | 306-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307            | Verkeersongeval met touringcar                                                   | 7230        | 03-12-2026 |
 | 307-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 03-12-2026 |
 | 307-1          | Verkeersongeval met touringcar                                                   | 13470       | 03-12-2026 |
 | 307-1/a        | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2          | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2/a        | Verkeersongeval met touringcar                                                   | 15070       | 03-12-2026 |
-| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 03-12-2026 |
 | 308            | Natuurbrand (Grip 3)                                                             | 35822       | 02-12-2026 |
 | 308/a          | Natuurbrand (Grip 3)                                                             | 48465       | 03-12-2026 |
 | 308/ab         | Natuurbrand (Grip 3)                                                             | 49465       | 03-12-2026 |
@@ -31867,7 +31902,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 323            | Verkeersongeval met motorfiets                                                   | 750         | 03-12-2026 |
 | 324            | Verkeersongeval met personenauto en motorfiets                                   | 900         | 03-12-2026 |
 | 325            | Verkeersongeval met fietser en motorfiets                                        | 1100        | 03-12-2026 |
-| 326            | Brand in landbouwschuur                                                          | 5635        | 03-12-2026 |
 | 326-0          | Brand in landbouwschuur                                                          | 6485        | 30-11-2026 |
 | 327            | Brand in landbouwschuur                                                          | 8760        | 01-12-2026 |
 | 327-0          | Brand in landbouwschuur                                                          | 11310       | 03-12-2026 |
@@ -31920,7 +31954,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 370-0          | Verkeersongeval met vrachtwagen en fietser                                       | 2890        | 03-12-2026 |
 | 371            | Verlaten slee langs waterkant                                                    | 1510        | 03-12-2026 |
 | 374            | Geluidsoverlast door kerstmuziek                                                 | 500         | 03-12-2026 |
-| 375            | Persoon bekneld onder kerstpakketten                                             | 1420        | 03-12-2026 |
 | 376            | Persoon te water                                                                 | 3000        | 01-12-2026 |
 | 377            | Persoon te water                                                                 | 5200        | 02-12-2026 |
 | 377/a          | Persoon te water                                                                 | 6000        | 20-11-2026 |
@@ -31932,7 +31965,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 387            | Bouwvakker van hoogte gevallen                                                   | 500         | 03-12-2026 |
 | 388            | Bouwvakker van hoogte gevallen (Spoed)                                           | 1680        | 03-12-2026 |
 | 389            | Bouwvakker bekneld onder bouwmateriaal                                           | 900         | 29-11-2026 |
-| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 03-12-2026 |
 | 394/a          | Brand bij afvalverwerker (Grip 1)                                                | 11637       | 03-12-2026 |
 | 394/ab         | Brand bij afvalverwerker (Grip 1)                                                | 12637       | 02-12-2026 |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
@@ -31942,8 +31974,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
@@ -31984,7 +32014,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 432            | Persoon bekneld onder heftruck                                                   | 1050        | 03-12-2026 |
 | 433            | Lekkende tankwagen                                                               | 1200        | 01-12-2026 |
 | 434            | Lekkende tankwagen                                                               | 3800        | 03-12-2026 |
-| 435-0          | Lekkende tankwagen                                                               | 7510        | 03-12-2026 |
 | 436            | Persoon te water                                                                 | 900         | 02-12-2026 |
 | 437            | Persoon te water                                                                 | 1150        | 03-12-2026 |
 | 438            | Duiker vermist                                                                   | 850         | 01-12-2026 |
@@ -31999,7 +32028,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 462            | Drugsafval aangetroffen                                                          | 3590        | 03-12-2026 |
 | 463            | Verdachte vaten aangetroffen                                                     | 3590        | 03-12-2026 |
 | 463/a          | Verdachte vaten aangetroffen                                                     | 4390        | 01-12-2026 |
-| 464            | Stankoverlast                                                                    | 550         | 03-12-2026 |
 | 465            | Brand in verzorgingshuis                                                         | 950         | 03-12-2026 |
 | 466            | Brand in verzorgingshuis                                                         | 1600        | 02-12-2026 |
 | 467            | Brand in verzorgingshuis                                                         | 2750        | 03-12-2026 |
@@ -32049,7 +32077,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 508-0          | Brand in fabriekshal                                                             | 8210        | 03-12-2026 |
 | 509-0          | Brand in fabriekshal                                                             | 11630       | 03-12-2026 |
 | 511            | Brand in schuurtje                                                               | 1850        | 03-12-2026 |
-| 513            | Brand in garagebox                                                               | 1900        | 03-12-2026 |
 | 514            | Aanvaring vrachtschip met watertaxi (Grip 3)                                     | 2940        | 30-11-2026 |
 | 514/a          | Aanvaring vrachtschip met watertaxi (Grip 3)                                     | 4425        | 30-11-2026 |
 | 515            | Aanvaring vrachtschip met waterbus (Grip 3)                                      | 4680        | 27-11-2026 |
@@ -32063,7 +32090,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 519/a          | Aanvaring vrachtschip met passagiersschip (Grip 4)                               | 20162       | 02-12-2026 |
 | 519/ab         | Aanvaring vrachtschip met passagiersschip (Grip 4)                               | 21287       | 27-11-2026 |
 | 542            | Verkeersongeval door gladheid                                                    | 1010        | 03-12-2026 |
-| 543            | Verkeersongeval door gladheid                                                    | 1010        | 03-12-2026 |
 | 546            | Donkere dagen offensief                                                          | 670         | 03-12-2026 |
 | 547            | Donkere dagen offensief                                                          | 670         | 03-12-2026 |
 | 548            | Steekincident (groot)                                                            | 6000        | 03-12-2026 |
@@ -32119,7 +32145,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 614            | Verward persoon op dak                                                           | 4390        | 03-12-2026 |
 | 614/a          | Verward persoon op dak                                                           | 5190        | 03-12-2026 |
 | 622            | Auto tankstation ingereden                                                       | 2610        | 03-12-2026 |
-| 623            | Auto tankstation ingereden                                                       | 1930        | 02-12-2026 |
 | 624            | Onbeheerde bagage gevonden                                                       | 670         | 02-12-2026 |
 | 625            | Onbeheerde bagage gevonden                                                       | 1970        | 02-12-2026 |
 | 625/a          | Onbeheerde bagage gevonden                                                       | 2770        | 26-11-2026 |
@@ -32184,10 +32209,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 714            | Brand in hooischuur                                                              | 13595       | 02-12-2026 |
 | 714-0          | Brand in hooischuur                                                              | 15295       | 03-12-2026 |
 | 715            | Akkerbrand                                                                       | 2515        | 03-12-2026 |
-| 716            | Akkerbrand                                                                       | 10330       | 03-12-2026 |
-| 717            | Akkerbrand                                                                       | 16895       | 03-12-2026 |
-| 720            | Grote vechtpartij                                                                | 2650        | 03-12-2026 |
-| 721            | Spontane opstand                                                                 | 9380        | 03-12-2026 |
 | 721/a          | Spontane opstand                                                                 | 10180       | 27-11-2026 |
 | 722            | Explosie in woonhuis                                                             | 3040        | 03-12-2026 |
 | 723            | Explosie in woonhuis                                                             | 5410        | 03-12-2026 |
@@ -32198,7 +32219,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 754            | Overlast foutparkeren                                                            | 670         | 03-12-2026 |
 | 755            | Persoon bekneld onder garagedeur                                                 | 670         | 03-12-2026 |
 | 756            | Persoon bekneld onder garagedeur                                                 | 2260        | 03-12-2026 |
-| 759            | Identiteitsfraude                                                                | 840         | 03-12-2026 |
 | 760            | Identiteitsfraude                                                                | 840         | 02-12-2026 |
 | 761            | Lekkage gevaarlijke stoffen (Klein)                                              | 2570        | 03-12-2026 |
 | 762            | Lekkage gevaarlijke stoffen (Middel)                                             | 5940        | 03-12-2026 |
@@ -32214,7 +32234,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 767            | Ongeregeldheden in de wijk                                                       | 5125        | 03-12-2026 |
 | 767/a          | Ongeregeldheden in de wijk                                                       | 5925        | 03-12-2026 |
 | 769            | Wielrenner aangereden                                                            | 1590        | 03-12-2026 |
-| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 03-12-2026 |
 | 771            | Aanhouding georganiseerde misdaad                                                | 6230        | 03-12-2026 |
 | 772            | Vrachtwagenongeval met zwaar letsel                                              | 3860        | 03-12-2026 |
 | 772-0          | Vrachtwagenongeval met zwaar letsel                                              | 5160        | 03-12-2026 |
@@ -32296,9 +32315,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 853-1          | Vliegtuig neergestort                                                            | 23660       | 03-12-2026 |
 | 853-1/a        | Vliegtuig neergestort                                                            | 24460       | 03-12-2026 |
 | 853/a          | Vliegtuig neergestort                                                            | 7690        | 29-11-2026 |
-| 857            | Verkeersongeval door gevallen bladeren                                           | 2600        | 03-12-2026 |
-| 859            | Op hol geslagen bladblazer                                                       | 500         | 03-12-2026 |
-| 863            | Ongeluk met overstekend hert                                                     | 1750        | 03-12-2026 |
 | 866            | Duinbrand                                                                        | 1170        | 01-12-2026 |
 | 867            | Duinbrand (Middel)                                                               | 2690        | 01-12-2026 |
 | 868            | Duinbrand (Grip 1)                                                               | 20747       | 03-12-2026 |
@@ -32314,15 +32330,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 871-0          | Brandende tankwagen                                                              | 1280        | 03-12-2026 |
 | 871-1          | Brandende tankwagen                                                              | 1940        | 03-12-2026 |
 | 871-2          | Brandende tankwagen                                                              | 2940        | 02-12-2026 |
-| 871-3          | Brandende tankwagen                                                              | 8980        | 03-12-2026 |
 | 872            | Gedrogeerd persoon                                                               | 500         | 02-12-2026 |
 | 873            | Heterdaad drugsdeal                                                              | 670         | 03-12-2026 |
 | 874            | Paraglider neergestort                                                           | 2550        | 03-12-2026 |
 | 875            | Personen onwel in school                                                         | 10290       | 02-12-2026 |
-| 876            | Drugsdealers in de wijk                                                          | 500         | 03-12-2026 |
 | 878            | Afzetten straat voor brandweer                                                   | 500         | 25-11-2026 |
 | 878-0          | Afzetten straat voor brandweer                                                   | 670         | 26-11-2026 |
-| 878-1          | Afzetten straat voor brandweer                                                   | 840         | 03-12-2026 |
 | 880            | Duinbrand (Grip 2)                                                               | 40884       | 03-12-2026 |
 | 880/a          | Duinbrand (Grip 2)                                                               | 51855       | 03-12-2026 |
 | 880/ab         | Duinbrand (Grip 2)                                                               | 52855       | 01-12-2026 |
@@ -32356,7 +32369,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/f          | Brand in vuurwerkopslag                                                          | 49870       | 25-11-2026 |
 | 885/fg         | Brand in vuurwerkopslag                                                          | 50470       | 03-12-2026 |
 | 885/g          | Brand in vuurwerkopslag                                                          | 49270       | 02-12-2026 |
-| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 03-12-2026 |
 | 888            | 250 Ambulancestandplaats mijlpaal                                                | 20000       | 03-12-2026 |
 | 889            | 500 Ambulancestandplaats mijlpaal                                                | 30000       | 03-12-2026 |
 | 890            | 500 Politiebureau mijlpaal                                                       | 40000       | 03-12-2026 |
@@ -32459,7 +32471,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 951            | Vechtpartij horecagebied                                                         | 2570        | 03-12-2026 |
 | 951/a          | Vechtpartij horecagebied                                                         | 3570        | 01-12-2026 |
 | 952            | Brand in stadion                                                                 | 1520        | 02-12-2026 |
-| 952-0          | Brand in stadion                                                                 | 7980        | 30-11-2026 |
 | 952-1          | Brand in stadion                                                                 | 25160       | 02-12-2026 |
 | 952-2          | Brand in stadion                                                                 | 37440       | 22-11-2026 |
 | 954            | Verkeersruzie                                                                    | 1640        | 03-12-2026 |
@@ -32514,7 +32525,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1011           | Vechtpartij in bankkantoor                                                       | 1810        | 02-12-2026 |
 | 1012           | Persoon met gevaarlijke stoffen                                                  | 10660       | 03-12-2026 |
 | 1012/a         | Persoon met gevaarlijke stoffen                                                  | 11460       | 30-11-2026 |
-| 1018           | Assistentie collega                                                              | 840         | 01-12-2026 |
 | 1019-0         | Brand in sauna                                                                   | 3970        | 03-12-2026 |
 | 1019-1         | Brand in sauna                                                                   | 13015       | 03-12-2026 |
 | 1020           | Rendez-Vous Ambulance                                                            | 670         | 03-12-2026 |
@@ -32543,7 +32553,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1030/ce        | Brand bij papierrecyclaar                                                        | 48960       | 02-12-2026 |
 | 1030/d         | Brand bij papierrecyclaar                                                        | 41760       | 02-12-2026 |
 | 1030/e         | Brand bij papierrecyclaar                                                        | 40760       | 02-12-2026 |
-| 1031           | Festival                                                                         | 31020       | 03-12-2026 |
 | 1033           | Ruzie op terras                                                                  | 840         | 02-12-2026 |
 | 1034           | Brand in nucleaire installatie                                                   | 69410       | 03-12-2026 |
 | 1034/a         | Brand in nucleaire installatie                                                   | 70210       | 02-12-2026 |
@@ -32589,7 +32598,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1043           | Overval tankstation                                                              | 840         | 02-12-2026 |
 | 1044           | Overval tankstation met gijzeling                                                | 7400        | 03-12-2026 |
 | 1044/a         | Overval tankstation met gijzeling                                                | 8200        | 03-12-2026 |
-| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 03-12-2026 |
 | 1052-0         | Brand overheidsgebouw                                                            | 1690        | 03-12-2026 |
 | 1052-1         | Brand overheidsgebouw                                                            | 7940        | 03-12-2026 |
 | 1052-2         | Brand overheidsgebouw                                                            | 18620       | 03-12-2026 |
@@ -32602,7 +32610,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1056           | Ontruimingsoefening                                                              | 13170       | 03-12-2026 |
 | 1057           | Autobrand op snelweg                                                             | 2550        | 03-12-2026 |
 | 1062           | School shooting                                                                  | 1970        | 03-12-2026 |
-| 1062-0         | School shooting                                                                  | 9130        | 03-12-2026 |
 | 1062-1         | School shooting                                                                  | 12570       | 29-11-2026 |
 | 1063           | Ontplofte gasfles                                                                | 1680        | 01-12-2026 |
 | 1064           | Veiligheidsbeugel kermisattractie schiet los                                     | 2150        | 03-12-2026 |
@@ -32629,7 +32636,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/d         | Aanrijding trein & betonmixer                                                    | 14980       | 26-11-2026 |
 | 1104/de        | Aanrijding trein & betonmixer                                                    | 21680       | 03-12-2026 |
 | 1104/e         | Aanrijding trein & betonmixer                                                    | 21080       | 02-12-2026 |
-| 1105           | Gevecht om de lelijkste kersttrui                                                | 1800        | 03-12-2026 |
 | 1106           | Klant steelt loterij tickets                                                     | 700         | 03-12-2026 |
 | 1107           | Diefstal bij auto-onderdelenwinkel                                               | 700         | 03-12-2026 |
 | 1108           | Advocaat betrapt op manipuleren van rechtzaak                                    | 900         | 03-12-2026 |
@@ -32644,7 +32650,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1125/a         | Vuilniswagen aangestoken                                                         | 4800        | 03-12-2026 |
 | 1128           | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 10970       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1129           | Achtervolging eindigt met botstende verdachte in supermarkt, waterleiding breekt | 4530        | 03-12-2026 |
 | 1134           | Scootmobiel te water                                                             | 4240        | 30-11-2026 |
@@ -32659,10 +32664,8 @@ Seen split: last 30 days, old seen, and never seen.
 | 1148           | Grenscontrole                                                                    | 17370       | 01-12-2026 |
 | 1149           | Militair onder invloed achter het stuur                                          | 1140        | 03-12-2026 |
 | 1151           | Verdacht vaartuig in de haven                                                    | 1170        | 03-12-2026 |
-| 1153           | Militair betrokken bij verkeersongeluk                                           | 940         | 03-12-2026 |
 | 1154           | Brand in graandroger                                                             | 9500        | 30-11-2026 |
 | 1156           | Brand in serverruimte (Klein)                                                    | 1940        | 03-12-2026 |
-| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 03-12-2026 |
 | 1158           | Brand in serverruimte (Groot)                                                    | 13265       | 03-12-2026 |
 | 1160           | Brandende laadpaal                                                               | 2035        | 03-12-2026 |
 | 1161           | Verdachte situatie luchthaven                                                    | 970         | 03-12-2026 |
@@ -32686,10 +32689,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1182           | Bootje op drift                                                                  | 3250        | 03-12-2026 |
 | 1183           | Peperkoekhuis in brand                                                           | 3050        | 03-12-2026 |
 | 1184           | Voetganger aangereden door rendier                                               | 1250        | 03-12-2026 |
-| 1185           | Protesterende elven                                                              | 5640        | 03-12-2026 |
-| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 03-12-2026 |
 | 1189           | Aanhanger losgeschoten                                                           | 3450        | 02-12-2026 |
-| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 03-12-2026 |
 | 1193           | Brand in appartementencomplex                                                    | 4370        | 02-12-2026 |
 | 1195           | Aanrijding met 2 fatbikers                                                       | 2020        | 03-12-2026 |
 | 1196           | Brand in meubelzaak                                                              | 12270       | 02-12-2026 |
@@ -32853,7 +32853,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1231/a         | Brand in tram (Middel)                                                           | 3180        | 03-12-2026 |
 | 1232           | Brand in tram (Groot)                                                            | 9240        | 03-12-2026 |
 | 1232/a         | Brand in tram (Groot)                                                            | 13190       | 03-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -32868,18 +32867,14 @@ Seen split: last 30 days, old seen, and never seen.
 | 1233/c         | Brand in tram (Grip 1)                                                           | 22880       | 03-12-2026 |
 | 1233/d         | Brand in tram (Grip 1)                                                           | 18330       | 01-12-2026 |
 | 1234           | Woonhuis ingestort                                                               | 12260       | 03-12-2026 |
-| 1235           | Woningbrand                                                                      | 2540        | 02-12-2026 |
 | 1236           | Persoon opgesloten in sauna                                                      | 1080        | 03-12-2026 |
 | 1237           | Personen opgesloten in sauna                                                     | 2610        | 03-12-2026 |
 | 1239           | Brand in diervoerfabriek (Middel)                                                | 2280        | 03-12-2026 |
-| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1244           | Rietkapbrand (Groot)                                                             | 7830        | 03-12-2026 |
 | 1244/a         | Rietkapbrand (Groot)                                                             | 8230        | 01-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -32892,7 +32887,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -32909,7 +32903,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -32933,7 +32926,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -32965,24 +32957,46 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 26             | Brand in supermarkt                                                              | 3550        | 04-12-2026 |
+| 34             | Brand in supermarkt                                                              | 1580        | 04-12-2026 |
 | 100/abc        | Ammoniakalarm in opslagloods                                                     | 9820        | 16-10-2026 |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 145            | Natuurbrand                                                                      | 70194       | 03-10-2026 |
 | 150            | Monster uitgebroken                                                              | 1010        | 02-11-2026 |
 | 151            | Gestolen pompoenen                                                               | 500         | 02-11-2026 |
 | 152            | Frankenstein gespot                                                              | 840         | 02-11-2026 |
 | 153            | Snoep diefstal                                                                   | 500         | 02-11-2026 |
 | 154            | Horrorclown gespot                                                               | 670         | 02-11-2026 |
+| 163            | Piet bestolen                                                                    | 500         | 04-12-2026 |
 | 181/a          | Verkeersongeval met beknelling                                                   | 2890        | 14-08-2026 |
 | 181/ab         | Verkeersongeval met beknelling                                                   | 3290        | 05-10-2026 |
 | 234            | Vliegtuig neergestort                                                            | 15120       | 13-10-2026 |
+| 247            | Persoon vermist                                                                  | 3580        | 04-12-2026 |
+| 250            | Opnemen aangifte inbraak                                                         | 500         | 04-12-2026 |
 | 252/a          | Vrachtwagen te water                                                             | 4630        | 28-07-2026 |
 | 252/ab         | Vrachtwagen te water                                                             | 4930        | 01-09-2026 |
+| 284            | Gevaarlijk rijgedrag                                                             | 500         | 04-12-2026 |
+| 305            | Verkeersongeval met touringcar                                                   | 3190        | 04-12-2026 |
+| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 04-12-2026 |
+| 306            | Verkeersongeval met touringcar                                                   | 4400        | 04-12-2026 |
+| 307            | Verkeersongeval met touringcar                                                   | 7230        | 04-12-2026 |
+| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 04-12-2026 |
+| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 04-12-2026 |
 | 312/ab         | Lekkende goederenwagon (Groot)                                                   | 7070        | 09-10-2026 |
+| 326            | Brand in landbouwschuur                                                          | 5635        | 04-12-2026 |
 | 347            | Brand bij afvalverwerker                                                         | 17500       | 13-10-2026 |
+| 375            | Persoon bekneld onder kerstpakketten                                             | 1420        | 04-12-2026 |
+| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 435            | Lekkende tankwagen                                                               | 6660        | 03-10-2026 |
+| 435-0          | Lekkende tankwagen                                                               | 7510        | 04-12-2026 |
+| 464            | Stankoverlast                                                                    | 550         | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
+| 513            | Brand in garagebox                                                               | 1900        | 04-12-2026 |
 | 518            | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 9200        | 26-10-2026 |
 | 518/a          | Aanvaring vrachtschip met veerboot (Grip 4)                                      | 12250       | 22-10-2026 |
+| 543            | Verkeersongeval door gladheid                                                    | 1010        | 04-12-2026 |
 | 578            | Paasei dief                                                                      | 500         | 08-07-2026 |
 | 580            | Ingestort konijnenhol                                                            | 2440        | 08-07-2026 |
 | 581            | Aangevallen Paashaas                                                             | 500         | 08-07-2026 |
@@ -32990,13 +33004,26 @@ Seen split: last 30 days, old seen, and never seen.
 | 587            | Prioriteit: paasei-jacht                                                         | 1350        | 08-07-2026 |
 | 588            | Paashaas in een kraan                                                            | 1690        | 08-07-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
+| 623            | Auto tankstation ingereden                                                       | 1930        | 04-12-2026 |
+| 716            | Akkerbrand                                                                       | 10330       | 04-12-2026 |
+| 717            | Akkerbrand                                                                       | 16895       | 04-12-2026 |
+| 720            | Grote vechtpartij                                                                | 2650        | 04-12-2026 |
+| 721            | Spontane opstand                                                                 | 9380        | 04-12-2026 |
+| 759            | Identiteitsfraude                                                                | 840         | 04-12-2026 |
+| 770            | Instap na bedreiging (Hoog risico)                                               | 5210        | 04-12-2026 |
 | 787/abc        | Persoon bekneld in gierput                                                       | 7110        | 01-11-2026 |
 | 821            | Spelersbus geparkeerd bij parkeerverbod                                          | 500         | 20-07-2026 |
 | 825            | Gestolen trofee                                                                  | 670         | 20-07-2026 |
 | 828            | Verloren aanvoerdersarmband                                                      | 1500        | 20-07-2026 |
 | 831            | Verontreinigde ijscokar                                                          | 1350        | 29-08-2026 |
 | 832            | Illegaal kampvuur in park                                                        | 670         | 29-08-2026 |
+| 857            | Verkeersongeval door gevallen bladeren                                           | 2600        | 04-12-2026 |
+| 859            | Op hol geslagen bladblazer                                                       | 500         | 04-12-2026 |
+| 863            | Ongeluk met overstekend hert                                                     | 1750        | 04-12-2026 |
+| 871-3          | Brandende tankwagen                                                              | 8980        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
+| 876            | Drugsdealers in de wijk                                                          | 500         | 04-12-2026 |
+| 878-1          | Afzetten straat voor brandweer                                                   | 840         | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
 | 885/acef       | Brand in vuurwerkopslag                                                          | 56670       | 09-07-2026 |
@@ -33012,6 +33039,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/cf         | Brand in vuurwerkopslag                                                          | 55070       | 31-10-2026 |
 | 885/de         | Brand in vuurwerkopslag                                                          | 50120       | 30-10-2026 |
 | 885/df         | Brand in vuurwerkopslag                                                          | 50520       | 02-11-2026 |
+| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 04-12-2026 |
 | 897-0/a        | Rellen na stadsderby                                                             | 17355       | 27-08-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
@@ -33061,6 +33089,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 936            | Bliksem treft konijnenhol                                                        | 2600        | 08-07-2026 |
 | 937            | Chocolade haas opgesloten in auto                                                | 250         | 08-07-2026 |
 | 942/ab         | Schoolbus te water                                                               | 5750        | 16-10-2026 |
+| 952-0          | Brand in stadion                                                                 | 7980        | 04-12-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 963            | Grote alcoholcontrole bij race-evenement                                         | 12390       | 23-08-2026 |
 | 965            | Crash op Circuit                                                                 | 2090        | 23-08-2026 |
@@ -33077,8 +33106,10 @@ Seen split: last 30 days, old seen, and never seen.
 | 974/bd         | Ontspoorde tram botst tegen gebouw                                               | 36100       | 22-10-2026 |
 | 974/d          | Ontspoorde tram botst tegen gebouw                                               | 25930       | 11-10-2026 |
 | 980            | Uit de hand gelopen manifestatie                                                 | 45080       | 17-09-2026 |
+| 1018           | Assistentie collega                                                              | 840         | 04-12-2026 |
 | 1030/ad        | Brand bij papierrecyclaar                                                        | 42560       | 28-10-2026 |
 | 1030/bc        | Brand bij papierrecyclaar                                                        | 64137       | 31-10-2026 |
+| 1031           | Festival                                                                         | 31020       | 04-12-2026 |
 | 1034/abcg      | Brand in nucleaire installatie                                                   | 101450      | 07-10-2026 |
 | 1034/abde      | Brand in nucleaire installatie                                                   | 94825       | 15-09-2026 |
 | 1034/abeh      | Brand in nucleaire installatie                                                   | 94137       | 27-08-2026 |
@@ -33114,12 +33145,14 @@ Seen split: last 30 days, old seen, and never seen.
 | 1034/fgh       | Brand in nucleaire installatie                                                   | 73060       | 02-10-2026 |
 | 1039           | Vader vermist                                                                    | 840         | 22-06-2026 |
 | 1039-0         | Vader vermist                                                                    | 3480        | 22-06-2026 |
+| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 04-12-2026 |
 | 1048           | Geluidsoverlast door Racefans                                                    | 500         | 24-08-2026 |
 | 1049           | Racefans houden straatrace                                                       | 2640        | 24-08-2026 |
 | 1051           | Valse kaartjes race in verkoop                                                   | 1010        | 24-08-2026 |
 | 1059           | Winkeloverval door geesten                                                       | 840         | 02-11-2026 |
 | 1060           | Voedselvergiftiging door vergiftigd snoep                                        | 1860        | 02-11-2026 |
 | 1061           | Vermist persoon op begraafplaats                                                 | 1010        | 02-11-2026 |
+| 1062-0         | School shooting                                                                  | 9130        | 04-12-2026 |
 | 1083           | Brand in stadion                                                                 | 9000        | 20-07-2026 |
 | 1084           | Supporters met vuurwerk op tribune                                               | 1200        | 20-07-2026 |
 | 1086           | Paniek op de tribune                                                             | 1200        | 20-07-2026 |
@@ -33135,11 +33168,18 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1105           | Gevecht om de lelijkste kersttrui                                                | 1800        | 04-12-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1141           | Brand in chocolade-eierenfabriek                                                 | 13755       | 08-07-2026 |
 | 1142           | Onaangekondigde paashaasstaking                                                  | 7500        | 08-07-2026 |
+| 1153           | Militair betrokken bij verkeersongeluk                                           | 940         | 04-12-2026 |
+| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 04-12-2026 |
 | 1175           | Babbeltruc door spokenjagers                                                     | 1200        | 02-11-2026 |
 | 1176           | Heks op bezem botst tegen een woning                                             | 1200        | 02-11-2026 |
 | 1177           | Massale paniek bij halloween parade                                              | 5200        | 02-11-2026 |
+| 1185           | Protesterende elven                                                              | 5640        | 04-12-2026 |
+| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 04-12-2026 |
+| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 04-12-2026 |
 | 1197           | Vrachtwagen met eierpunch gekanteld                                              | 1760        | 08-07-2026 |
 | 1198           | Paaseieren vermist                                                               | 1670        | 08-07-2026 |
 | 1202/b         | Brand in ziekenhuis (Grip 1)                                                     | 13380       | 13-08-2026 |
@@ -33215,6 +33255,14 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1235           | Woningbrand                                                                      | 2540        | 04-12-2026 |
+| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -34328,8 +34376,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## police_helicopters (Count: 1361)
 
-- Last seen 30 days: 324
-- Old seen: 164
+- Last seen 30 days: 322
+- Old seen: 166
 - Never seen: 873
 
 ### Last Seen 30 Days
@@ -34511,7 +34559,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1052-3         | Brand overheidsgebouw                                                            | 26540       | 03-12-2026 |
 | 1052-4         | Brand overheidsgebouw                                                            | 36110       | 03-12-2026 |
 | 1054-1         | Explosief gevonden in winkelcentrum                                              | 20280       | 02-12-2026 |
-| 1062-0         | School shooting                                                                  | 9130        | 03-12-2026 |
 | 1062-1         | School shooting                                                                  | 12570       | 29-11-2026 |
 | 1104           | Aanrijding trein & betonmixer                                                    | 14380       | 02-12-2026 |
 | 1104/a         | Aanrijding trein & betonmixer                                                    | 15180       | 26-11-2026 |
@@ -34536,7 +34583,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/e         | Aanrijding trein & betonmixer                                                    | 21080       | 02-12-2026 |
 | 1128           | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 10970       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1129           | Achtervolging eindigt met botstende verdachte in supermarkt, waterleiding breekt | 4530        | 03-12-2026 |
 | 1143           | Ambulance betrokken bij ongeluk                                                  | 5950        | 03-12-2026 |
@@ -34754,6 +34800,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1034/fgh       | Brand in nucleaire installatie                                                   | 73060       | 02-10-2026 |
 | 1039-0         | Vader vermist                                                                    | 3480        | 22-06-2026 |
 | 1049           | Racefans houden straatrace                                                       | 2640        | 24-08-2026 |
+| 1062-0         | School shooting                                                                  | 9130        | 04-12-2026 |
 | 1104/ab        | Aanrijding trein & betonmixer                                                    | 22662       | 02-11-2026 |
 | 1104/abe       | Aanrijding trein & betonmixer                                                    | 31037       | 04-10-2026 |
 | 1104/ad        | Aanrijding trein & betonmixer                                                    | 15780       | 30-10-2026 |
@@ -34761,6 +34808,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1142           | Onaangekondigde paashaasstaking                                                  | 7500        | 08-07-2026 |
 | 1198           | Paaseieren vermist                                                               | 1670        | 08-07-2026 |
 | 1215           | Speler vermist                                                                   | 1670        | 20-07-2026 |
@@ -35711,8 +35759,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## police_horse (Count: 42)
 
-- Last seen 30 days: 36
-- Old seen: 4
+- Last seen 30 days: 35
+- Old seen: 5
 - Never seen: 2
 
 ### Last Seen 30 Days
@@ -35752,7 +35800,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 977            | Begeleiding demonstratie (groot)                                                 | 43135       | 30-11-2026 |
 | 1002           | Blokkade door boze menigte                                                       | 14530       | 03-12-2026 |
 | 1002/a         | Blokkade door boze menigte                                                       | 15330       | 03-12-2026 |
-| 1031           | Festival                                                                         | 31020       | 03-12-2026 |
 | 1036           | Dronken persoon gooit met terrasmeubilair                                        | 1840        | 03-12-2026 |
 | 1200           | Rellen tijdens voetbal wedstrijd                                                 | 19680       | 03-12-2026 |
 
@@ -35763,6 +35810,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 968            | Uit de handgelopen overwinningsfeest                                             | 7740        | 24-08-2026 |
 | 971-0          | Protest voor racecircuit                                                         | 5230        | 22-08-2026 |
 | 980            | Uit de hand gelopen manifestatie                                                 | 45080       | 17-09-2026 |
+| 1031           | Festival                                                                         | 31020       | 04-12-2026 |
 | 1086           | Paniek op de tribune                                                             | 1200        | 20-07-2026 |
 
 ### Never Seen
@@ -35775,23 +35823,29 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## police_motorcycle (Count: 5)
 
-- Last seen 30 days: 5
+- Last seen 30 days: 4
+- Old seen: 1
 
 ### Last Seen 30 Days
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
-| 120            | Begeleiding wielrenners                                                          | 5610        | 03-12-2026 |
 | 663            | Verkeerscontrole                                                                 | 6690        | 03-12-2026 |
 | 663/a          | Verkeerscontrole                                                                 | 7490        | 25-11-2026 |
 | 1135           | Persoon onwel in hijskraan                                                       | 4620        | 01-12-2026 |
 | 1148           | Grenscontrole                                                                    | 17370       | 01-12-2026 |
 
+### Old Seen
+
+| ID             | Name                                                                             | Avg Credits | Last Seen  |
+| -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 120            | Begeleiding wielrenners                                                          | 5610        | 04-12-2026 |
+
 
 ## railway_electric_response (Count: 232)
 
-- Last seen 30 days: 50
-- Old seen: 21
+- Last seen 30 days: 49
+- Old seen: 22
 - Never seen: 161
 
 ### Last Seen 30 Days
@@ -35826,7 +35880,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ce        | Aanrijding trein & betonmixer                                                    | 22080       | 03-12-2026 |
 | 1104/de        | Aanrijding trein & betonmixer                                                    | 21680       | 03-12-2026 |
 | 1104/e         | Aanrijding trein & betonmixer                                                    | 21080       | 02-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1225           | Brand in bovenleiding                                                            | 4300        | 03-12-2026 |
 | 1227/abcd      | Brand in passagierstrein (Grip 1)                                                | 40587       | 03-12-2026 |
@@ -35865,6 +35918,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1228/abcdefh   | Trein ontspoord na botsing met goederentrein                                     | 59925       | 31-10-2026 |
 | 1228/abcdfh    | Trein ontspoord na botsing met goederentrein                                     | 57425       | 30-10-2026 |
 | 1228/bcdefgh   | Trein ontspoord na botsing met goederentrein                                     | 60925       | 19-09-2026 |
@@ -36044,8 +36098,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## railway_elw (Count: 323)
 
-- Last seen 30 days: 110
-- Old seen: 38
+- Last seen 30 days: 109
+- Old seen: 39
 - Never seen: 175
 
 ### Last Seen 30 Days
@@ -36092,7 +36146,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ce        | Aanrijding trein & betonmixer                                                    | 22080       | 03-12-2026 |
 | 1104/de        | Aanrijding trein & betonmixer                                                    | 21680       | 03-12-2026 |
 | 1104/e         | Aanrijding trein & betonmixer                                                    | 21080       | 02-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1224           | Stilgevallen trein                                                               | 4280        | 01-12-2026 |
 | 1225           | Brand in bovenleiding                                                            | 4300        | 03-12-2026 |
@@ -36183,6 +36236,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1228/abcdefh   | Trein ontspoord na botsing met goederentrein                                     | 59925       | 31-10-2026 |
 | 1228/abcdfh    | Trein ontspoord na botsing met goederentrein                                     | 57425       | 30-10-2026 |
 | 1228/bcdefgh   | Trein ontspoord na botsing met goederentrein                                     | 60925       | 19-09-2026 |
@@ -36389,8 +36443,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## railway_fire_engine (Count: 330)
 
-- Last seen 30 days: 117
-- Old seen: 38
+- Last seen 30 days: 116
+- Old seen: 39
 - Never seen: 175
 
 ### Last Seen 30 Days
@@ -36440,7 +36494,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ce        | Aanrijding trein & betonmixer                                                    | 22080       | 03-12-2026 |
 | 1104/de        | Aanrijding trein & betonmixer                                                    | 21680       | 03-12-2026 |
 | 1104/e         | Aanrijding trein & betonmixer                                                    | 21080       | 02-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1222           | Boom op spoor                                                                    | 1530        | 03-12-2026 |
 | 1223           | Dier op spoor                                                                    | 1530        | 02-12-2026 |
@@ -36535,6 +36588,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1228/abcdefh   | Trein ontspoord na botsing met goederentrein                                     | 59925       | 31-10-2026 |
 | 1228/abcdfh    | Trein ontspoord na botsing met goederentrein                                     | 57425       | 30-10-2026 |
 | 1228/bcdefgh   | Trein ontspoord na botsing met goederentrein                                     | 60925       | 19-09-2026 |
@@ -37043,8 +37097,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## railway_material (Count: 286)
 
-- Last seen 30 days: 83
-- Old seen: 33
+- Last seen 30 days: 82
+- Old seen: 34
 - Never seen: 170
 
 ### Last Seen 30 Days
@@ -37074,7 +37128,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 974/acd        | Ontspoorde tram botst tegen gebouw                                               | 27730       | 29-11-2026 |
 | 974/bcd        | Ontspoorde tram botst tegen gebouw                                               | 37350       | 14-11-2026 |
 | 974/cd         | Ontspoorde tram botst tegen gebouw                                               | 26930       | 01-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1227/abcd      | Brand in passagierstrein (Grip 1)                                                | 40587       | 03-12-2026 |
 | 1227/abcde     | Brand in passagierstrein (Grip 1)                                                | 41337       | 01-12-2026 |
@@ -37150,6 +37203,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 974/ad         | Ontspoorde tram botst tegen gebouw                                               | 26730       | 22-08-2026 |
 | 974/bd         | Ontspoorde tram botst tegen gebouw                                               | 36100       | 22-10-2026 |
 | 974/d          | Ontspoorde tram botst tegen gebouw                                               | 25930       | 11-10-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1228/abcdefh   | Trein ontspoord na botsing met goederentrein                                     | 59925       | 31-10-2026 |
 | 1228/abcdfh    | Trein ontspoord na botsing met goederentrein                                     | 57425       | 30-10-2026 |
 | 1228/bcdefgh   | Trein ontspoord na botsing met goederentrein                                     | 60925       | 19-09-2026 |
@@ -37351,8 +37405,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## railway_recovery (Count: 313)
 
-- Last seen 30 days: 100
-- Old seen: 38
+- Last seen 30 days: 99
+- Old seen: 39
 - Never seen: 175
 
 ### Last Seen 30 Days
@@ -37391,7 +37445,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ce        | Aanrijding trein & betonmixer                                                    | 22080       | 03-12-2026 |
 | 1104/de        | Aanrijding trein & betonmixer                                                    | 21680       | 03-12-2026 |
 | 1104/e         | Aanrijding trein & betonmixer                                                    | 21080       | 02-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1224           | Stilgevallen trein                                                               | 4280        | 01-12-2026 |
 | 1227/abcd      | Brand in passagierstrein (Grip 1)                                                | 40587       | 03-12-2026 |
@@ -37480,6 +37533,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1228/abcdefh   | Trein ontspoord na botsing met goederentrein                                     | 59925       | 31-10-2026 |
 | 1228/abcdfh    | Trein ontspoord na botsing met goederentrein                                     | 57425       | 30-10-2026 |
 | 1228/bcdefgh   | Trein ontspoord na botsing met goederentrein                                     | 60925       | 19-09-2026 |
@@ -37962,8 +38016,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## spokesman (Count: 1769)
 
-- Last seen 30 days: 563
-- Old seen: 182
+- Last seen 30 days: 547
+- Old seen: 198
 - Never seen: 1024
 
 ### Last Seen 30 Days
@@ -37978,7 +38032,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 157            | Brand in ziekenhuis (Groot)                                                      | 8600        | 03-12-2026 |
@@ -38046,8 +38099,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 713-0          | Brand in hooischuur                                                              | 5365        | 03-12-2026 |
 | 714            | Brand in hooischuur                                                              | 13595       | 02-12-2026 |
 | 714-0          | Brand in hooischuur                                                              | 15295       | 03-12-2026 |
-| 716            | Akkerbrand                                                                       | 10330       | 03-12-2026 |
-| 717            | Akkerbrand                                                                       | 16895       | 03-12-2026 |
 | 723            | Explosie in woonhuis                                                             | 5410        | 03-12-2026 |
 | 723-0          | Explosie in woonhuis                                                             | 6210        | 03-12-2026 |
 | 724            | Explosie in woonhuis                                                             | 11420       | 03-12-2026 |
@@ -38072,7 +38123,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 868/a          | Duinbrand (Grip 1)                                                               | 26683       | 03-12-2026 |
 | 868/ab         | Duinbrand (Grip 1)                                                               | 27683       | 03-12-2026 |
 | 868/b          | Duinbrand (Grip 1)                                                               | 21547       | 02-12-2026 |
-| 871-3          | Brandende tankwagen                                                              | 8980        | 03-12-2026 |
 | 875            | Personen onwel in school                                                         | 10290       | 02-12-2026 |
 | 880            | Duinbrand (Grip 2)                                                               | 40884       | 03-12-2026 |
 | 880/a          | Duinbrand (Grip 2)                                                               | 51855       | 03-12-2026 |
@@ -38104,15 +38154,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/f          | Brand in vuurwerkopslag                                                          | 49870       | 25-11-2026 |
 | 885/fg         | Brand in vuurwerkopslag                                                          | 50470       | 03-12-2026 |
 | 885/g          | Brand in vuurwerkopslag                                                          | 49270       | 02-12-2026 |
-| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 03-12-2026 |
 | 888            | 250 Ambulancestandplaats mijlpaal                                                | 20000       | 03-12-2026 |
 | 889            | 500 Ambulancestandplaats mijlpaal                                                | 30000       | 03-12-2026 |
 | 890            | 500 Politiebureau mijlpaal                                                       | 40000       | 03-12-2026 |
 | 891            | 750 Politiebureau mijlpaal                                                       | 45000       | 03-12-2026 |
 | 892            | 1000 Politiebureau mijlpaal                                                      | 50000       | 02-12-2026 |
-| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 03-12-2026 |
 | 894            | 750 Brandweerkazerne mijlpaal                                                    | 38370       | 03-12-2026 |
-| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 03-12-2026 |
 | 899            | Aanrijding bus en tram                                                           | 9620        | 03-12-2026 |
 | 899/a          | Aanrijding bus en tram                                                           | 10620       | 20-11-2026 |
 | 899/ab         | Aanrijding bus en tram                                                           | 15770       | 22-11-2026 |
@@ -38172,7 +38219,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 939-1          | Schrootbrand op schip                                                            | 23560       | 03-12-2026 |
 | 945-0          | Gevel dreigt in te storten                                                       | 10205       | 03-12-2026 |
 | 948-1          | Brand op windmolenpark                                                           | 11575       | 30-11-2026 |
-| 952-0          | Brand in stadion                                                                 | 7980        | 30-11-2026 |
 | 952-1          | Brand in stadion                                                                 | 25160       | 02-12-2026 |
 | 952-2          | Brand in stadion                                                                 | 37440       | 22-11-2026 |
 | 974            | Ontspoorde tram botst tegen gebouw                                               | 19430       | 30-11-2026 |
@@ -38276,7 +38322,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/e         | Aanrijding trein & betonmixer                                                    | 21080       | 02-12-2026 |
 | 1128           | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 10970       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1135           | Persoon onwel in hijskraan                                                       | 4620        | 01-12-2026 |
 | 1145           | Brand in Bibliotheek                                                             | 7925        | 03-12-2026 |
@@ -38432,7 +38477,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/f         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 36690       | 02-12-2026 |
 | 1229/fg        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 47290       | 02-12-2026 |
 | 1229/g         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 41590       | 01-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -38447,14 +38491,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 1233/c         | Brand in tram (Grip 1)                                                           | 22880       | 03-12-2026 |
 | 1233/d         | Brand in tram (Grip 1)                                                           | 18330       | 01-12-2026 |
 | 1234           | Woonhuis ingestort                                                               | 12260       | 03-12-2026 |
-| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1244           | Rietkapbrand (Groot)                                                             | 7830        | 03-12-2026 |
 | 1244/a         | Rietkapbrand (Groot)                                                             | 8230        | 01-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -38467,7 +38508,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -38484,7 +38524,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -38506,7 +38545,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -38538,8 +38576,12 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
+| 716            | Akkerbrand                                                                       | 10330       | 04-12-2026 |
+| 717            | Akkerbrand                                                                       | 16895       | 04-12-2026 |
+| 871-3          | Brandende tankwagen                                                              | 8980        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
@@ -38556,6 +38598,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 885/cf         | Brand in vuurwerkopslag                                                          | 55070       | 31-10-2026 |
 | 885/de         | Brand in vuurwerkopslag                                                          | 50120       | 30-10-2026 |
 | 885/df         | Brand in vuurwerkopslag                                                          | 50520       | 02-11-2026 |
+| 887            | 100 Ambulancestandplaats mijlpaal                                                | 15000       | 04-12-2026 |
+| 893            | 500 Brandweerkazerne mijlpaal                                                    | 30000       | 04-12-2026 |
+| 895            | 1000 Brandweerkazerne mijlpaal                                                   | 45000       | 04-12-2026 |
 | 901/ab         | Trein ontspoord                                                                  | 25720       | 14-08-2026 |
 | 901/abc        | Trein ontspoord                                                                  | 35837       | 06-08-2026 |
 | 901/abcde      | Trein ontspoord                                                                  | 39337       | 28-08-2026 |
@@ -38601,6 +38646,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 929/bde        | Brand in gasverdeelstation                                                       | 38637       | 21-07-2026 |
 | 929/cde        | Brand in gasverdeelstation                                                       | 33160       | 02-10-2026 |
 | 929/ce         | Brand in gasverdeelstation                                                       | 32360       | 31-10-2026 |
+| 952-0          | Brand in stadion                                                                 | 7980        | 04-12-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 974/a          | Ontspoorde tram botst tegen gebouw                                               | 20230       | 28-10-2026 |
 | 974/abd        | Ontspoorde tram botst tegen gebouw                                               | 37100       | 09-10-2026 |
@@ -38650,6 +38696,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/ae        | Aanrijding trein & betonmixer                                                    | 21880       | 31-08-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
 | 1104/bde       | Aanrijding trein & betonmixer                                                    | 30787       | 13-09-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
 | 1202/b         | Brand in ziekenhuis (Grip 1)                                                     | 13380       | 13-08-2026 |
 | 1203/ab        | Brand in ziekenhuis (Grip 2)                                                     | 28562       | 03-10-2026 |
 | 1203/b         | Brand in ziekenhuis (Grip 2)                                                     | 20850       | 27-08-2026 |
@@ -38720,6 +38767,13 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -39827,8 +39881,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## traffic_inspector (Count: 40)
 
-- Last seen 30 days: 31
-- Old seen: 1
+- Last seen 30 days: 27
+- Old seen: 5
 - Never seen: 8
 
 ### Last Seen 30 Days
@@ -39836,10 +39890,8 @@ Seen split: last 30 days, old seen, and never seen.
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
 | 85-0           | Aanrijding voetganger (> 30km/h)                                                 | 2680        | 03-12-2026 |
-| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 03-12-2026 |
 | 306-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
 | 307-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 03-12-2026 |
 | 307-2          | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2/a        | Verkeersongeval met touringcar                                                   | 15070       | 03-12-2026 |
 | 370-0          | Verkeersongeval met vrachtwagen en fietser                                       | 2890        | 03-12-2026 |
@@ -39863,15 +39915,17 @@ Seen split: last 30 days, old seen, and never seen.
 | 1104/cde       | Aanrijding trein & betonmixer                                                    | 22680       | 06-11-2026 |
 | 1104/ce        | Aanrijding trein & betonmixer                                                    | 22080       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1143           | Ambulance betrokken bij ongeluk                                                  | 5950        | 03-12-2026 |
-| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 03-12-2026 |
 
 ### Old Seen
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 04-12-2026 |
+| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 04-12-2026 |
 | 1104/bcde      | Aanrijding trein & betonmixer                                                    | 32037       | 19-10-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
+| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 04-12-2026 |
 
 ### Never Seen
 
@@ -39889,7 +39943,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## traffic_patrol (Count: 21)
 
-- Last seen 30 days: 17
+- Last seen 30 days: 16
+- Old seen: 1
 - Never seen: 4
 
 ### Last Seen 30 Days
@@ -39912,7 +39967,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 1008           | Aanrijding snelweg, veroorzaker gevlucht                                         | 4520        | 03-12-2026 |
 | 1008/a         | Aanrijding snelweg, veroorzaker gevlucht                                         | 4920        | 03-12-2026 |
 | 1009/a         | Auto tegen pijlwagen gereden                                                     | 5300        | 03-12-2026 |
-| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 03-12-2026 |
+
+### Old Seen
+
+| ID             | Name                                                                             | Avg Credits | Last Seen  |
+| -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 04-12-2026 |
 
 ### Never Seen
 
@@ -39926,7 +39986,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## traffic_unit (Count: 55)
 
-- Last seen 30 days: 50
+- Last seen 30 days: 40
+- Old seen: 10
 - Never seen: 5
 
 ### Last Seen 30 Days
@@ -39938,18 +39999,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 82/ab          | Vrachtwagen gekanteld                                                            | 3270        | 03-12-2026 |
 | 82/b           | Vrachtwagen gekanteld                                                            | 2470        | 03-12-2026 |
 | 136-0          | Brandende caravan                                                                | 2690        | 03-12-2026 |
-| 305            | Verkeersongeval met touringcar                                                   | 3190        | 03-12-2026 |
-| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 03-12-2026 |
-| 306            | Verkeersongeval met touringcar                                                   | 4400        | 03-12-2026 |
 | 306-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307            | Verkeersongeval met touringcar                                                   | 7230        | 03-12-2026 |
 | 307-0          | Verkeersongeval met touringcar                                                   | 5200        | 03-12-2026 |
-| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 03-12-2026 |
 | 307-1          | Verkeersongeval met touringcar                                                   | 13470       | 03-12-2026 |
 | 307-1/a        | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2          | Verkeersongeval met touringcar                                                   | 14270       | 02-12-2026 |
 | 307-2/a        | Verkeersongeval met touringcar                                                   | 15070       | 03-12-2026 |
-| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 03-12-2026 |
 | 321            | Brandende wegberm                                                                | 1250        | 01-12-2026 |
 | 322            | Brandende wegberm                                                                | 2350        | 03-12-2026 |
 | 502            | Kettingbotsing                                                                   | 6000        | 03-12-2026 |
@@ -39971,18 +40026,29 @@ Seen split: last 30 days, old seen, and never seen.
 | 1009           | Auto tegen pijlwagen gereden                                                     | 4500        | 03-12-2026 |
 | 1009/a         | Auto tegen pijlwagen gereden                                                     | 5300        | 03-12-2026 |
 | 1024           | Auto met pech op vluchtstrook                                                    | 1450        | 01-12-2026 |
-| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 03-12-2026 |
 | 1057           | Autobrand op snelweg                                                             | 2550        | 03-12-2026 |
 | 1069           | Kijkers op de vluchtstrook                                                       | 1080        | 03-12-2026 |
 | 1120           | LZV met pech op snelweg                                                          | 2640        | 03-12-2026 |
 | 1128           | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 10970       | 03-12-2026 |
 | 1128/a         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 11970       | 03-12-2026 |
-| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 03-12-2026 |
 | 1128/b         | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 16970       | 03-12-2026 |
 | 1170-0         | Fietser op de snelweg                                                            | 1420        | 03-12-2026 |
-| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 03-12-2026 |
 | 1189           | Aanhanger losgeschoten                                                           | 3450        | 02-12-2026 |
-| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 03-12-2026 |
+
+### Old Seen
+
+| ID             | Name                                                                             | Avg Credits | Last Seen  |
+| -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 305            | Verkeersongeval met touringcar                                                   | 3190        | 04-12-2026 |
+| 305-0          | Verkeersongeval met touringcar                                                   | 3990        | 04-12-2026 |
+| 306            | Verkeersongeval met touringcar                                                   | 4400        | 04-12-2026 |
+| 307            | Verkeersongeval met touringcar                                                   | 7230        | 04-12-2026 |
+| 307-0/a        | Verkeersongeval met touringcar                                                   | 6000        | 04-12-2026 |
+| 307/a          | Verkeersongeval met touringcar                                                   | 8030        | 04-12-2026 |
+| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 04-12-2026 |
+| 1128/ab        | Passagierstrein botst op brandweerwagen in een spoorwegovergang                  | 17970       | 04-12-2026 |
+| 1186           | Aanrijding meerdere vrachtwagens                                                 | 8350        | 04-12-2026 |
+| 1190           | Vrachtwagen rijdt tegen losgeschoten aanhanger                                   | 7000        | 04-12-2026 |
 
 ### Never Seen
 
@@ -39997,8 +40063,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## wasserwerfer (Count: 21)
 
-- Last seen 30 days: 20
-- Old seen: 1
+- Last seen 30 days: 18
+- Old seen: 3
 
 ### Last Seen 30 Days
 
@@ -40010,7 +40076,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 492-2/a        | Ongeregeldheden voetbalsupporters horeca                                         | 8110        | 19-11-2026 |
 | 493-1          | Ongeregeldheden voetbalsupporters horeca                                         | 3720        | 03-12-2026 |
 | 493-2          | Ongeregeldheden voetbalsupporters horeca                                         | 4720        | 22-11-2026 |
-| 721            | Spontane opstand                                                                 | 9380        | 03-12-2026 |
 | 721/a          | Spontane opstand                                                                 | 10180       | 27-11-2026 |
 | 764            | Opbreken manifestatie                                                            | 10365       | 03-12-2026 |
 | 764/a          | Opbreken manifestatie                                                            | 11165       | 28-11-2026 |
@@ -40022,20 +40087,21 @@ Seen split: last 30 days, old seen, and never seen.
 | 958            | Voetbalwedstrijd                                                                 | 11000       | 01-12-2026 |
 | 959            | Voetbalwedstrijd, risicowedstrijd                                                | 22510       | 20-11-2026 |
 | 977            | Begeleiding demonstratie (groot)                                                 | 43135       | 30-11-2026 |
-| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 03-12-2026 |
 | 1200           | Rellen tijdens voetbal wedstrijd                                                 | 19680       | 03-12-2026 |
 
 ### Old Seen
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 721            | Spontane opstand                                                                 | 9380        | 04-12-2026 |
 | 897-0/a        | Rellen na stadsderby                                                             | 17355       | 27-08-2026 |
+| 1047           | Demonstranten vastgelijmd aan snelweg                                            | 13230       | 04-12-2026 |
 
 
 ## water_needed (Count: 1574)
 
-- Last seen 30 days: 454
-- Old seen: 172
+- Last seen 30 days: 444
+- Old seen: 182
 - Never seen: 948
 
 ### Last Seen 30 Days
@@ -40053,7 +40119,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 214            | Bosbrand (Middel)                                                                | 1420        | 03-12-2026 |
@@ -40074,7 +40139,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 314/a          | Brand in passagierstrein (Middel)                                                | 5260        | 03-12-2026 |
 | 315            | Brand in passagierstrein (Groot)                                                 | 7820        | 02-12-2026 |
 | 315/a          | Brand in passagierstrein (Groot)                                                 | 12620       | 03-12-2026 |
-| 326            | Brand in landbouwschuur                                                          | 5635        | 03-12-2026 |
 | 326-0          | Brand in landbouwschuur                                                          | 6485        | 30-11-2026 |
 | 327            | Brand in landbouwschuur                                                          | 8760        | 01-12-2026 |
 | 327-0          | Brand in landbouwschuur                                                          | 11310       | 03-12-2026 |
@@ -40114,8 +40178,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 714            | Brand in hooischuur                                                              | 13595       | 02-12-2026 |
 | 714-0          | Brand in hooischuur                                                              | 15295       | 03-12-2026 |
 | 715            | Akkerbrand                                                                       | 2515        | 03-12-2026 |
-| 716            | Akkerbrand                                                                       | 10330       | 03-12-2026 |
-| 717            | Akkerbrand                                                                       | 16895       | 03-12-2026 |
 | 867            | Duinbrand (Middel)                                                               | 2690        | 01-12-2026 |
 | 868            | Duinbrand (Grip 1)                                                               | 20747       | 03-12-2026 |
 | 868/a          | Duinbrand (Grip 1)                                                               | 26683       | 03-12-2026 |
@@ -40207,7 +40269,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 948-0          | Brand op windmolenpark                                                           | 2100        | 24-11-2026 |
 | 948-1          | Brand op windmolenpark                                                           | 11575       | 30-11-2026 |
 | 952            | Brand in stadion                                                                 | 1520        | 02-12-2026 |
-| 952-0          | Brand in stadion                                                                 | 7980        | 30-11-2026 |
 | 952-1          | Brand in stadion                                                                 | 25160       | 02-12-2026 |
 | 952-2          | Brand in stadion                                                                 | 37440       | 22-11-2026 |
 | 974            | Ontspoorde tram botst tegen gebouw                                               | 19430       | 30-11-2026 |
@@ -40412,7 +40473,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1231/a         | Brand in tram (Middel)                                                           | 3180        | 03-12-2026 |
 | 1232           | Brand in tram (Groot)                                                            | 9240        | 03-12-2026 |
 | 1232/a         | Brand in tram (Groot)                                                            | 13190       | 03-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -40431,7 +40491,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1244           | Rietkapbrand (Groot)                                                             | 7830        | 03-12-2026 |
 | 1244/a         | Rietkapbrand (Groot)                                                             | 8230        | 01-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -40444,7 +40503,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -40463,7 +40521,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -40489,7 +40546,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -40501,8 +40557,12 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 145            | Natuurbrand                                                                      | 70194       | 03-10-2026 |
+| 326            | Brand in landbouwschuur                                                          | 5635        | 04-12-2026 |
 | 591            | Uitslaande brand in veestal                                                      | 10775       | 24-09-2026 |
+| 716            | Akkerbrand                                                                       | 10330       | 04-12-2026 |
+| 717            | Akkerbrand                                                                       | 16895       | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
 | 885/acef       | Brand in vuurwerkopslag                                                          | 56670       | 09-07-2026 |
@@ -40563,6 +40623,7 @@ Seen split: last 30 days, old seen, and never seen.
 | 929/bde        | Brand in gasverdeelstation                                                       | 38637       | 21-07-2026 |
 | 929/cde        | Brand in gasverdeelstation                                                       | 33160       | 02-10-2026 |
 | 929/ce         | Brand in gasverdeelstation                                                       | 32360       | 31-10-2026 |
+| 952-0          | Brand in stadion                                                                 | 7980        | 04-12-2026 |
 | 952-3          | Brand in stadion                                                                 | 43140       | 31-10-2026 |
 | 974/a          | Ontspoorde tram botst tegen gebouw                                               | 20230       | 28-10-2026 |
 | 974/abd        | Ontspoorde tram botst tegen gebouw                                               | 37100       | 09-10-2026 |
@@ -40673,6 +40734,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -41736,8 +41802,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## water_tankers (Count: 1774)
 
-- Last seen 30 days: 577
-- Old seen: 178
+- Last seen 30 days: 561
+- Old seen: 194
 - Never seen: 1019
 
 ### Last Seen 30 Days
@@ -41754,7 +41820,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 16             | Brand in woonwagen (Middel)                                                      | 2110        | 03-12-2026 |
 | 19-0           | Brandende aanhangwagen                                                           | 1940        | 03-12-2026 |
 | 20             | Brand in kelder                                                                  | 3210        | 03-12-2026 |
-| 26             | Brand in supermarkt                                                              | 3550        | 03-12-2026 |
 | 28             | Brand in landbouwschuur                                                          | 1600        | 01-12-2026 |
 | 29             | Brand in werkplaats (Groot)                                                      | 4640        | 03-12-2026 |
 | 35             | Brand in ziekenhuis (Middel)                                                     | 4090        | 03-12-2026 |
@@ -41782,7 +41847,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 157            | Brand in ziekenhuis (Groot)                                                      | 8600        | 03-12-2026 |
@@ -41834,7 +41898,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 391            | Brand bij afvalverwerker (Middel)                                                | 1940        | 02-12-2026 |
 | 392            | Brand bij afvalverwerker (Groot)                                                 | 5600        | 03-12-2026 |
 | 393            | Brand bij afvalverwerker (Zeer Groot)                                            | 7100        | 03-12-2026 |
-| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 03-12-2026 |
 | 394/a          | Brand bij afvalverwerker (Grip 1)                                                | 11637       | 03-12-2026 |
 | 394/ab         | Brand bij afvalverwerker (Grip 1)                                                | 12637       | 02-12-2026 |
 | 394/abc        | Brand bij afvalverwerker (Grip 1)                                                | 13387       | 03-12-2026 |
@@ -41844,8 +41907,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 394/c          | Brand bij afvalverwerker (Grip 1)                                                | 9310        | 03-12-2026 |
 | 395            | Brand bij afvalverwerker (Grip 3)                                                | 11710       | 03-12-2026 |
 | 395/a          | Brand bij afvalverwerker (Grip 3)                                                | 15387       | 03-12-2026 |
-| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 03-12-2026 |
-| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 03-12-2026 |
 | 395/ac         | Brand bij afvalverwerker (Grip 3)                                                | 16137       | 03-12-2026 |
 | 395/b          | Brand bij afvalverwerker (Grip 3)                                                | 12510       | 02-12-2026 |
 | 395/c          | Brand bij afvalverwerker (Grip 3)                                                | 12310       | 03-12-2026 |
@@ -41903,7 +41964,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 847            | Brand in stacaravan                                                              | 3630        | 01-12-2026 |
 | 871-1          | Brandende tankwagen                                                              | 1940        | 03-12-2026 |
 | 871-2          | Brandende tankwagen                                                              | 2940        | 02-12-2026 |
-| 871-3          | Brandende tankwagen                                                              | 8980        | 03-12-2026 |
 | 885            | Brand in vuurwerkopslag                                                          | 48670       | 02-12-2026 |
 | 885/a          | Brand in vuurwerkopslag                                                          | 49470       | 30-11-2026 |
 | 885/ab         | Brand in vuurwerkopslag                                                          | 65525       | 23-11-2026 |
@@ -42058,15 +42118,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 1057           | Autobrand op snelweg                                                             | 2550        | 03-12-2026 |
 | 1154           | Brand in graandroger                                                             | 9500        | 30-11-2026 |
 | 1156           | Brand in serverruimte (Klein)                                                    | 1940        | 03-12-2026 |
-| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 03-12-2026 |
 | 1158           | Brand in serverruimte (Groot)                                                    | 13265       | 03-12-2026 |
 | 1163           | Explosie luchthaven                                                              | 19810       | 03-12-2026 |
 | 1168           | Explosie in woonwijk                                                             | 19810       | 30-11-2026 |
 | 1179           | Brand in snackbar (Zeer Groot)                                                   | 4850        | 02-12-2026 |
 | 1180           | Brand in snackbar (Grip 1)                                                       | 13200       | 02-12-2026 |
 | 1180/a         | Brand in snackbar (Grip 1)                                                       | 14000       | 03-12-2026 |
-| 1191-0         | Nablussen natuur                                                                 | 1770        | 03-12-2026 |
-| 1191-1         | Nablussen natuur                                                                 | 2110        | 03-12-2026 |
 | 1193           | Brand in appartementencomplex                                                    | 4370        | 02-12-2026 |
 | 1196           | Brand in meubelzaak                                                              | 12270       | 02-12-2026 |
 | 1199           | Brand partycentrum                                                               | 10640       | 02-12-2026 |
@@ -42218,7 +42275,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/g         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 41590       | 01-12-2026 |
 | 1232           | Brand in tram (Groot)                                                            | 9240        | 03-12-2026 |
 | 1232/a         | Brand in tram (Groot)                                                            | 13190       | 03-12-2026 |
-| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 03-12-2026 |
 | 1233/a         | Brand in tram (Grip 1)                                                           | 25850       | 03-12-2026 |
 | 1233/ab        | Brand in tram (Grip 1)                                                           | 26850       | 03-12-2026 |
 | 1233/abc       | Brand in tram (Grip 1)                                                           | 33287       | 03-12-2026 |
@@ -42233,14 +42289,11 @@ Seen split: last 30 days, old seen, and never seen.
 | 1233/c         | Brand in tram (Grip 1)                                                           | 22880       | 03-12-2026 |
 | 1233/d         | Brand in tram (Grip 1)                                                           | 18330       | 01-12-2026 |
 | 1239           | Brand in diervoerfabriek (Middel)                                                | 2280        | 03-12-2026 |
-| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 03-12-2026 |
 | 1241           | Brand in diervoerfabriek (Grip 1)                                                | 10570       | 03-12-2026 |
 | 1241/a         | Brand in diervoerfabriek (Grip 1)                                                | 15712       | 03-12-2026 |
-| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 03-12-2026 |
 | 1244           | Rietkapbrand (Groot)                                                             | 7830        | 03-12-2026 |
 | 1244/a         | Rietkapbrand (Groot)                                                             | 8230        | 01-12-2026 |
 | 1245           | Rietkapbrand (Grip 1)                                                            | 16470       | 03-12-2026 |
-| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 03-12-2026 |
 | 1245/ab        | Rietkapbrand (Grip 1)                                                            | 25275       | 03-12-2026 |
 | 1245/abc       | Rietkapbrand (Grip 1)                                                            | 25775       | 29-11-2026 |
 | 1245/abd       | Rietkapbrand (Grip 1)                                                            | 26025       | 30-11-2026 |
@@ -42253,7 +42306,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1246/a         | Rietkapbrand (Grip 2)                                                            | 20910       | 03-12-2026 |
 | 1246/ab        | Rietkapbrand (Grip 2)                                                            | 29825       | 03-12-2026 |
 | 1246/abc       | Rietkapbrand (Grip 2)                                                            | 30325       | 01-12-2026 |
-| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 03-12-2026 |
 | 1246/ac        | Rietkapbrand (Grip 2)                                                            | 21310       | 27-11-2026 |
 | 1246/ad        | Rietkapbrand (Grip 2)                                                            | 21510       | 03-12-2026 |
 | 1246/b         | Rietkapbrand (Grip 2)                                                            | 28825       | 01-12-2026 |
@@ -42270,7 +42322,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1250/b         | Blikseminslag rietenkap (Grip 1)                                                 | 25312       | 03-12-2026 |
 | 1250/bc        | Blikseminslag rietenkap (Grip 1)                                                 | 25812       | 29-11-2026 |
 | 1250/c         | Blikseminslag rietenkap (Grip 1)                                                 | 17700       | 30-11-2026 |
-| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 03-12-2026 |
 | 1251/a         | Blikseminslag rietenkap (Grip 2)                                                 | 21960       | 03-12-2026 |
 | 1251/ab        | Blikseminslag rietenkap (Grip 2)                                                 | 31137       | 03-12-2026 |
 | 1251/abc       | Blikseminslag rietenkap (Grip 2)                                                 | 31637       | 03-12-2026 |
@@ -42294,7 +42345,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 1256/a         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22020       | 03-12-2026 |
 | 1256/ab        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31212       | 03-12-2026 |
 | 1256/abc       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31712       | 03-12-2026 |
-| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 03-12-2026 |
 | 1256/ac        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 22420       | 21-11-2026 |
 | 1256/b         | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30212       | 03-12-2026 |
 | 1256/bc        | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 30712       | 03-12-2026 |
@@ -42326,10 +42376,16 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 26             | Brand in supermarkt                                                              | 3550        | 04-12-2026 |
 | 59             | Brand in opslagloods                                                             | 13710       | 13-10-2026 |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 234            | Vliegtuig neergestort                                                            | 15120       | 13-10-2026 |
 | 347            | Brand bij afvalverwerker                                                         | 17500       | 13-10-2026 |
+| 394            | Brand bij afvalverwerker (Grip 1)                                                | 8710        | 04-12-2026 |
+| 395/ab         | Brand bij afvalverwerker (Grip 3)                                                | 16387       | 04-12-2026 |
+| 395/abc        | Brand bij afvalverwerker (Grip 3)                                                | 17137       | 04-12-2026 |
 | 509            | Brand in fabriekshal                                                             | 9930        | 28-07-2026 |
+| 871-3          | Brandende tankwagen                                                              | 8980        | 04-12-2026 |
 | 871-4          | Brandende tankwagen                                                              | 9980        | 04-12-2026 |
 | 885/abf        | Brand in vuurwerkopslag                                                          | 67025       | 30-07-2026 |
 | 885/acdf       | Brand in vuurwerkopslag                                                          | 56520       | 05-09-2026 |
@@ -42434,6 +42490,9 @@ Seen split: last 30 days, old seen, and never seen.
 | 1034/fgh       | Brand in nucleaire installatie                                                   | 73060       | 02-10-2026 |
 | 1083           | Brand in stadion                                                                 | 9000        | 20-07-2026 |
 | 1141           | Brand in chocolade-eierenfabriek                                                 | 13755       | 08-07-2026 |
+| 1157           | Brand in serverruimte (Middel)                                                   | 8100        | 04-12-2026 |
+| 1191-0         | Nablussen natuur                                                                 | 1770        | 04-12-2026 |
+| 1191-1         | Nablussen natuur                                                                 | 2110        | 04-12-2026 |
 | 1202/b         | Brand in ziekenhuis (Grip 1)                                                     | 13380       | 13-08-2026 |
 | 1203/ab        | Brand in ziekenhuis (Grip 2)                                                     | 28562       | 03-10-2026 |
 | 1203/b         | Brand in ziekenhuis (Grip 2)                                                     | 20850       | 27-08-2026 |
@@ -42504,6 +42563,13 @@ Seen split: last 30 days, old seen, and never seen.
 | 1229/e         | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 32790       | 15-08-2026 |
 | 1229/ef        | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 38490       | 28-10-2026 |
 | 1229/efg       | Dieseltrein met gevaarlijke stoffen ontspoord                                    | 49090       | 25-10-2026 |
+| 1233           | Brand in tram (Grip 1)                                                           | 17730       | 04-12-2026 |
+| 1240           | Brand in diervoerfabriek (Groot)                                                 | 5220        | 04-12-2026 |
+| 1241/b         | Brand in diervoerfabriek (Grip 1)                                                | 11170       | 04-12-2026 |
+| 1245/a         | Rietkapbrand (Grip 1)                                                            | 17270       | 04-12-2026 |
+| 1246/abd       | Rietkapbrand (Grip 2)                                                            | 30575       | 04-12-2026 |
+| 1251           | Blikseminslag rietenkap (Grip 2)                                                 | 21160       | 04-12-2026 |
+| 1256/abd       | Brand in rietenkap na werkzaamheden (Grip 2)                                     | 31962       | 04-12-2026 |
 
 ### Never Seen
 
@@ -43532,8 +43598,8 @@ Seen split: last 30 days, old seen, and never seen.
 
 ## wildfire_command (Count: 51)
 
-- Last seen 30 days: 50
-- Old seen: 1
+- Last seen 30 days: 49
+- Old seen: 2
 
 ### Last Seen 30 Days
 
@@ -43544,7 +43610,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 215            | Bosbrand (Groot)                                                                 | 8732        | 03-12-2026 |
@@ -43594,13 +43659,14 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 145            | Natuurbrand                                                                      | 70194       | 03-10-2026 |
 
 
 ## wildfire_equipment (Count: 51)
 
-- Last seen 30 days: 50
-- Old seen: 1
+- Last seen 30 days: 49
+- Old seen: 2
 
 ### Last Seen 30 Days
 
@@ -43611,7 +43677,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 143/ab         | Natuurbrand (Grip 1)                                                             | 31252       | 03-12-2026 |
 | 143/b          | Natuurbrand (Grip 1)                                                             | 22052       | 29-11-2026 |
 | 144            | Natuurbrand (Grip 2)                                                             | 24642       | 03-12-2026 |
-| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 03-12-2026 |
 | 144/ab         | Natuurbrand (Grip 2)                                                             | 35490       | 02-12-2026 |
 | 144/b          | Natuurbrand (Grip 2)                                                             | 25442       | 03-12-2026 |
 | 215            | Bosbrand (Groot)                                                                 | 8732        | 03-12-2026 |
@@ -43661,13 +43726,14 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 144/a          | Natuurbrand (Grip 2)                                                             | 34490       | 04-12-2026 |
 | 145            | Natuurbrand                                                                      | 70194       | 03-10-2026 |
 
 
 ## no_requirements (Count: 159)
 
-- Last seen 30 days: 121
-- Old seen: 15
+- Last seen 30 days: 118
+- Old seen: 18
 - Never seen: 23
 
 ### Last Seen 30 Days
@@ -43715,7 +43781,6 @@ Seen split: last 30 days, old seen, and never seen.
 | 283            | Val van paard                                                                    | None        | 01-12-2026 |
 | 358            | Hoge bloeddruk                                                                   | None        | 03-12-2026 |
 | 359            | Lage bloeddruk                                                                   | None        | 03-12-2026 |
-| 373            | Brandwonden door gourmetstel                                                     | None        | 03-12-2026 |
 | 380            | Epileptische aanval                                                              | None        | 03-12-2026 |
 | 381            | Hevige bloeding                                                                  | None        | 03-12-2026 |
 | 382            | Suikertekort                                                                     | None        | 03-12-2026 |
@@ -43762,14 +43827,12 @@ Seen split: last 30 days, old seen, and never seen.
 | 726            | Bewusteloos persoon                                                              | None        | 03-12-2026 |
 | 757            | Overdosis medicatie                                                              | None        | 03-12-2026 |
 | 758            | Plotselinge verwardheid                                                          | None        | 03-12-2026 |
-| 768            | Ademhalingsproblemen                                                             | None        | 03-12-2026 |
 | 774            | Ongeval hooivork                                                                 | None        | 03-12-2026 |
 | 781            | Snijwond                                                                         | None        | 03-12-2026 |
 | 782            | Diepe snijwond                                                                   | None        | 02-12-2026 |
 | 783            | Slagaderlijke bloeding                                                           | None        | 03-12-2026 |
 | 811            | Verkeerd medicijngebruik                                                         | None        | 03-12-2026 |
 | 838            | Acute hernia                                                                     | None        | 03-12-2026 |
-| 839            | Hevige paniekaanval                                                              | None        | 02-12-2026 |
 | 856            | Persoon uitgegleden over natte bladeren                                          | None        | 03-12-2026 |
 | 858            | Persoon gevallen in een hoop bladeren                                            | None        | 03-12-2026 |
 | 861            | Onderkoeling na zwemmen in koud water                                            | None        | 03-12-2026 |
@@ -43800,14 +43863,17 @@ Seen split: last 30 days, old seen, and never seen.
 
 | ID             | Name                                                                             | Avg Credits | Last Seen  |
 | -------------- | -------------------------------------------------------------------------------- | ----------: | ---------- |
+| 373            | Brandwonden door gourmetstel                                                     | None        | 04-12-2026 |
 | 617            | Zonnesteek                                                                       | 250         | 29-08-2026 |
 | 618            | Hitteslag                                                                        | 250         | 29-08-2026 |
 | 619            | Hittekramp                                                                       | 250         | 29-08-2026 |
 | 620            | Uitgedroogde persoon                                                             | 250         | 29-08-2026 |
+| 768            | Ademhalingsproblemen                                                             | None        | 04-12-2026 |
 | 822            | Behandeling na keepersduik                                                       | None        | 20-07-2026 |
 | 823            | Blessure na raken lat                                                            | None        | 20-07-2026 |
 | 826            | Bevriezing door koelspray                                                        | None        | 19-07-2026 |
 | 827            | Keelpijn na juichen                                                              | None        | 20-07-2026 |
+| 839            | Hevige paniekaanval                                                              | None        | 04-12-2026 |
 | 967            | Persoon van tribune gevallen                                                     | None        | 23-08-2026 |
 | 972            | Racewinnaar viel van het podium                                                  | None        | 23-08-2026 |
 | 1040           | Ongeval tijdens maken Vaderdag cadeau                                            | None        | 22-06-2026 |

@@ -75,7 +75,7 @@
     "id": "8",
     "name": "Brandend afval",
     "average_credits": 500,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -282,7 +282,7 @@
     "id": "26",
     "name": "Brand in supermarkt",
     "average_credits": 3550,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -363,7 +363,7 @@
     "id": "34",
     "name": "Brand in supermarkt",
     "average_credits": 1580,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -795,7 +795,7 @@
     "id": "78",
     "name": "Rookontwikkeling in winkel",
     "average_credits": 840,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -1362,7 +1362,7 @@
     "id": "120",
     "name": "Begeleiding wielrenners",
     "average_credits": 5610,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -1650,7 +1650,7 @@
     "id": "144/a",
     "name": "Natuurbrand (Grip 2)",
     "average_credits": 34490,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -1812,7 +1812,7 @@
     "id": "160",
     "name": "Brandende cadeautjes",
     "average_credits": 500,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-11-13T10:00:00Z",
     "date_end": "2026-12-06T23:59:59Z"
@@ -1839,7 +1839,7 @@
     "id": "163",
     "name": "Piet bestolen",
     "average_credits": 500,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-11-13T10:00:00Z",
     "date_end": "2026-12-06T23:59:59Z"
@@ -1857,7 +1857,7 @@
     "id": "165",
     "name": "Piet klem in schoorsteen",
     "average_credits": 670,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-11-13T10:00:00Z",
     "date_end": "2026-12-06T23:59:59Z"
@@ -1893,7 +1893,7 @@
     "id": "169",
     "name": "Brandende kerstboom",
     "average_credits": 500,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-12-01T10:00:00Z",
     "date_end": "2026-12-26T23:59:59+01:00"
@@ -2838,7 +2838,7 @@
     "id": "247",
     "name": "Persoon vermist",
     "average_credits": 3580,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -2892,7 +2892,7 @@
     "id": "250",
     "name": "Opnemen aangifte inbraak",
     "average_credits": 500,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -3261,7 +3261,7 @@
     "id": "284",
     "name": "Gevaarlijk rijgedrag",
     "average_credits": 500,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -3522,7 +3522,7 @@
     "id": "305",
     "name": "Verkeersongeval met touringcar",
     "average_credits": 3190,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -3531,7 +3531,7 @@
     "id": "305-0",
     "name": "Verkeersongeval met touringcar",
     "average_credits": 3990,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -3540,7 +3540,7 @@
     "id": "306",
     "name": "Verkeersongeval met touringcar",
     "average_credits": 4400,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -3558,7 +3558,7 @@
     "id": "307",
     "name": "Verkeersongeval met touringcar",
     "average_credits": 7230,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -3567,7 +3567,7 @@
     "id": "307/a",
     "name": "Verkeersongeval met touringcar",
     "average_credits": 8030,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -3585,7 +3585,7 @@
     "id": "307-0/a",
     "name": "Verkeersongeval met touringcar",
     "average_credits": 6000,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -3945,7 +3945,7 @@
     "id": "326",
     "name": "Brand in landbouwschuur",
     "average_credits": 5635,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -4107,7 +4107,7 @@
     "id": "342",
     "name": "Nacontrole brand",
     "average_credits": 500,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -4521,7 +4521,7 @@
     "id": "373",
     "name": "Brandwonden door gourmetstel",
     "average_credits": null,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-12-01T10:00:00Z",
     "date_end": "2026-12-26T23:59:59+01:00"
@@ -4539,7 +4539,7 @@
     "id": "375",
     "name": "Persoon bekneld onder kerstpakketten",
     "average_credits": 1420,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-12-01T10:00:00Z",
     "date_end": "2026-12-26T23:59:59+01:00"
@@ -4728,7 +4728,7 @@
     "id": "394",
     "name": "Brand bij afvalverwerker (Grip 1)",
     "average_credits": 8710,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -4836,7 +4836,7 @@
     "id": "395/ab",
     "name": "Brand bij afvalverwerker (Grip 3)",
     "average_credits": 16387,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -4863,7 +4863,7 @@
     "id": "395/abc",
     "name": "Brand bij afvalverwerker (Grip 3)",
     "average_credits": 17137,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -5394,7 +5394,7 @@
     "id": "435-0",
     "name": "Lekkende tankwagen",
     "average_credits": 7510,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -5673,7 +5673,7 @@
     "id": "464",
     "name": "Stankoverlast",
     "average_credits": 550,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -6249,7 +6249,7 @@
     "id": "513",
     "name": "Brand in garagebox",
     "average_credits": 1900,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -6510,7 +6510,7 @@
     "id": "543",
     "name": "Verkeersongeval door gladheid",
     "average_credits": 1010,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-12-01T10:00:00Z",
     "date_end": "2026-12-26T23:59:59+01:00"
@@ -7338,7 +7338,7 @@
     "id": "623",
     "name": "Auto tankstation ingereden",
     "average_credits": 1930,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -7797,7 +7797,7 @@
     "id": "670",
     "name": "Toezicht Winkelcentrum",
     "average_credits": 2210,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -8157,7 +8157,7 @@
     "id": "716",
     "name": "Akkerbrand",
     "average_credits": 10330,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -8166,7 +8166,7 @@
     "id": "717",
     "name": "Akkerbrand",
     "average_credits": 16895,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -8193,7 +8193,7 @@
     "id": "720",
     "name": "Grote vechtpartij",
     "average_credits": 2650,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -8202,7 +8202,7 @@
     "id": "721",
     "name": "Spontane opstand",
     "average_credits": 9380,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -8580,7 +8580,7 @@
     "id": "759",
     "name": "Identiteitsfraude",
     "average_credits": 840,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -8715,7 +8715,7 @@
     "id": "768",
     "name": "Ademhalingsproblemen",
     "average_credits": null,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -8733,7 +8733,7 @@
     "id": "770",
     "name": "Instap na bedreiging (Hoog risico)",
     "average_credits": 5210,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -9561,7 +9561,7 @@
     "id": "839",
     "name": "Hevige paniekaanval",
     "average_credits": null,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -9894,7 +9894,7 @@
     "id": "857",
     "name": "Verkeersongeval door gevallen bladeren",
     "average_credits": 2600,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-09-18T09:00:00Z",
     "date_end": "2026-12-04T23:59:59+01:00"
@@ -9912,7 +9912,7 @@
     "id": "859",
     "name": "Op hol geslagen bladblazer",
     "average_credits": 500,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-09-18T09:00:00Z",
     "date_end": "2026-12-04T23:59:59+01:00"
@@ -9948,7 +9948,7 @@
     "id": "863",
     "name": "Ongeluk met overstekend hert",
     "average_credits": 1750,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-09-18T09:00:00Z",
     "date_end": "2026-12-04T23:59:59+01:00"
@@ -9957,7 +9957,7 @@
     "id": "864",
     "name": "Brandende hoop bladeren",
     "average_credits": 670,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-09-18T09:00:00Z",
     "date_end": "2026-12-04T23:59:59+01:00"
@@ -10110,7 +10110,7 @@
     "id": "871-3",
     "name": "Brandende tankwagen",
     "average_credits": 8980,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -10164,7 +10164,7 @@
     "id": "876",
     "name": "Drugsdealers in de wijk",
     "average_credits": 500,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -10191,7 +10191,7 @@
     "id": "877-1",
     "name": "Nablussen",
     "average_credits": 1350,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -10218,7 +10218,7 @@
     "id": "878-1",
     "name": "Afzetten straat voor brandweer",
     "average_credits": 840,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -11523,7 +11523,7 @@
     "id": "887",
     "name": "100 Ambulancestandplaats mijlpaal",
     "average_credits": 15000,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -11577,7 +11577,7 @@
     "id": "893",
     "name": "500 Brandweerkazerne mijlpaal",
     "average_credits": 30000,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -11595,7 +11595,7 @@
     "id": "895",
     "name": "1000 Brandweerkazerne mijlpaal",
     "average_credits": 45000,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -14151,7 +14151,7 @@
     "id": "952-0",
     "name": "Brand in stadion",
     "average_credits": 7980,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -14655,7 +14655,7 @@
     "id": "983",
     "name": "Zeiljacht in problemen",
     "average_credits": 3080,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -15060,7 +15060,7 @@
     "id": "1018",
     "name": "Assistentie collega",
     "average_credits": 840,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -15510,7 +15510,7 @@
     "id": "1031",
     "name": "Festival",
     "average_credits": 31020,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -20145,7 +20145,7 @@
     "id": "1035",
     "name": "Verward persoon dreigt van boord te springen",
     "average_credits": 1230,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -20280,7 +20280,7 @@
     "id": "1047",
     "name": "Demonstranten vastgelijmd aan snelweg",
     "average_credits": 13230,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -20379,7 +20379,7 @@
     "id": "1053",
     "name": "Zuurstofgebrek aan boord schip",
     "average_credits": 4480,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -20487,7 +20487,7 @@
     "id": "1062-0",
     "name": "School shooting",
     "average_credits": 9130,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -20559,7 +20559,7 @@
     "id": "1073",
     "name": "Kerstdecoratie op de weg",
     "average_credits": 500,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-12-01T10:00:00Z",
     "date_end": "2026-12-26T23:59:59+01:00"
@@ -21135,7 +21135,7 @@
     "id": "1105",
     "name": "Gevecht om de lelijkste kersttrui",
     "average_credits": 1800,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-12-01T10:00:00Z",
     "date_end": "2026-12-26T23:59:59+01:00"
@@ -21378,7 +21378,7 @@
     "id": "1128/ab",
     "name": "Passagierstrein botst op brandweerwagen in een spoorwegovergang",
     "average_credits": 17970,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -21594,7 +21594,7 @@
     "id": "1153",
     "name": "Militair betrokken bij verkeersongeluk",
     "average_credits": 940,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -21630,7 +21630,7 @@
     "id": "1157",
     "name": "Brand in serverruimte (Middel)",
     "average_credits": 8100,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -21918,7 +21918,7 @@
     "id": "1185",
     "name": "Protesterende elven",
     "average_credits": 5640,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": "2026-12-01T10:00:00Z",
     "date_end": "2026-12-26T23:59:59+01:00"
@@ -21927,7 +21927,7 @@
     "id": "1186",
     "name": "Aanrijding meerdere vrachtwagens",
     "average_credits": 8350,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -21945,7 +21945,7 @@
     "id": "1190",
     "name": "Vrachtwagen rijdt tegen losgeschoten aanhanger",
     "average_credits": 7000,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -21954,7 +21954,7 @@
     "id": "1191",
     "name": "Nablussen natuur",
     "average_credits": 500,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -21963,7 +21963,7 @@
     "id": "1191-0",
     "name": "Nablussen natuur",
     "average_credits": 1770,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -21972,7 +21972,7 @@
     "id": "1191-1",
     "name": "Nablussen natuur",
     "average_credits": 2110,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -26661,7 +26661,7 @@
     "id": "1233",
     "name": "Brand in tram (Grip 1)",
     "average_credits": 17730,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -26814,7 +26814,7 @@
     "id": "1235",
     "name": "Woningbrand",
     "average_credits": 2540,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -26859,7 +26859,7 @@
     "id": "1240",
     "name": "Brand in diervoerfabriek (Groot)",
     "average_credits": 5220,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -26886,7 +26886,7 @@
     "id": "1241/b",
     "name": "Brand in diervoerfabriek (Grip 1)",
     "average_credits": 11170,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -26967,7 +26967,7 @@
     "id": "1245/a",
     "name": "Rietkapbrand (Grip 1)",
     "average_credits": 17270,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -27210,7 +27210,7 @@
     "id": "1246/abd",
     "name": "Rietkapbrand (Grip 2)",
     "average_credits": 30575,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -27444,7 +27444,7 @@
     "id": "1251",
     "name": "Blikseminslag rietenkap (Grip 2)",
     "average_credits": 21160,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
@@ -27894,7 +27894,7 @@
     "id": "1256/abd",
     "name": "Brand in rietenkap na werkzaamheden (Grip 2)",
     "average_credits": 31962,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "inactive": false,
     "date_start": null,
     "date_end": null
