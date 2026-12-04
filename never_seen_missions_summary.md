@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1153
+Count: 1152
 
 # Active never-seen missions
 
-Count: 1048
+Count: 1047
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -1003,7 +1003,6 @@ Count: 1048
 | 1255/acd       | Brand in rietenkap na werkzaamheden (Grip 1)       | 17810       | never     | False    |
 | 1255/bcd       | Brand in rietenkap na werkzaamheden (Grip 1)       | 24950       | never     | False    |
 | 1255/abcd      | Brand in rietenkap na werkzaamheden (Grip 1)       | 25950       | never     | False    |
-| 1256/ad        | Brand in rietenkap na werkzaamheden (Grip 2)       | 22620       | never     | False    |
 | 1256/cd        | Brand in rietenkap na werkzaamheden (Grip 2)       | 22220       | never     | False    |
 | 1256/acd       | Brand in rietenkap na werkzaamheden (Grip 2)       | 23020       | never     | False    |
 | 1256/bcd       | Brand in rietenkap na werkzaamheden (Grip 2)       | 31462       | never     | False    |
