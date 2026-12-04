@@ -2,7 +2,7 @@
 
 Event missions: 239
 
-Active: 52 | Inactive: 187
+Active: 42 | Inactive: 197
 
 Date window groups: 23
 
@@ -357,16 +357,16 @@ Count: 10
 
 | ID     | Name                                                               | Avg Credits | Last Seen  | Inactive |
 | ------ | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
-| 856    | Persoon uitgegleden over natte bladeren                            | None        | 2026-12-04 | False    |
-| 857    | Verkeersongeval door gevallen bladeren                             | 2600        | 2026-12-04 | False    |
-| 858    | Persoon gevallen in een hoop bladeren                              | None        | 2026-12-04 | False    |
-| 859    | Op hol geslagen bladblazer                                         | 500         | 2026-12-04 | False    |
-| 860    | Afvoerput verstopt met bladeren                                    | 500         | 2026-12-04 | False    |
-| 861    | Onderkoeling na zwemmen in koud water                              | None        | 2026-12-04 | False    |
-| 862    | Ongeluk op mistige weg                                             | 1580        | 2026-12-04 | False    |
-| 863    | Ongeluk met overstekend hert                                       | 1750        | 2026-12-04 | False    |
-| 864    | Brandende hoop bladeren                                            | 670         | 2026-12-04 | False    |
-| 865    | Bladeren op spoor                                                  | 1080        | 2026-12-04 | False    |
+| 856    | Persoon uitgegleden over natte bladeren                            | None        | 2026-12-04 | True     |
+| 857    | Verkeersongeval door gevallen bladeren                             | 2600        | 2026-12-04 | True     |
+| 858    | Persoon gevallen in een hoop bladeren                              | None        | 2026-12-04 | True     |
+| 859    | Op hol geslagen bladblazer                                         | 500         | 2026-12-04 | True     |
+| 860    | Afvoerput verstopt met bladeren                                    | 500         | 2026-12-04 | True     |
+| 861    | Onderkoeling na zwemmen in koud water                              | None        | 2026-12-04 | True     |
+| 862    | Ongeluk op mistige weg                                             | 1580        | 2026-12-04 | True     |
+| 863    | Ongeluk met overstekend hert                                       | 1750        | 2026-12-04 | True     |
+| 864    | Brandende hoop bladeren                                            | 670         | 2026-12-05 | True     |
+| 865    | Bladeren op spoor                                                  | 1080        | 2026-12-04 | True     |
 
 ## Start: 2026-10-16T09:00:00Z | End: 2026-11-01T23:59:59+01:00 | Count: 16
 
@@ -406,7 +406,7 @@ Count: 10
 | 162    | Pepernoot op hoofd                                                 | None        | 2026-12-04 | False    |
 | 163    | Piet bestolen                                                      | 500         | 2026-12-04 | False    |
 | 164    | Kind geschrokken                                                   | None        | 2026-12-04 | False    |
-| 165    | Piet klem in schoorsteen                                           | 670         | 2026-12-04 | False    |
+| 165    | Piet klem in schoorsteen                                           | 670         | 2026-12-05 | False    |
 | 166    | Toezicht manifestatie pietendiscussie                              | 29430       | 2026-12-04 | False    |
 | 167    | Schoenen dief                                                      | 500         | 2026-12-04 | False    |
 | 168    | Verstikking in pepernoot                                           | 500         | 2026-12-04 | False    |
