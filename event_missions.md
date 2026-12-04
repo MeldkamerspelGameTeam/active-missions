@@ -409,8 +409,8 @@ Count: 10
 | 165    | Piet klem in schoorsteen                                           | 670         | 2026-12-04 | False    |
 | 166    | Toezicht manifestatie pietendiscussie                              | 29430       | 2026-12-01 | False    |
 | 167    | Schoenen dief                                                      | 500         | 2026-12-04 | False    |
-| 168    | Verstikking in pepernoot                                           | 500         | 2026-12-03 | False    |
-| 253    | Grote boek van Sinterklaas aangespoeld                             | 1570        | 2026-12-03 | False    |
+| 168    | Verstikking in pepernoot                                           | 500         | 2026-12-04 | False    |
+| 253    | Grote boek van Sinterklaas aangespoeld                             | 1570        | 2026-12-04 | False    |
 
 ## Start: 2026-12-01T10:00:00Z | End: 2026-12-26T23:59:59+01:00 | Count: 32
 

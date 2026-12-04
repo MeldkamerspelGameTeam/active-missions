@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1156
+Count: 1153
 
 # Active never-seen missions
 
-Count: 1051
+Count: 1048
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -244,7 +244,6 @@ Count: 1051
 | 993            | Straat afzetten voor politie                       | 840         | never     | False    |
 | 1016/ab        | Aanvaring veerpont                                 | 16430       | never     | False    |
 | 1017           | Redding overboord geslagen slachtoffers            | 1230        | never     | False    |
-| 1030/ae        | Brand bij papierrecyclaar                          | 41560       | never     | False    |
 | 1030/be        | Brand bij papierrecyclaar                          | 54637       | never     | False    |
 | 1030/de        | Brand bij papierrecyclaar                          | 42360       | never     | False    |
 | 1030/abc       | Brand bij papierrecyclaar                          | 65137       | never     | False    |
@@ -263,7 +262,6 @@ Count: 1051
 | 1034/ai        | Brand in nucleaire installatie                     | 70810       | never     | False    |
 | 1034/bi        | Brand in nucleaire installatie                     | 91200       | never     | False    |
 | 1034/di        | Brand in nucleaire installatie                     | 71410       | never     | False    |
-| 1034/ei        | Brand in nucleaire installatie                     | 71310       | never     | False    |
 | 1034/fi        | Brand in nucleaire installatie                     | 71210       | never     | False    |
 | 1034/gi        | Brand in nucleaire installatie                     | 71610       | never     | False    |
 | 1034/hi        | Brand in nucleaire installatie                     | 70860       | never     | False    |
@@ -291,7 +289,6 @@ Count: 1051
 | 1034/bci       | Brand in nucleaire installatie                     | 99200       | never     | False    |
 | 1034/bdg       | Brand in nucleaire installatie                     | 94200       | never     | False    |
 | 1034/bdi       | Brand in nucleaire installatie                     | 92950       | never     | False    |
-| 1034/bei       | Brand in nucleaire installatie                     | 92825       | never     | False    |
 | 1034/bfg       | Brand in nucleaire installatie                     | 93950       | never     | False    |
 | 1034/bfh       | Brand in nucleaire installatie                     | 93012       | never     | False    |
 | 1034/bfi       | Brand in nucleaire installatie                     | 92700       | never     | False    |
