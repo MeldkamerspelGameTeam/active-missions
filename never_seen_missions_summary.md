@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1159
+Count: 1156
 
 # Active never-seen missions
 
-Count: 1054
+Count: 1051
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -190,13 +190,11 @@ Count: 1054
 | 901/abdfg      | Trein ontspoord                                    | 40120       | never     | False    |
 | 901/abefg      | Trein ontspoord                                    | 39320       | never     | False    |
 | 901/acdeg      | Trein ontspoord                                    | 51837       | never     | False    |
-| 901/acdfg      | Trein ontspoord                                    | 52837       | never     | False    |
 | 901/adefg      | Trein ontspoord                                    | 40320       | never     | False    |
 | 901/bcdfg      | Trein ontspoord                                    | 52837       | never     | False    |
 | 901/cdefg      | Trein ontspoord                                    | 53087       | never     | False    |
 | 901/abcdfg     | Trein ontspoord                                    | 53837       | never     | False    |
 | 901/abcefg     | Trein ontspoord                                    | 52837       | never     | False    |
-| 929/af         | Brand in gasverdeelstation                         | 27910       | never     | False    |
 | 929/bf         | Brand in gasverdeelstation                         | 37575       | never     | False    |
 | 929/cf         | Brand in gasverdeelstation                         | 32310       | never     | False    |
 | 929/df         | Brand in gasverdeelstation                         | 27910       | never     | False    |
@@ -974,7 +972,6 @@ Count: 1054
 | 1229/aefg      | Dieseltrein met gevaarlijke stoffen ontspoord      | 49890       | never     | False    |
 | 1229/befg      | Dieseltrein met gevaarlijke stoffen ontspoord      | 65050       | never     | False    |
 | 1233/cd        | Brand in tram (Grip 1)                             | 23480       | never     | False    |
-| 1233/acd       | Brand in tram (Grip 1)                             | 33037       | never     | False    |
 | 1241/ab        | Brand in diervoerfabriek (Grip 1)                  | 16462       | never     | False    |
 | 1245/d         | Rietkapbrand (Grip 1)                              | 17070       | never     | False    |
 | 1245/ad        | Rietkapbrand (Grip 1)                              | 17870       | never     | False    |
