@@ -366,7 +366,7 @@ Count: 10
 | 862    | Ongeluk op mistige weg                                             | 1580        | 2026-12-04 | False    |
 | 863    | Ongeluk met overstekend hert                                       | 1750        | 2026-12-04 | False    |
 | 864    | Brandende hoop bladeren                                            | 670         | 2026-12-04 | False    |
-| 865    | Bladeren op spoor                                                  | 1080        | 2026-12-03 | False    |
+| 865    | Bladeren op spoor                                                  | 1080        | 2026-12-04 | False    |
 
 ## Start: 2026-10-16T09:00:00Z | End: 2026-11-01T23:59:59+01:00 | Count: 16
 
@@ -432,7 +432,7 @@ Count: 32
 | 178    | Donkere dagen offensief                                            | 670         | 2026-12-03 | False    |
 | 179    | Snijwond door gebroken kerstbal                                    | None        | 2026-12-03 | False    |
 | 371    | Verlaten slee langs waterkant                                      | 1510        | 2026-12-03 | False    |
-| 372    | Brandende kerststal                                                | 500         | 2026-12-03 | False    |
+| 372    | Brandende kerststal                                                | 500         | 2026-12-04 | False    |
 | 373    | Brandwonden door gourmetstel                                       | None        | 2026-12-04 | False    |
 | 374    | Geluidsoverlast door kerstmuziek                                   | 500         | 2026-12-03 | False    |
 | 375    | Persoon bekneld onder kerstpakketten                               | 1420        | 2026-12-04 | False    |
