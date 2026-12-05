@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1143
+Count: 1142
 
 # Active never-seen missions
 
-Count: 1038
+Count: 1037
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -32,7 +32,6 @@ Count: 1038
 | 485            | Vat met gevaarlijke stoffen omgevallen             | 6660        | never     | False    |
 | 497/a          | Personenauto te water                              | 5650        | never     | False    |
 | 514/b          | Aanvaring vrachtschip met watertaxi (Grip 3)       | 3840        | never     | False    |
-| 514/ab         | Aanvaring vrachtschip met watertaxi (Grip 3)       | 5550        | never     | False    |
 | 515/ab         | Aanvaring vrachtschip met waterbus (Grip 3)        | 7725        | never     | False    |
 | 516/b          | Aanvaring met rondvaartboot (Grip 3)               | 6490        | never     | False    |
 | 516/ab         | Aanvaring met rondvaartboot (Grip 3)               | 8862        | never     | False    |
