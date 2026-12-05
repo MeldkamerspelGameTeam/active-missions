@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1144
+Count: 1143
 
 # Active never-seen missions
 
-Count: 1039
+Count: 1038
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -736,7 +736,6 @@ Count: 1039
 | 1227/ade       | Brand in passagierstrein (Grip 1)                  | 29220       | never     | False    |
 | 1227/bce       | Brand in passagierstrein (Grip 1)                  | 32025       | never     | False    |
 | 1227/bde       | Brand in passagierstrein (Grip 1)                  | 39212       | never     | False    |
-| 1227/abce      | Brand in passagierstrein (Grip 1)                  | 33025       | never     | False    |
 | 1227/acde      | Brand in passagierstrein (Grip 1)                  | 30120       | never     | False    |
 | 1227/bcde      | Brand in passagierstrein (Grip 1)                  | 40337       | never     | False    |
 | 1228/b         | Trein ontspoord na botsing met goederentrein       | 26940       | never     | False    |
