@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 277
+Count: 279
 
 # Active old-seen missions
 
-Count: 195
+Count: 197
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -14,6 +14,7 @@ Count: 195
 | 145          | Natuurbrand                                   | 70194       | 2026-10-03 | False    |
 | 181/a        | Verkeersongeval met beknelling                | 2890        | 2026-08-14 | False    |
 | 181/ab       | Verkeersongeval met beknelling                | 3290        | 2026-10-05 | False    |
+| 207          | Personenauto te water                         | 3680        | 2026-11-04 | False    |
 | 234          | Vliegtuig neergestort                         | 15120       | 2026-10-13 | False    |
 | 252/a        | Vrachtwagen te water                          | 4630        | 2026-07-28 | False    |
 | 252/ab       | Vrachtwagen te water                          | 4930        | 2026-09-01 | False    |
@@ -23,6 +24,7 @@ Count: 195
 | 518          | Aanvaring vrachtschip met veerboot (Grip 4)   | 9200        | 2026-10-26 | False    |
 | 518/a        | Aanvaring vrachtschip met veerboot (Grip 4)   | 12250       | 2026-10-22 | False    |
 | 591          | Uitslaande brand in veestal                   | 10775       | 2026-09-24 | False    |
+| 763/a        | Toezicht bij manifestatie                     | 5515        | 2026-11-04 | False    |
 | 787/abc      | Persoon bekneld in gierput                    | 7110        | 2026-11-01 | False    |
 | 885/ad       | Brand in vuurwerkopslag                       | 50120       | 2026-10-31 | False    |
 | 885/ae       | Brand in vuurwerkopslag                       | 50270       | 2026-10-06 | False    |
@@ -106,7 +108,6 @@ Count: 195
 | 1034/abf     | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
 | 1034/acg     | Brand in nucleaire installatie                | 78210       | 2026-10-06 | False    |
 | 1034/ade     | Brand in nucleaire installatie                | 72910       | 2026-07-11 | False    |
-| 1034/aef     | Brand in nucleaire installatie                | 72710       | 2026-10-15 | False    |
 | 1034/afh     | Brand in nucleaire installatie                | 72260       | 2026-08-13 | False    |
 | 1034/agh     | Brand in nucleaire installatie                | 72660       | 2026-10-05 | False    |
 | 1034/bce     | Brand in nucleaire installatie                | 100075      | 2026-10-05 | False    |
@@ -138,6 +139,7 @@ Count: 195
 | 1203/b       | Brand in ziekenhuis (Grip 2)                  | 20850       | 2026-08-27 | False    |
 | 1203/ab      | Brand in ziekenhuis (Grip 2)                  | 28562       | 2026-10-03 | False    |
 | 1203/bc      | Brand in ziekenhuis (Grip 2)                  | 21650       | 2026-10-05 | False    |
+| 1206/bc      | Brand in station (Grip 1)                     | 29200       | 2026-11-04 | False    |
 | 1207/b       | Brand in station (Grip 2)                     | 42760       | 2026-07-12 | False    |
 | 1228/ac      | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-08-06 | False    |
 | 1228/bc      | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-09-18 | False    |
