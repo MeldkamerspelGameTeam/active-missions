@@ -357,14 +357,14 @@ Count: 10
 
 | ID     | Name                                                               | Avg Credits | Last Seen  | Inactive |
 | ------ | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
-| 856    | Persoon uitgegleden over natte bladeren                            | None        | 2026-12-04 | True     |
+| 856    | Persoon uitgegleden over natte bladeren                            | None        | 2026-12-05 | True     |
 | 857    | Verkeersongeval door gevallen bladeren                             | 2600        | 2026-12-04 | True     |
-| 858    | Persoon gevallen in een hoop bladeren                              | None        | 2026-12-04 | True     |
+| 858    | Persoon gevallen in een hoop bladeren                              | None        | 2026-12-05 | True     |
 | 859    | Op hol geslagen bladblazer                                         | 500         | 2026-12-04 | True     |
 | 860    | Afvoerput verstopt met bladeren                                    | 500         | 2026-12-04 | True     |
-| 861    | Onderkoeling na zwemmen in koud water                              | None        | 2026-12-04 | True     |
+| 861    | Onderkoeling na zwemmen in koud water                              | None        | 2026-12-05 | True     |
 | 862    | Ongeluk op mistige weg                                             | 1580        | 2026-12-04 | True     |
-| 863    | Ongeluk met overstekend hert                                       | 1750        | 2026-12-04 | True     |
+| 863    | Ongeluk met overstekend hert                                       | 1750        | 2026-12-05 | True     |
 | 864    | Brandende hoop bladeren                                            | 670         | 2026-12-05 | True     |
 | 865    | Bladeren op spoor                                                  | 1080        | 2026-12-04 | True     |
 
@@ -426,7 +426,7 @@ Count: 32
 | 172    | Gevallen kerstman                                                  | None        | 2026-12-05 | False    |
 | 173    | Ruzie op de kerstmarkt                                             | 670         | 2026-12-04 | False    |
 | 174    | Diefstal op de kerstmarkt                                          | 670         | 2026-12-04 | False    |
-| 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-04 | False    |
+| 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-05 | False    |
 | 176    | Gevallen schaatser                                                 | None        | 2026-12-05 | False    |
 | 177    | Gevallen persoon door gladheid                                     | None        | 2026-12-05 | False    |
 | 178    | Donkere dagen offensief                                            | 670         | 2026-12-04 | False    |
@@ -450,5 +450,5 @@ Count: 32
 | 1073   | Kerstdecoratie op de weg                                           | 500         | 2026-12-04 | False    |
 | 1105   | Gevecht om de lelijkste kersttrui                                  | 1800        | 2026-12-04 | False    |
 | 1183   | Peperkoekhuis in brand                                             | 3050        | 2026-12-05 | False    |
-| 1184   | Voetganger aangereden door rendier                                 | 1250        | 2026-12-04 | False    |
+| 1184   | Voetganger aangereden door rendier                                 | 1250        | 2026-12-05 | False    |
 | 1185   | Protesterende elven                                                | 5640        | 2026-12-05 | False    |
