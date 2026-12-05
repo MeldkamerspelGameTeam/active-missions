@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1148
+Count: 1144
 
 # Active never-seen missions
 
-Count: 1043
+Count: 1039
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -192,7 +192,6 @@ Count: 1043
 | 901/acdeg      | Trein ontspoord                                    | 51837       | never     | False    |
 | 901/adefg      | Trein ontspoord                                    | 40320       | never     | False    |
 | 901/bcdfg      | Trein ontspoord                                    | 52837       | never     | False    |
-| 901/cdefg      | Trein ontspoord                                    | 53087       | never     | False    |
 | 901/abcdfg     | Trein ontspoord                                    | 53837       | never     | False    |
 | 901/abcefg     | Trein ontspoord                                    | 52837       | never     | False    |
 | 929/cf         | Brand in gasverdeelstation                         | 32310       | never     | False    |
@@ -260,7 +259,6 @@ Count: 1043
 | 1034/ai        | Brand in nucleaire installatie                     | 70810       | never     | False    |
 | 1034/bi        | Brand in nucleaire installatie                     | 91200       | never     | False    |
 | 1034/di        | Brand in nucleaire installatie                     | 71410       | never     | False    |
-| 1034/fi        | Brand in nucleaire installatie                     | 71210       | never     | False    |
 | 1034/gi        | Brand in nucleaire installatie                     | 71610       | never     | False    |
 | 1034/hi        | Brand in nucleaire installatie                     | 70860       | never     | False    |
 | 1034/abc       | Brand in nucleaire installatie                     | 99450       | never     | False    |
@@ -301,7 +299,6 @@ Count: 1043
 | 1034/ceh       | Brand in nucleaire installatie                     | 77960       | never     | False    |
 | 1034/cei       | Brand in nucleaire installatie                     | 77710       | never     | False    |
 | 1034/cfg       | Brand in nucleaire installatie                     | 78610       | never     | False    |
-| 1034/cfh       | Brand in nucleaire installatie                     | 77860       | never     | False    |
 | 1034/cfi       | Brand in nucleaire installatie                     | 77610       | never     | False    |
 | 1034/cgh       | Brand in nucleaire installatie                     | 78260       | never     | False    |
 | 1034/cgi       | Brand in nucleaire installatie                     | 78010       | never     | False    |
@@ -698,7 +695,6 @@ Count: 1043
 | 1104/ac        | Aanrijding trein & betonmixer                      | 16180       | never     | False    |
 | 1104/be        | Aanrijding trein & betonmixer                      | 30037       | never     | False    |
 | 1104/ace       | Aanrijding trein & betonmixer                      | 22880       | never     | False    |
-| 1104/acde      | Aanrijding trein & betonmixer                      | 23480       | never     | False    |
 | 1180/b         | Brand in snackbar (Grip 1)                         | 13800       | never     | False    |
 | 1180/ab        | Brand in snackbar (Grip 1)                         | 14600       | never     | False    |
 | 1202/ad        | Brand in ziekenhuis (Grip 1)                       | 18975       | never     | False    |
