@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1140
+Count: 1139
 
 # Active never-seen missions
 
-Count: 1035
+Count: 1034
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -241,7 +241,6 @@ Count: 1035
 | 993            | Straat afzetten voor politie                       | 840         | never     | False    |
 | 1016/ab        | Aanvaring veerpont                                 | 16430       | never     | False    |
 | 1017           | Redding overboord geslagen slachtoffers            | 1230        | never     | False    |
-| 1030/de        | Brand bij papierrecyclaar                          | 42360       | never     | False    |
 | 1030/abc       | Brand bij papierrecyclaar                          | 65137       | never     | False    |
 | 1030/abe       | Brand bij papierrecyclaar                          | 55637       | never     | False    |
 | 1030/ace       | Brand bij papierrecyclaar                          | 49760       | never     | False    |
