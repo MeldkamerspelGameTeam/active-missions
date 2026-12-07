@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 274
+Count: 273
 
 # Active old-seen missions
 
-Count: 192
+Count: 191
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -22,7 +22,6 @@ Count: 192
 | 435          | Lekkende tankwagen                            | 6660        | 2026-10-03 | False    |
 | 509          | Brand in fabriekshal                          | 9930        | 2026-07-28 | False    |
 | 518          | Aanvaring vrachtschip met veerboot (Grip 4)   | 9200        | 2026-10-26 | False    |
-| 591          | Uitslaande brand in veestal                   | 10775       | 2026-09-24 | False    |
 | 763/a        | Toezicht bij manifestatie                     | 5515        | 2026-11-04 | False    |
 | 787/abc      | Persoon bekneld in gierput                    | 7110        | 2026-11-01 | False    |
 | 885/ad       | Brand in vuurwerkopslag                       | 50120       | 2026-10-31 | False    |
