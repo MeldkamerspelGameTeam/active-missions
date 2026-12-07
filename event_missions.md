@@ -402,14 +402,14 @@ Count: 10
 | ID     | Name                                                               | Avg Credits | Last Seen  | Inactive |
 | ------ | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
 | 160    | Brandende cadeautjes                                               | 500         | 2026-12-07 | True     |
-| 161    | Sinterklaas van dak gegleden                                       | None        | 2026-12-06 | True     |
-| 162    | Pepernoot op hoofd                                                 | None        | 2026-12-06 | True     |
+| 161    | Sinterklaas van dak gegleden                                       | None        | 2026-12-07 | True     |
+| 162    | Pepernoot op hoofd                                                 | None        | 2026-12-07 | True     |
 | 163    | Piet bestolen                                                      | 500         | 2026-12-07 | True     |
 | 164    | Kind geschrokken                                                   | None        | 2026-12-07 | True     |
-| 165    | Piet klem in schoorsteen                                           | 670         | 2026-12-06 | True     |
+| 165    | Piet klem in schoorsteen                                           | 670         | 2026-12-07 | True     |
 | 166    | Toezicht manifestatie pietendiscussie                              | 29430       | 2026-12-04 | True     |
-| 167    | Schoenen dief                                                      | 500         | 2026-12-06 | True     |
-| 168    | Verstikking in pepernoot                                           | 500         | 2026-12-06 | True     |
+| 167    | Schoenen dief                                                      | 500         | 2026-12-07 | True     |
+| 168    | Verstikking in pepernoot                                           | 500         | 2026-12-07 | True     |
 | 253    | Grote boek van Sinterklaas aangespoeld                             | 1570        | 2026-12-06 | True     |
 
 ## Start: 2026-12-01T10:00:00Z | End: 2026-12-26T23:59:59+01:00 | Count: 32

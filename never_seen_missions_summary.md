@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1135
+Count: 1134
 
 # Active never-seen missions
 
-Count: 1030
+Count: 1029
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -691,7 +691,6 @@ Count: 1030
 | 1104/be        | Aanrijding trein & betonmixer                      | 30037       | never     | False    |
 | 1104/ace       | Aanrijding trein & betonmixer                      | 22880       | never     | False    |
 | 1180/b         | Brand in snackbar (Grip 1)                         | 13800       | never     | False    |
-| 1180/ab        | Brand in snackbar (Grip 1)                         | 14600       | never     | False    |
 | 1202/ad        | Brand in ziekenhuis (Grip 1)                       | 18975       | never     | False    |
 | 1202/bd        | Brand in ziekenhuis (Grip 1)                       | 13980       | never     | False    |
 | 1202/cd        | Brand in ziekenhuis (Grip 1)                       | 13980       | never     | False    |
