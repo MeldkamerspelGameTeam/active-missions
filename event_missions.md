@@ -450,5 +450,5 @@ Count: 32
 | 1073   | Kerstdecoratie op de weg                                           | 500         | 2026-12-07 | False    |
 | 1105   | Gevecht om de lelijkste kersttrui                                  | 1800        | 2026-12-07 | False    |
 | 1183   | Peperkoekhuis in brand                                             | 3050        | 2026-12-07 | False    |
-| 1184   | Voetganger aangereden door rendier                                 | 1250        | 2026-12-07 | False    |
+| 1184   | Voetganger aangereden door rendier                                 | 1250        | 2026-12-08 | False    |
 | 1185   | Protesterende elven                                                | 5640        | 2026-12-07 | False    |
