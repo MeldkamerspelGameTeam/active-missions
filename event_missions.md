@@ -420,7 +420,7 @@ Count: 32
 
 | ID     | Name                                                               | Avg Credits | Last Seen  | Inactive |
 | ------ | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
-| 169    | Brandende kerstboom                                                | 500         | 2026-12-06 | False    |
+| 169    | Brandende kerstboom                                                | 500         | 2026-12-07 | False    |
 | 170    | Brandende kerstboom                                                | 500         | 2026-12-07 | False    |
 | 171    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-07 | False    |
 | 172    | Gevallen kerstman                                                  | None        | 2026-12-06 | False    |
@@ -436,15 +436,15 @@ Count: 32
 | 373    | Brandwonden door gourmetstel                                       | None        | 2026-12-06 | False    |
 | 374    | Geluidsoverlast door kerstmuziek                                   | 500         | 2026-12-07 | False    |
 | 375    | Persoon bekneld onder kerstpakketten                               | 1420        | 2026-12-07 | False    |
-| 542    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-06 | False    |
+| 542    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-07 | False    |
 | 543    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-07 | False    |
 | 544    | Gevallen persoon door gladheid                                     | None        | 2026-12-06 | False    |
 | 545    | Gevallen persoon door gladheid                                     | None        | 2026-12-06 | False    |
-| 546    | Donkere dagen offensief                                            | 670         | 2026-12-06 | False    |
-| 547    | Donkere dagen offensief                                            | 670         | 2026-12-06 | False    |
-| 997    | Kerstdecoratie in brand                                            | 670         | 2026-12-06 | False    |
+| 546    | Donkere dagen offensief                                            | 670         | 2026-12-07 | False    |
+| 547    | Donkere dagen offensief                                            | 670         | 2026-12-07 | False    |
+| 997    | Kerstdecoratie in brand                                            | 670         | 2026-12-07 | False    |
 | 998    | De slee van de kerstman blokkeert de weg                           | 670         | 2026-12-06 | False    |
-| 999    | Kerstboom gestolen                                                 | 840         | 2026-12-06 | False    |
+| 999    | Kerstboom gestolen                                                 | 840         | 2026-12-07 | False    |
 | 1000   | Kerstcadeau's gestolen in winkelcentrum                            | 670         | 2026-12-07 | False    |
 | 1072   | Kerstman vast in schoorsteen                                       | 1250        | 2026-12-06 | False    |
 | 1073   | Kerstdecoratie op de weg                                           | 500         | 2026-12-07 | False    |

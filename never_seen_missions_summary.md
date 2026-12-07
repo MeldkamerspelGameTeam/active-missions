@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1136
+Count: 1135
 
 # Active never-seen missions
 
-Count: 1031
+Count: 1030
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -257,7 +257,6 @@ Count: 1031
 | 1034/bi        | Brand in nucleaire installatie                     | 91200       | never     | False    |
 | 1034/di        | Brand in nucleaire installatie                     | 71410       | never     | False    |
 | 1034/gi        | Brand in nucleaire installatie                     | 71610       | never     | False    |
-| 1034/hi        | Brand in nucleaire installatie                     | 70860       | never     | False    |
 | 1034/abc       | Brand in nucleaire installatie                     | 99450       | never     | False    |
 | 1034/abd       | Brand in nucleaire installatie                     | 93200       | never     | False    |
 | 1034/abe       | Brand in nucleaire installatie                     | 93075       | never     | False    |
