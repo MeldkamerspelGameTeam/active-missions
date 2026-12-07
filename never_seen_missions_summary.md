@@ -1,16 +1,15 @@
 # Never seen missions
 
-Count: 1133
+Count: 1131
 
 # Active never-seen missions
 
-Count: 1028
+Count: 1026
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
 | 27             | Persoon aangereden                                 | 700         | never     | False    |
 | 41             | Brand in kantoorpand                               | 22380       | never     | False    |
-| 43             | Kettingbotsing                                     | 12030       | never     | False    |
 | 125            | Vermist persoon                                    | 3500        | never     | False    |
 | 183/ab         | Paard in sloot                                     | 2100        | never     | False    |
 | 203            | Verkeersongeval met gevaarlijke stoffen (Klein)    | 2240        | never     | False    |
@@ -987,7 +986,6 @@ Count: 1028
 | 1256/cd        | Brand in rietenkap na werkzaamheden (Grip 2)       | 22220       | never     | False    |
 | 1256/acd       | Brand in rietenkap na werkzaamheden (Grip 2)       | 23020       | never     | False    |
 | 1256/bcd       | Brand in rietenkap na werkzaamheden (Grip 2)       | 31462       | never     | False    |
-| 1256/abcd      | Brand in rietenkap na werkzaamheden (Grip 2)       | 32462       | never     | False    |
 | 1262/a         | Dijk dreigt door te breken                         | 15550       | never     | False    |
 | 1263           | Dijkdoorbraak                                      | 44910       | never     | False    |
 | 1263/a         | Dijkdoorbraak                                      | 46510       | never     | False    |
