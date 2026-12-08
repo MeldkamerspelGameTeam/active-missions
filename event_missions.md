@@ -435,7 +435,7 @@ Count: 32
 | 372    | Brandende kerststal                                                | 500         | 2026-12-07 | False    |
 | 373    | Brandwonden door gourmetstel                                       | None        | 2026-12-07 | False    |
 | 374    | Geluidsoverlast door kerstmuziek                                   | 500         | 2026-12-07 | False    |
-| 375    | Persoon bekneld onder kerstpakketten                               | 1420        | 2026-12-07 | False    |
+| 375    | Persoon bekneld onder kerstpakketten                               | 1420        | 2026-12-08 | False    |
 | 542    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-07 | False    |
 | 543    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-07 | False    |
 | 544    | Gevallen persoon door gladheid                                     | None        | 2026-12-07 | False    |

@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 271
+Count: 273
 
 # Active old-seen missions
 
-Count: 189
+Count: 191
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -32,6 +32,7 @@ Count: 189
 | 885/cf       | Brand in vuurwerkopslag                       | 55070       | 2026-10-31 | False    |
 | 885/de       | Brand in vuurwerkopslag                       | 50120       | 2026-10-30 | False    |
 | 885/df       | Brand in vuurwerkopslag                       | 50520       | 2026-11-02 | False    |
+| 885/abc      | Brand in vuurwerkopslag                       | 72025       | 2026-11-07 | False    |
 | 885/abf      | Brand in vuurwerkopslag                       | 67025       | 2026-07-30 | False    |
 | 885/ade      | Brand in vuurwerkopslag                       | 50920       | 2026-09-05 | False    |
 | 885/adf      | Brand in vuurwerkopslag                       | 51320       | 2026-09-06 | False    |
@@ -92,6 +93,7 @@ Count: 189
 | 980          | Uit de hand gelopen manifestatie              | 45080       | 2026-09-17 | False    |
 | 1030/ad      | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
 | 1030/bc      | Brand bij papierrecyclaar                     | 64137       | 2026-10-31 | False    |
+| 1030/abd     | Brand bij papierrecyclaar                     | 56887       | 2026-11-07 | False    |
 | 1034/ad      | Brand in nucleaire installatie                | 71610       | 2026-10-10 | False    |
 | 1034/ag      | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
 | 1034/bd      | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
