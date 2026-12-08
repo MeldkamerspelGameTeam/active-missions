@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 270
+Count: 269
 
 # Active old-seen missions
 
-Count: 188
+Count: 187
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -42,7 +42,6 @@ Count: 188
 | 885/cdef     | Brand in vuurwerkopslag                       | 56520       | 2026-07-16 | False    |
 | 897-0/a      | Rellen na stadsderby                          | 17355       | 2026-08-27 | False    |
 | 901/b        | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
-| 901/c        | Trein ontspoord                               | 33837       | 2026-10-24 | False    |
 | 901/d        | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
 | 901/ab       | Trein ontspoord                               | 25720       | 2026-08-14 | False    |
 | 901/ad       | Trein ontspoord                               | 26720       | 2026-10-27 | False    |
