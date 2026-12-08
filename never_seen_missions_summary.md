@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1126
+Count: 1122
 
 # Active never-seen missions
 
-Count: 1021
+Count: 1017
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -253,7 +253,6 @@ Count: 1021
 | 1030/abcde     | Brand bij papierrecyclaar                          | 67887       | never     | False    |
 | 1034/ai        | Brand in nucleaire installatie                     | 70810       | never     | False    |
 | 1034/bi        | Brand in nucleaire installatie                     | 91200       | never     | False    |
-| 1034/di        | Brand in nucleaire installatie                     | 71410       | never     | False    |
 | 1034/gi        | Brand in nucleaire installatie                     | 71610       | never     | False    |
 | 1034/abc       | Brand in nucleaire installatie                     | 99450       | never     | False    |
 | 1034/abd       | Brand in nucleaire installatie                     | 93200       | never     | False    |
@@ -705,7 +704,6 @@ Count: 1021
 | 1206/bd        | Brand in station (Grip 1)                          | 29000       | never     | False    |
 | 1206/cd        | Brand in station (Grip 1)                          | 29000       | never     | False    |
 | 1206/abd       | Brand in station (Grip 1)                          | 38750       | never     | False    |
-| 1206/acd       | Brand in station (Grip 1)                          | 38750       | never     | False    |
 | 1206/bcd       | Brand in station (Grip 1)                          | 29800       | never     | False    |
 | 1206/abcd      | Brand in station (Grip 1)                          | 39750       | never     | False    |
 | 1207/d         | Brand in station (Grip 2)                          | 42560       | never     | False    |
@@ -825,7 +823,6 @@ Count: 1021
 | 1228/adef      | Trein ontspoord na botsing met goederentrein       | 32740       | never     | False    |
 | 1228/adeg      | Trein ontspoord na botsing met goederentrein       | 32340       | never     | False    |
 | 1228/adeh      | Trein ontspoord na botsing met goederentrein       | 42190       | never     | False    |
-| 1228/adfg      | Trein ontspoord na botsing met goederentrein       | 32340       | never     | False    |
 | 1228/adfh      | Trein ontspoord na botsing met goederentrein       | 42190       | never     | False    |
 | 1228/adgh      | Trein ontspoord na botsing met goederentrein       | 41790       | never     | False    |
 | 1228/aefg      | Trein ontspoord na botsing met goederentrein       | 32540       | never     | False    |
@@ -1027,7 +1024,6 @@ Count: 1021
 | 1263/bcde      | Dijkdoorbraak                                      | 67675       | never     | False    |
 | 1263/bcef      | Dijkdoorbraak                                      | 68075       | never     | False    |
 | 1263/cdef      | Dijkdoorbraak                                      | 68425       | never     | False    |
-| 1263/abdef     | Dijkdoorbraak                                      | 55190       | never     | False    |
 | 1263/bcdef     | Dijkdoorbraak                                      | 69425       | never     | False    |
 
 # Inactive never-seen missions
