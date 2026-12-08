@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1127
+Count: 1126
 
 # Active never-seen missions
 
-Count: 1022
+Count: 1021
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -40,7 +40,6 @@ Count: 1022
 | 841-0/a        | Aanrijding met zwaar letsel                        | 7140        | never     | False    |
 | 841-0/b        | Aanrijding met zwaar letsel                        | 7540        | never     | False    |
 | 841-0/ab       | Aanrijding met zwaar letsel                        | 7940        | never     | False    |
-| 885/ag         | Brand in vuurwerkopslag                            | 50070       | never     | False    |
 | 885/bg         | Brand in vuurwerkopslag                            | 65275       | never     | False    |
 | 885/cg         | Brand in vuurwerkopslag                            | 54470       | never     | False    |
 | 885/dg         | Brand in vuurwerkopslag                            | 49920       | never     | False    |
