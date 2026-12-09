@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1122
+Count: 1121
 
 # Active never-seen missions
 
-Count: 1017
+Count: 1016
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -44,7 +44,6 @@ Count: 1017
 | 885/cg         | Brand in vuurwerkopslag                            | 54470       | never     | False    |
 | 885/dg         | Brand in vuurwerkopslag                            | 49920       | never     | False    |
 | 885/ef         | Brand in vuurwerkopslag                            | 50670       | never     | False    |
-| 885/eg         | Brand in vuurwerkopslag                            | 50070       | never     | False    |
 | 885/abd        | Brand in vuurwerkopslag                            | 66337       | never     | False    |
 | 885/abe        | Brand in vuurwerkopslag                            | 66525       | never     | False    |
 | 885/abg        | Brand in vuurwerkopslag                            | 66275       | never     | False    |
