@@ -2544,7 +2544,7 @@
   "1206/acd": "newly_active",
   "1206/ad": "newly_discovered",
   "1206/b": "newly_discovered",
-  "1206/bc": "old_seen",
+  "1206/bc": "back_active",
   "1206/bcd": "newly_discovered",
   "1206/bd": "newly_discovered",
   "1206/c": "newly_active",
