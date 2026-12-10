@@ -3110,7 +3110,7 @@
   "1251/bd": "newly_active",
   "1251/c": "old_seen",
   "1251/cd": "newly_discovered",
-  "1251/d": "newly_discovered",
+  "1251/d": "newly_active",
   "1252": "newly_active",
   "1252/a": "newly_active",
   "1253": "newly_active",
