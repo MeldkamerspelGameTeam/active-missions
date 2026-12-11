@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1116
+Count: 1115
 
 # Active never-seen missions
 
-Count: 1011
+Count: 1010
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -717,7 +717,6 @@ Count: 1011
 | 1227/be        | Brand in passagierstrein (Grip 1)                  | 30900       | never     | False    |
 | 1227/ce        | Brand in passagierstrein (Grip 1)                  | 22670       | never     | False    |
 | 1227/de        | Brand in passagierstrein (Grip 1)                  | 28420       | never     | False    |
-| 1227/abe       | Brand in passagierstrein (Grip 1)                  | 31900       | never     | False    |
 | 1227/ace       | Brand in passagierstrein (Grip 1)                  | 23470       | never     | False    |
 | 1227/ade       | Brand in passagierstrein (Grip 1)                  | 29220       | never     | False    |
 | 1227/bce       | Brand in passagierstrein (Grip 1)                  | 32025       | never     | False    |

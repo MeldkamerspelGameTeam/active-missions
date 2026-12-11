@@ -420,7 +420,7 @@ Count: 32
 
 | ID     | Name                                                               | Avg Credits | Last Seen  | Inactive |
 | ------ | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
-| 169    | Brandende kerstboom                                                | 500         | 2026-12-10 | False    |
+| 169    | Brandende kerstboom                                                | 500         | 2026-12-11 | False    |
 | 170    | Brandende kerstboom                                                | 500         | 2026-12-10 | False    |
 | 171    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-11 | False    |
 | 172    | Gevallen kerstman                                                  | None        | 2026-12-10 | False    |
