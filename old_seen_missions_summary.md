@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 275
+Count: 278
 
 # Active old-seen missions
 
-Count: 193
+Count: 196
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -27,6 +27,7 @@ Count: 193
 | 592          | Brand op bedrijventerrein                     | 12540       | 2026-11-09 | False    |
 | 763/a        | Toezicht bij manifestatie                     | 5515        | 2026-11-04 | False    |
 | 787/abc      | Persoon bekneld in gierput                    | 7110        | 2026-11-01 | False    |
+| 796-1        | Zoekactie vermist persoon                     | 5740        | 2026-11-10 | False    |
 | 869/b        | Aanrijding hulpverleningsvoertuig             | 2900        | 2026-11-08 | False    |
 | 885/ad       | Brand in vuurwerkopslag                       | 50120       | 2026-10-31 | False    |
 | 885/ae       | Brand in vuurwerkopslag                       | 50270       | 2026-10-06 | False    |
@@ -96,6 +97,7 @@ Count: 193
 | 980          | Uit de hand gelopen manifestatie              | 45080       | 2026-09-17 | False    |
 | 1030/ad      | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
 | 1030/bc      | Brand bij papierrecyclaar                     | 64137       | 2026-10-31 | False    |
+| 1030/cd      | Brand bij papierrecyclaar                     | 49960       | 2026-11-10 | False    |
 | 1030/abd     | Brand bij papierrecyclaar                     | 56887       | 2026-11-07 | False    |
 | 1034/ad      | Brand in nucleaire installatie                | 71610       | 2026-10-10 | False    |
 | 1034/ag      | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
@@ -136,6 +138,7 @@ Count: 193
 | 1203/ab      | Brand in ziekenhuis (Grip 2)                  | 28562       | 2026-10-03 | False    |
 | 1203/bc      | Brand in ziekenhuis (Grip 2)                  | 21650       | 2026-10-05 | False    |
 | 1207/b       | Brand in station (Grip 2)                     | 42760       | 2026-07-12 | False    |
+| 1227/ad      | Brand in passagierstrein (Grip 1)             | 28620       | 2026-11-10 | False    |
 | 1228/ac      | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-08-06 | False    |
 | 1228/bf      | Trein ontspoord na botsing met goederentrein  | 28940       | 2026-08-26 | False    |
 | 1228/df      | Trein ontspoord na botsing met goederentrein  | 29940       | 2026-10-23 | False    |
@@ -159,7 +162,6 @@ Count: 193
 | 1228/abcdfh  | Trein ontspoord na botsing met goederentrein  | 57425       | 2026-10-30 | False    |
 | 1228/bcdefg  | Trein ontspoord na botsing met goederentrein  | 46612       | 2026-08-04 | False    |
 | 1228/bcdefh  | Trein ontspoord na botsing met goederentrein  | 58925       | 2026-09-12 | False    |
-| 1228/bcdfgh  | Trein ontspoord na botsing met goederentrein  | 58425       | 2026-10-10 | False    |
 | 1228/abcdefh | Trein ontspoord na botsing met goederentrein  | 59925       | 2026-10-31 | False    |
 | 1228/bcdefgh | Trein ontspoord na botsing met goederentrein  | 60925       | 2026-09-19 | False    |
 | 1229/e       | Dieseltrein met gevaarlijke stoffen ontspoord | 32790       | 2026-08-15 | False    |
@@ -191,6 +193,7 @@ Count: 193
 | 1229/def     | Dieseltrein met gevaarlijke stoffen ontspoord | 40190       | 2026-08-01 | False    |
 | 1229/dfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 48990       | 2026-10-07 | False    |
 | 1229/efg     | Dieseltrein met gevaarlijke stoffen ontspoord | 49090       | 2026-10-25 | False    |
+| 1229/abdg    | Dieseltrein met gevaarlijke stoffen ontspoord | 58800       | 2026-11-10 | False    |
 | 1229/abef    | Dieseltrein met gevaarlijke stoffen ontspoord | 52800       | 2026-08-09 | False    |
 | 1229/acdg    | Dieseltrein met gevaarlijke stoffen ontspoord | 46090       | 2026-08-27 | False    |
 | 1229/aceg    | Dieseltrein met gevaarlijke stoffen ontspoord | 46190       | 2026-11-01 | False    |
