@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 277
+Count: 276
 
 # Active old-seen missions
 
-Count: 195
+Count: 194
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -13,7 +13,6 @@ Count: 195
 | 106/a        | Schaap in sloot                               | 900         | 2026-10-24 | False    |
 | 145          | Natuurbrand                                   | 70194       | 2026-10-03 | False    |
 | 181/a        | Verkeersongeval met beknelling                | 2890        | 2026-08-14 | False    |
-| 181/ab       | Verkeersongeval met beknelling                | 3290        | 2026-10-05 | False    |
 | 183/a        | Paard in sloot                                | 1700        | 2026-11-09 | False    |
 | 207          | Personenauto te water                         | 3680        | 2026-11-04 | False    |
 | 234          | Vliegtuig neergestort                         | 15120       | 2026-10-13 | False    |
