@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 278
+Count: 276
 
 # Active old-seen missions
 
-Count: 196
+Count: 194
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -101,7 +101,6 @@ Count: 196
 | 1034/bd      | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
 | 1034/bf      | Brand in nucleaire installatie                | 91950       | 2026-09-13 | False    |
 | 1034/cd      | Brand in nucleaire installatie                | 77210       | 2026-11-11 | False    |
-| 1034/de      | Brand in nucleaire installatie                | 72110       | 2026-10-28 | False    |
 | 1034/dg      | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
 | 1034/abf     | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
 | 1034/acg     | Brand in nucleaire installatie                | 78210       | 2026-10-06 | False    |
@@ -200,7 +199,6 @@ Count: 196
 | 1229/bcdf    | Dieseltrein met gevaarlijke stoffen ontspoord | 54175       | 2026-11-11 | False    |
 | 1229/bdfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 64925       | 2026-11-06 | False    |
 | 1229/cefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
-| 1229/cdefg   | Dieseltrein met gevaarlijke stoffen ontspoord | 52790       | 2026-10-26 | False    |
 | 1246/c       | Rietkapbrand (Grip 2)                         | 20510       | 2026-11-05 | False    |
 | 1251/c       | Blikseminslag rietenkap (Grip 2)              | 21560       | 2026-11-09 | False    |
 | 1259/ab      | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
