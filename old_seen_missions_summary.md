@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 276
+Count: 275
 
 # Active old-seen missions
 
-Count: 194
+Count: 193
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -142,7 +142,6 @@ Count: 194
 | 1228/cg      | Trein ontspoord na botsing met goederentrein  | 38362       | 2026-11-11 | False    |
 | 1228/df      | Trein ontspoord na botsing met goederentrein  | 29940       | 2026-10-23 | False    |
 | 1228/dg      | Trein ontspoord na botsing met goederentrein  | 29540       | 2026-09-27 | False    |
-| 1228/acd     | Trein ontspoord na botsing met goederentrein  | 39612       | 2026-10-16 | False    |
 | 1228/bdf     | Trein ontspoord na botsing met goederentrein  | 30740       | 2026-09-25 | False    |
 | 1228/bdg     | Trein ontspoord na botsing met goederentrein  | 30340       | 2026-08-06 | False    |
 | 1228/cdf     | Trein ontspoord na botsing met goederentrein  | 41112       | 2026-07-30 | False    |
