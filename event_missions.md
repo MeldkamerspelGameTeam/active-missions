@@ -421,7 +421,7 @@ Count: 32
 | ID     | Name                                                               | Avg Credits | Last Seen  | Inactive |
 | ------ | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
 | 169    | Brandende kerstboom                                                | 500         | 2026-12-12 | False    |
-| 170    | Brandende kerstboom                                                | 500         | 2026-12-12 | False    |
+| 170    | Brandende kerstboom                                                | 500         | 2026-12-13 | False    |
 | 171    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-12 | False    |
 | 172    | Gevallen kerstman                                                  | None        | 2026-12-12 | False    |
 | 173    | Ruzie op de kerstmarkt                                             | 670         | 2026-12-12 | False    |
@@ -444,9 +444,9 @@ Count: 32
 | 547    | Donkere dagen offensief                                            | 670         | 2026-12-12 | False    |
 | 997    | Kerstdecoratie in brand                                            | 670         | 2026-12-12 | False    |
 | 998    | De slee van de kerstman blokkeert de weg                           | 670         | 2026-12-12 | False    |
-| 999    | Kerstboom gestolen                                                 | 840         | 2026-12-12 | False    |
+| 999    | Kerstboom gestolen                                                 | 840         | 2026-12-13 | False    |
 | 1000   | Kerstcadeau's gestolen in winkelcentrum                            | 670         | 2026-12-12 | False    |
-| 1072   | Kerstman vast in schoorsteen                                       | 1250        | 2026-12-12 | False    |
+| 1072   | Kerstman vast in schoorsteen                                       | 1250        | 2026-12-13 | False    |
 | 1073   | Kerstdecoratie op de weg                                           | 500         | 2026-12-13 | False    |
 | 1105   | Gevecht om de lelijkste kersttrui                                  | 1800        | 2026-12-12 | False    |
 | 1183   | Peperkoekhuis in brand                                             | 3050        | 2026-12-12 | False    |
