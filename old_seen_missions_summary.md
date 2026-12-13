@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 271
+Count: 268
 
 # Active old-seen missions
 
-Count: 189
+Count: 186
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -87,11 +87,9 @@ Count: 189
 | 974/a        | Ontspoorde tram botst tegen gebouw            | 20230       | 2026-10-28 | False    |
 | 974/b        | Ontspoorde tram botst tegen gebouw            | 27975       | 2026-10-25 | False    |
 | 974/ad       | Ontspoorde tram botst tegen gebouw            | 26730       | 2026-08-22 | False    |
-| 974/abd      | Ontspoorde tram botst tegen gebouw            | 37100       | 2026-10-09 | False    |
 | 980          | Uit de hand gelopen manifestatie              | 45080       | 2026-09-17 | False    |
 | 1030/ad      | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
 | 1030/bc      | Brand bij papierrecyclaar                     | 64137       | 2026-10-31 | False    |
-| 1030/cd      | Brand bij papierrecyclaar                     | 49960       | 2026-11-10 | False    |
 | 1030/abd     | Brand bij papierrecyclaar                     | 56887       | 2026-11-07 | False    |
 | 1034/ad      | Brand in nucleaire installatie                | 71610       | 2026-10-10 | False    |
 | 1034/ag      | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
@@ -124,7 +122,6 @@ Count: 189
 | 1034/acegh   | Brand in nucleaire installatie                | 80360       | 2026-10-28 | False    |
 | 1104/ab      | Aanrijding trein & betonmixer                 | 22662       | 2026-11-02 | False    |
 | 1104/ad      | Aanrijding trein & betonmixer                 | 15780       | 2026-10-30 | False    |
-| 1104/ade     | Aanrijding trein & betonmixer                 | 22480       | 2026-10-11 | False    |
 | 1104/cde     | Aanrijding trein & betonmixer                 | 22680       | 2026-11-06 | False    |
 | 1104/abde    | Aanrijding trein & betonmixer                 | 31787       | 2026-11-11 | False    |
 | 1202/b       | Brand in ziekenhuis (Grip 1)                  | 13380       | 2026-08-13 | False    |
