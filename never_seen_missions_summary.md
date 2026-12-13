@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1105
+Count: 1103
 
 # Active never-seen missions
 
-Count: 1000
+Count: 998
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -142,7 +142,6 @@ Count: 1000
 | 901/be         | Trein ontspoord                                    | 25920       | never     | False    |
 | 901/bg         | Trein ontspoord                                    | 35720       | never     | False    |
 | 901/ce         | Trein ontspoord                                    | 35087       | never     | False    |
-| 901/cg         | Trein ontspoord                                    | 47337       | never     | False    |
 | 901/abd        | Trein ontspoord                                    | 27520       | never     | False    |
 | 901/abe        | Trein ontspoord                                    | 26720       | never     | False    |
 | 901/abg        | Trein ontspoord                                    | 36520       | never     | False    |
@@ -332,7 +331,6 @@ Count: 1000
 | 1034/acdi      | Brand in nucleaire installatie                     | 78610       | never     | False    |
 | 1034/acef      | Brand in nucleaire installatie                     | 79110       | never     | False    |
 | 1034/aceg      | Brand in nucleaire installatie                     | 79510       | never     | False    |
-| 1034/acei      | Brand in nucleaire installatie                     | 78510       | never     | False    |
 | 1034/acfh      | Brand in nucleaire installatie                     | 78660       | never     | False    |
 | 1034/acfi      | Brand in nucleaire installatie                     | 78410       | never     | False    |
 | 1034/acgh      | Brand in nucleaire installatie                     | 79060       | never     | False    |
