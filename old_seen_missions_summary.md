@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 265
+Count: 264
 
 # Active old-seen missions
 
-Count: 183
+Count: 182
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -17,7 +17,6 @@ Count: 183
 | 207          | Personenauto te water                         | 3680        | 2026-11-04 | False    |
 | 234          | Vliegtuig neergestort                         | 15120       | 2026-10-13 | False    |
 | 252/a        | Vrachtwagen te water                          | 4630        | 2026-07-28 | False    |
-| 252/ab       | Vrachtwagen te water                          | 4930        | 2026-09-01 | False    |
 | 312/abc      | Lekkende goederenwagon (Groot)                | 7870        | 2026-11-08 | False    |
 | 347          | Brand bij afvalverwerker                      | 17500       | 2026-10-13 | False    |
 | 435          | Lekkende tankwagen                            | 6660        | 2026-10-03 | False    |

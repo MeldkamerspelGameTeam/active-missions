@@ -326,7 +326,7 @@
   "251/a": "newly_active",
   "252": "back_active",
   "252/a": "old_seen",
-  "252/ab": "old_seen",
+  "252/ab": "back_active",
   "252/b": "newly_active",
   "253": "newly_active",
   "254": "newly_active",
