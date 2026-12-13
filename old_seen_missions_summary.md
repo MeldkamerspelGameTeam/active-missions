@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 266
+Count: 265
 
 # Active old-seen missions
 
-Count: 184
+Count: 183
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -26,7 +26,6 @@ Count: 184
 | 592          | Brand op bedrijventerrein                     | 12540       | 2026-11-09 | False    |
 | 763/a        | Toezicht bij manifestatie                     | 5515        | 2026-11-04 | False    |
 | 787/abc      | Persoon bekneld in gierput                    | 7110        | 2026-11-01 | False    |
-| 796-1        | Zoekactie vermist persoon                     | 5740        | 2026-11-10 | False    |
 | 885/ad       | Brand in vuurwerkopslag                       | 50120       | 2026-10-31 | False    |
 | 885/ae       | Brand in vuurwerkopslag                       | 50270       | 2026-10-06 | False    |
 | 885/af       | Brand in vuurwerkopslag                       | 50670       | 2026-11-09 | False    |
