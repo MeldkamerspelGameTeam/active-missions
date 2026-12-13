@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 263
+Count: 261
 
 # Active old-seen missions
 
-Count: 181
+Count: 179
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -70,7 +70,6 @@ Count: 181
 | 901/acdefg   | Trein ontspoord                               | 54087       | 2026-11-11 | False    |
 | 929/ab       | Brand in gasverdeelstation                    | 37825       | 2026-10-05 | False    |
 | 929/ad       | Brand in gasverdeelstation                    | 28110       | 2026-10-07 | False    |
-| 929/bc       | Brand in gasverdeelstation                    | 43325       | 2026-07-21 | False    |
 | 929/bd       | Brand in gasverdeelstation                    | 37825       | 2026-10-07 | False    |
 | 929/ce       | Brand in gasverdeelstation                    | 32360       | 2026-10-31 | False    |
 | 929/abc      | Brand in gasverdeelstation                    | 44325       | 2026-07-12 | False    |
@@ -105,7 +104,6 @@ Count: 181
 | 1034/beh     | Brand in nucleaire installatie                | 93137       | 2026-10-06 | False    |
 | 1034/cef     | Brand in nucleaire installatie                | 78310       | 2026-07-25 | False    |
 | 1034/def     | Brand in nucleaire installatie                | 73310       | 2026-08-16 | False    |
-| 1034/dfh     | Brand in nucleaire installatie                | 72860       | 2026-11-02 | False    |
 | 1034/efh     | Brand in nucleaire installatie                | 72760       | 2026-10-29 | False    |
 | 1034/fgh     | Brand in nucleaire installatie                | 73060       | 2026-10-02 | False    |
 | 1034/abcg    | Brand in nucleaire installatie                | 101450      | 2026-10-07 | False    |
