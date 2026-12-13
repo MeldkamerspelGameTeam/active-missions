@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 273
+Count: 272
 
 # Active old-seen missions
 
-Count: 191
+Count: 190
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -70,7 +70,6 @@ Count: 191
 | 901/bdef     | Trein ontspoord                               | 29520       | 2026-10-04 | False    |
 | 901/bdeg     | Trein ontspoord                               | 38520       | 2026-08-09 | False    |
 | 901/cdef     | Trein ontspoord                               | 39587       | 2026-10-11 | False    |
-| 901/bcefg    | Trein ontspoord                               | 51837       | 2026-10-19 | False    |
 | 901/bdefg    | Trein ontspoord                               | 40320       | 2026-09-23 | False    |
 | 901/acdefg   | Trein ontspoord                               | 54087       | 2026-11-11 | False    |
 | 929/ab       | Brand in gasverdeelstation                    | 37825       | 2026-10-05 | False    |
