@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1101
+Count: 1098
 
 # Active never-seen missions
 
-Count: 996
+Count: 993
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -265,7 +265,6 @@ Count: 996
 | 1034/aei       | Brand in nucleaire installatie                     | 72110       | never     | False    |
 | 1034/afg       | Brand in nucleaire installatie                     | 73010       | never     | False    |
 | 1034/afi       | Brand in nucleaire installatie                     | 72010       | never     | False    |
-| 1034/agi       | Brand in nucleaire installatie                     | 72410       | never     | False    |
 | 1034/ahi       | Brand in nucleaire installatie                     | 71660       | never     | False    |
 | 1034/bcd       | Brand in nucleaire installatie                     | 100200      | never     | False    |
 | 1034/bcf       | Brand in nucleaire installatie                     | 99950       | never     | False    |
@@ -709,7 +708,6 @@ Count: 996
 | 1227/be        | Brand in passagierstrein (Grip 1)                  | 30900       | never     | False    |
 | 1227/ce        | Brand in passagierstrein (Grip 1)                  | 22670       | never     | False    |
 | 1227/de        | Brand in passagierstrein (Grip 1)                  | 28420       | never     | False    |
-| 1227/ace       | Brand in passagierstrein (Grip 1)                  | 23470       | never     | False    |
 | 1227/ade       | Brand in passagierstrein (Grip 1)                  | 29220       | never     | False    |
 | 1227/bce       | Brand in passagierstrein (Grip 1)                  | 32025       | never     | False    |
 | 1227/bde       | Brand in passagierstrein (Grip 1)                  | 39212       | never     | False    |
@@ -1000,7 +998,6 @@ Count: 996
 | 1263/acde      | Dijkdoorbraak                                      | 68675       | never     | False    |
 | 1263/acef      | Dijkdoorbraak                                      | 69075       | never     | False    |
 | 1263/adef      | Dijkdoorbraak                                      | 54390       | never     | False    |
-| 1263/bcde      | Dijkdoorbraak                                      | 67675       | never     | False    |
 | 1263/bcef      | Dijkdoorbraak                                      | 68075       | never     | False    |
 | 1263/cdef      | Dijkdoorbraak                                      | 68425       | never     | False    |
 | 1263/bcdef     | Dijkdoorbraak                                      | 69425       | never     | False    |
