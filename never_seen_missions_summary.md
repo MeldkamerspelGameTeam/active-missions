@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1109
+Count: 1106
 
 # Active never-seen missions
 
-Count: 1004
+Count: 1001
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -361,7 +361,6 @@ Count: 1004
 | 1034/bcdf      | Brand in nucleaire installatie                     | 101700      | never     | False    |
 | 1034/bcdg      | Brand in nucleaire installatie                     | 102200      | never     | False    |
 | 1034/bcdh      | Brand in nucleaire installatie                     | 101262      | never     | False    |
-| 1034/bcdi      | Brand in nucleaire installatie                     | 100950      | never     | False    |
 | 1034/bcef      | Brand in nucleaire installatie                     | 101575      | never     | False    |
 | 1034/bceg      | Brand in nucleaire installatie                     | 102075      | never     | False    |
 | 1034/bceh      | Brand in nucleaire installatie                     | 101137      | never     | False    |
@@ -683,7 +682,6 @@ Count: 1004
 | 1034/abcdefghi | Brand in nucleaire installatie                     | 108137      | never     | False    |
 | 1104/ac        | Aanrijding trein & betonmixer                      | 16180       | never     | False    |
 | 1104/be        | Aanrijding trein & betonmixer                      | 30037       | never     | False    |
-| 1104/ace       | Aanrijding trein & betonmixer                      | 22880       | never     | False    |
 | 1180/b         | Brand in snackbar (Grip 1)                         | 13800       | never     | False    |
 | 1202/ad        | Brand in ziekenhuis (Grip 1)                       | 18975       | never     | False    |
 | 1202/bd        | Brand in ziekenhuis (Grip 1)                       | 13980       | never     | False    |
@@ -928,7 +926,6 @@ Count: 1004
 | 1229/bg        | Dieseltrein met gevaarlijke stoffen ontspoord      | 55675       | never     | False    |
 | 1229/cd        | Dieseltrein met gevaarlijke stoffen ontspoord      | 34690       | never     | False    |
 | 1229/ce        | Dieseltrein met gevaarlijke stoffen ontspoord      | 34790       | never     | False    |
-| 1229/cf        | Dieseltrein met gevaarlijke stoffen ontspoord      | 38690       | never     | False    |
 | 1229/dg        | Dieseltrein met gevaarlijke stoffen ontspoord      | 43290       | never     | False    |
 | 1229/eg        | Dieseltrein met gevaarlijke stoffen ontspoord      | 43390       | never     | False    |
 | 1229/acg       | Dieseltrein met gevaarlijke stoffen ontspoord      | 44390       | never     | False    |
