@@ -1467,7 +1467,7 @@
   "901/acf": "newly_discovered",
   "901/acfg": "newly_discovered",
   "901/acg": "newly_discovered",
-  "901/ad": "old_seen",
+  "901/ad": "back_active",
   "901/ade": "back_active",
   "901/adef": "old_seen",
   "901/adefg": "newly_discovered",
@@ -3300,5 +3300,5 @@
   "1263/f": "newly_discovered",
   "1264": "newly_active",
   "1265": "newly_discovered",
-  "1266": "newly_discovered"
+  "1266": "newly_active"
 }

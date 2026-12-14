@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1166
+Count: 1165
 
 # Active never-seen missions
 
-Count: 1061
+Count: 1060
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -1068,7 +1068,6 @@ Count: 1061
 | 1263/cdef      | Dijkdoorbraak                                      | 68425       | never     | False    |
 | 1263/bcdef     | Dijkdoorbraak                                      | 69425       | never     | False    |
 | 1265           | Vrachtwagenbrand op snelweg                        | 3700        | never     | False    |
-| 1266           | Glassplinter in oog                                | None        | never     | False    |
 
 # Inactive never-seen missions
 
