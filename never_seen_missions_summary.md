@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1162
+Count: 1159
 
 # Active never-seen missions
 
-Count: 1057
+Count: 1054
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -40,7 +40,6 @@ Count: 1057
 | 326/bcd        | Brand in landbouwschuur (Grip 1)                   | 36712       | never     | False    |
 | 326/bce        | Brand in landbouwschuur (Grip 1)                   | 37212       | never     | False    |
 | 326/bde        | Brand in landbouwschuur (Grip 1)                   | 37212       | never     | False    |
-| 326/cde        | Brand in landbouwschuur (Grip 1)                   | 27620       | never     | False    |
 | 326/abcd       | Brand in landbouwschuur (Grip 1)                   | 39087       | never     | False    |
 | 326/abce       | Brand in landbouwschuur (Grip 1)                   | 39587       | never     | False    |
 | 326/abde       | Brand in landbouwschuur (Grip 1)                   | 39587       | never     | False    |
@@ -99,7 +98,6 @@ Count: 1057
 | 519/b          | Aanvaring vrachtschip met passagiersschip (Grip 4) | 16430       | never     | False    |
 | 714/a          | Brand in hooischuur (Grip 1)                       | 34137       | never     | False    |
 | 714/b          | Brand in hooischuur (Grip 1)                       | 25160       | never     | False    |
-| 714/c          | Brand in hooischuur (Grip 1)                       | 26060       | never     | False    |
 | 714/ab         | Brand in hooischuur (Grip 1)                       | 35137       | never     | False    |
 | 714/ac         | Brand in hooischuur (Grip 1)                       | 36262       | never     | False    |
 | 714/bc         | Brand in hooischuur (Grip 1)                       | 26860       | never     | False    |
@@ -371,7 +369,6 @@ Count: 1057
 | 1034/fgi       | Brand in nucleaire installatie                     | 72810       | never     | False    |
 | 1034/fhi       | Brand in nucleaire installatie                     | 72060       | never     | False    |
 | 1034/ghi       | Brand in nucleaire installatie                     | 72460       | never     | False    |
-| 1034/abcd      | Brand in nucleaire installatie                     | 101200      | never     | False    |
 | 1034/abce      | Brand in nucleaire installatie                     | 101075      | never     | False    |
 | 1034/abcf      | Brand in nucleaire installatie                     | 100950      | never     | False    |
 | 1034/abch      | Brand in nucleaire installatie                     | 100512      | never     | False    |
