@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1158
+Count: 1157
 
 # Active never-seen missions
 
-Count: 1053
+Count: 1052
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -101,7 +101,6 @@ Count: 1053
 | 714/ab         | Brand in hooischuur (Grip 1)                       | 35137       | never     | False    |
 | 714/ac         | Brand in hooischuur (Grip 1)                       | 36262       | never     | False    |
 | 714/bc         | Brand in hooischuur (Grip 1)                       | 26860       | never     | False    |
-| 714/abc        | Brand in hooischuur (Grip 1)                       | 37262       | never     | False    |
 | 841-0          | Aanrijding met zwaar letsel                        | 6740        | never     | False    |
 | 841-0/a        | Aanrijding met zwaar letsel                        | 7140        | never     | False    |
 | 841-0/b        | Aanrijding met zwaar letsel                        | 7540        | never     | False    |
