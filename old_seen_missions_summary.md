@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 261
+Count: 266
 
 # Active old-seen missions
 
-Count: 179
+Count: 184
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -13,6 +13,7 @@ Count: 179
 | 145          | Natuurbrand                                   | 70194       | 2026-10-03 | False    |
 | 181/a        | Verkeersongeval met beknelling                | 2890        | 2026-08-14 | False    |
 | 183/a        | Paard in sloot                                | 1700        | 2026-11-09 | False    |
+| 183/b        | Paard in sloot                                | 1600        | 2026-11-13 | False    |
 | 207          | Personenauto te water                         | 3680        | 2026-11-04 | False    |
 | 234          | Vliegtuig neergestort                         | 15120       | 2026-10-13 | False    |
 | 252/a        | Vrachtwagen te water                          | 4630        | 2026-07-28 | False    |
@@ -49,6 +50,7 @@ Count: 179
 | 901/abf      | Trein ontspoord                               | 27520       | 2026-10-27 | False    |
 | 901/acd      | Trein ontspoord                               | 37087       | 2026-10-25 | False    |
 | 901/adf      | Trein ontspoord                               | 28520       | 2026-10-25 | False    |
+| 901/aef      | Trein ontspoord                               | 27720       | 2026-11-13 | False    |
 | 901/bcf      | Trein ontspoord                               | 37087       | 2026-10-12 | False    |
 | 901/cde      | Trein ontspoord                               | 37337       | 2026-10-18 | False    |
 | 901/cdf      | Trein ontspoord                               | 38337       | 2026-08-08 | False    |
@@ -70,7 +72,9 @@ Count: 179
 | 901/acdefg   | Trein ontspoord                               | 54087       | 2026-11-11 | False    |
 | 929/ab       | Brand in gasverdeelstation                    | 37825       | 2026-10-05 | False    |
 | 929/ad       | Brand in gasverdeelstation                    | 28110       | 2026-10-07 | False    |
+| 929/ae       | Brand in gasverdeelstation                    | 27960       | 2026-11-13 | False    |
 | 929/bd       | Brand in gasverdeelstation                    | 37825       | 2026-10-07 | False    |
+| 929/be       | Brand in gasverdeelstation                    | 37637       | 2026-11-13 | False    |
 | 929/ce       | Brand in gasverdeelstation                    | 32360       | 2026-10-31 | False    |
 | 929/abc      | Brand in gasverdeelstation                    | 44325       | 2026-07-12 | False    |
 | 929/abd      | Brand in gasverdeelstation                    | 38825       | 2026-08-05 | False    |
@@ -86,6 +90,7 @@ Count: 179
 | 1030/bc      | Brand bij papierrecyclaar                     | 64137       | 2026-10-31 | False    |
 | 1030/abd     | Brand bij papierrecyclaar                     | 56887       | 2026-11-07 | False    |
 | 1034/ad      | Brand in nucleaire installatie                | 71610       | 2026-10-10 | False    |
+| 1034/af      | Brand in nucleaire installatie                | 71410       | 2026-11-13 | False    |
 | 1034/ag      | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
 | 1034/bd      | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
 | 1034/bf      | Brand in nucleaire installatie                | 91950       | 2026-09-13 | False    |
