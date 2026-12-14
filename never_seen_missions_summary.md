@@ -1,21 +1,84 @@
 # Never seen missions
 
-Count: 1094
+Count: 1167
 
 # Active never-seen missions
 
-Count: 989
+Count: 1062
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
 | 27             | Persoon aangereden                                 | 700         | never     | False    |
 | 41             | Brand in kantoorpand                               | 22380       | never     | False    |
 | 125            | Vermist persoon                                    | 3500        | never     | False    |
+| 127/a          | Brand in landbouwschuur (Groot)                    | 15000       | never     | False    |
 | 183/ab         | Paard in sloot                                     | 2100        | never     | False    |
 | 203            | Verkeersongeval met gevaarlijke stoffen (Klein)    | 2240        | never     | False    |
 | 209/b          | Aanvaring vrachtschip met vlet (Grip 3)            | 4230        | never     | False    |
 | 209/ab         | Aanvaring vrachtschip met vlet (Grip 3)            | 6037        | never     | False    |
 | 210/ab         | Aanvaring vrachtschip met kajuitboot (Grip 3)      | 7100        | never     | False    |
+| 326/a          | Brand in landbouwschuur (Grip 1)                   | 26720       | never     | False    |
+| 326/b          | Brand in landbouwschuur (Grip 1)                   | 34712       | never     | False    |
+| 326/c          | Brand in landbouwschuur (Grip 1)                   | 25620       | never     | False    |
+| 326/d          | Brand in landbouwschuur (Grip 1)                   | 25620       | never     | False    |
+| 326/e          | Brand in landbouwschuur (Grip 1)                   | 26020       | never     | False    |
+| 326/ab         | Brand in landbouwschuur (Grip 1)                   | 37087       | never     | False    |
+| 326/ac         | Brand in landbouwschuur (Grip 1)                   | 27520       | never     | False    |
+| 326/ad         | Brand in landbouwschuur (Grip 1)                   | 27520       | never     | False    |
+| 326/ae         | Brand in landbouwschuur (Grip 1)                   | 27920       | never     | False    |
+| 326/bc         | Brand in landbouwschuur (Grip 1)                   | 35712       | never     | False    |
+| 326/bd         | Brand in landbouwschuur (Grip 1)                   | 35712       | never     | False    |
+| 326/be         | Brand in landbouwschuur (Grip 1)                   | 36212       | never     | False    |
+| 326/cd         | Brand in landbouwschuur (Grip 1)                   | 26420       | never     | False    |
+| 326/ce         | Brand in landbouwschuur (Grip 1)                   | 26820       | never     | False    |
+| 326/de         | Brand in landbouwschuur (Grip 1)                   | 26820       | never     | False    |
+| 326/abc        | Brand in landbouwschuur (Grip 1)                   | 38087       | never     | False    |
+| 326/abd        | Brand in landbouwschuur (Grip 1)                   | 38087       | never     | False    |
+| 326/abe        | Brand in landbouwschuur (Grip 1)                   | 38587       | never     | False    |
+| 326/acd        | Brand in landbouwschuur (Grip 1)                   | 28320       | never     | False    |
+| 326/ace        | Brand in landbouwschuur (Grip 1)                   | 28720       | never     | False    |
+| 326/ade        | Brand in landbouwschuur (Grip 1)                   | 28720       | never     | False    |
+| 326/bcd        | Brand in landbouwschuur (Grip 1)                   | 36712       | never     | False    |
+| 326/bce        | Brand in landbouwschuur (Grip 1)                   | 37212       | never     | False    |
+| 326/bde        | Brand in landbouwschuur (Grip 1)                   | 37212       | never     | False    |
+| 326/cde        | Brand in landbouwschuur (Grip 1)                   | 27620       | never     | False    |
+| 326/abcd       | Brand in landbouwschuur (Grip 1)                   | 39087       | never     | False    |
+| 326/abce       | Brand in landbouwschuur (Grip 1)                   | 39587       | never     | False    |
+| 326/abde       | Brand in landbouwschuur (Grip 1)                   | 39587       | never     | False    |
+| 326/acde       | Brand in landbouwschuur (Grip 1)                   | 29520       | never     | False    |
+| 326/bcde       | Brand in landbouwschuur (Grip 1)                   | 38212       | never     | False    |
+| 326/abcde      | Brand in landbouwschuur (Grip 1)                   | 40587       | never     | False    |
+| 327/a          | Brand in landbouwschuur (Grip 2)                   | 48550       | never     | False    |
+| 327/b          | Brand in landbouwschuur (Grip 2)                   | 39790       | never     | False    |
+| 327/c          | Brand in landbouwschuur (Grip 2)                   | 36690       | never     | False    |
+| 327/d          | Brand in landbouwschuur (Grip 2)                   | 36690       | never     | False    |
+| 327/e          | Brand in landbouwschuur (Grip 2)                   | 37490       | never     | False    |
+| 327/ab         | Brand in landbouwschuur (Grip 2)                   | 53425       | never     | False    |
+| 327/ac         | Brand in landbouwschuur (Grip 2)                   | 49550       | never     | False    |
+| 327/ad         | Brand in landbouwschuur (Grip 2)                   | 49550       | never     | False    |
+| 327/ae         | Brand in landbouwschuur (Grip 2)                   | 50550       | never     | False    |
+| 327/bc         | Brand in landbouwschuur (Grip 2)                   | 40590       | never     | False    |
+| 327/bd         | Brand in landbouwschuur (Grip 2)                   | 40590       | never     | False    |
+| 327/be         | Brand in landbouwschuur (Grip 2)                   | 41390       | never     | False    |
+| 327/cd         | Brand in landbouwschuur (Grip 2)                   | 37490       | never     | False    |
+| 327/ce         | Brand in landbouwschuur (Grip 2)                   | 38290       | never     | False    |
+| 327/de         | Brand in landbouwschuur (Grip 2)                   | 38290       | never     | False    |
+| 327/abc        | Brand in landbouwschuur (Grip 2)                   | 54425       | never     | False    |
+| 327/abd        | Brand in landbouwschuur (Grip 2)                   | 54425       | never     | False    |
+| 327/abe        | Brand in landbouwschuur (Grip 2)                   | 55425       | never     | False    |
+| 327/acd        | Brand in landbouwschuur (Grip 2)                   | 50550       | never     | False    |
+| 327/ace        | Brand in landbouwschuur (Grip 2)                   | 51550       | never     | False    |
+| 327/ade        | Brand in landbouwschuur (Grip 2)                   | 51550       | never     | False    |
+| 327/bcd        | Brand in landbouwschuur (Grip 2)                   | 41390       | never     | False    |
+| 327/bce        | Brand in landbouwschuur (Grip 2)                   | 42190       | never     | False    |
+| 327/bde        | Brand in landbouwschuur (Grip 2)                   | 42190       | never     | False    |
+| 327/cde        | Brand in landbouwschuur (Grip 2)                   | 39090       | never     | False    |
+| 327/abcd       | Brand in landbouwschuur (Grip 2)                   | 55425       | never     | False    |
+| 327/abce       | Brand in landbouwschuur (Grip 2)                   | 56425       | never     | False    |
+| 327/abde       | Brand in landbouwschuur (Grip 2)                   | 56425       | never     | False    |
+| 327/acde       | Brand in landbouwschuur (Grip 2)                   | 52550       | never     | False    |
+| 327/bcde       | Brand in landbouwschuur (Grip 2)                   | 42990       | never     | False    |
+| 327/abcde      | Brand in landbouwschuur (Grip 2)                   | 57425       | never     | False    |
 | 346            | Brand in opslagloods met gevaarlijke stoffen       | 65350       | never     | False    |
 | 349/ab         | Zwemmer vermist (Grip 1)                           | 8562        | never     | False    |
 | 395/bc         | Brand bij afvalverwerker (Grip 3)                  | 13110       | never     | False    |
@@ -35,6 +98,14 @@ Count: 989
 | 518/b          | Aanvaring vrachtschip met veerboot (Grip 4)        | 10100       | never     | False    |
 | 518/ab         | Aanvaring vrachtschip met veerboot (Grip 4)        | 13375       | never     | False    |
 | 519/b          | Aanvaring vrachtschip met passagiersschip (Grip 4) | 16430       | never     | False    |
+| 713/a          | Brand in hooischuur (Groot)                        | 11390       | never     | False    |
+| 714/a          | Brand in hooischuur (Grip 1)                       | 34137       | never     | False    |
+| 714/b          | Brand in hooischuur (Grip 1)                       | 25160       | never     | False    |
+| 714/c          | Brand in hooischuur (Grip 1)                       | 26060       | never     | False    |
+| 714/ab         | Brand in hooischuur (Grip 1)                       | 35137       | never     | False    |
+| 714/ac         | Brand in hooischuur (Grip 1)                       | 36262       | never     | False    |
+| 714/bc         | Brand in hooischuur (Grip 1)                       | 26860       | never     | False    |
+| 714/abc        | Brand in hooischuur (Grip 1)                       | 37262       | never     | False    |
 | 841-0          | Aanrijding met zwaar letsel                        | 6740        | never     | False    |
 | 841-0/a        | Aanrijding met zwaar letsel                        | 7140        | never     | False    |
 | 841-0/b        | Aanrijding met zwaar letsel                        | 7540        | never     | False    |
@@ -997,6 +1068,8 @@ Count: 989
 | 1263/bcef      | Dijkdoorbraak                                      | 68075       | never     | False    |
 | 1263/cdef      | Dijkdoorbraak                                      | 68425       | never     | False    |
 | 1263/bcdef     | Dijkdoorbraak                                      | 69425       | never     | False    |
+| 1265           | Vrachtwagenbrand op snelweg                        | 3700        | never     | False    |
+| 1266           | Glassplinter in oog                                | None        | never     | False    |
 
 # Inactive never-seen missions
 
