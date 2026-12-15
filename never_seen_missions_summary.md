@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1153
+Count: 1152
 
 # Active never-seen missions
 
-Count: 1048
+Count: 1047
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -1013,7 +1013,6 @@ Count: 1048
 | 1256/acd       | Brand in rietenkap na werkzaamheden (Grip 2)       | 23020       | never     | False    |
 | 1256/bcd       | Brand in rietenkap na werkzaamheden (Grip 2)       | 31462       | never     | False    |
 | 1262/a         | Dijk dreigt door te breken                         | 15550       | never     | False    |
-| 1263           | Dijkdoorbraak                                      | 44910       | never     | False    |
 | 1263/a         | Dijkdoorbraak                                      | 46510       | never     | False    |
 | 1263/b         | Dijkdoorbraak                                      | 45710       | never     | False    |
 | 1263/c         | Dijkdoorbraak                                      | 58575       | never     | False    |
