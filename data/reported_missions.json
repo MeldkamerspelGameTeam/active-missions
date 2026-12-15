@@ -120,7 +120,7 @@
   "100": "newly_active",
   "100/a": "newly_active",
   "100/ab": "newly_active",
-  "100/abc": "old_seen",
+  "100/abc": "back_active",
   "100/ac": "newly_active",
   "100/b": "newly_active",
   "100/bc": "newly_active",
