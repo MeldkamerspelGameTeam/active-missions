@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 264
+Count: 270
 
 # Active old-seen missions
 
-Count: 182
+Count: 188
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -20,11 +20,14 @@ Count: 182
 | 312/abc      | Lekkende goederenwagon (Groot)                | 7870        | 2026-11-08 | False    |
 | 347          | Brand bij afvalverwerker                      | 17500       | 2026-10-13 | False    |
 | 435          | Lekkende tankwagen                            | 6660        | 2026-10-03 | False    |
+| 492-0/a      | Ongeregeldheden voetbalsupporters horeca      | 7310        | 2026-11-14 | False    |
 | 509          | Brand in fabriekshal                          | 9930        | 2026-07-28 | False    |
 | 518          | Aanvaring vrachtschip met veerboot (Grip 4)   | 9200        | 2026-10-26 | False    |
 | 592          | Brand op bedrijventerrein                     | 12540       | 2026-11-09 | False    |
 | 763/a        | Toezicht bij manifestatie                     | 5515        | 2026-11-04 | False    |
 | 787/abc      | Persoon bekneld in gierput                    | 7110        | 2026-11-01 | False    |
+| 801/a        | Groep kitesurfers in problemen                | 4790        | 2026-11-14 | False    |
+| 885/ac       | Brand in vuurwerkopslag                       | 54670       | 2026-11-14 | False    |
 | 885/ad       | Brand in vuurwerkopslag                       | 50120       | 2026-10-31 | False    |
 | 885/ae       | Brand in vuurwerkopslag                       | 50270       | 2026-10-06 | False    |
 | 885/af       | Brand in vuurwerkopslag                       | 50670       | 2026-11-09 | False    |
@@ -118,6 +121,7 @@ Count: 182
 | 1034/acegh   | Brand in nucleaire installatie                | 80360       | 2026-10-28 | False    |
 | 1104/ab      | Aanrijding trein & betonmixer                 | 22662       | 2026-11-02 | False    |
 | 1104/ad      | Aanrijding trein & betonmixer                 | 15780       | 2026-10-30 | False    |
+| 1104/bc      | Aanrijding trein & betonmixer                 | 22912       | 2026-11-14 | False    |
 | 1104/cde     | Aanrijding trein & betonmixer                 | 22680       | 2026-11-06 | False    |
 | 1104/abde    | Aanrijding trein & betonmixer                 | 31787       | 2026-11-11 | False    |
 | 1202/b       | Brand in ziekenhuis (Grip 1)                  | 13380       | 2026-08-13 | False    |
@@ -186,7 +190,9 @@ Count: 182
 | 1229/aceg    | Dieseltrein met gevaarlijke stoffen ontspoord | 46190       | 2026-11-01 | False    |
 | 1229/acfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 50090       | 2026-09-29 | False    |
 | 1229/bdfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 64925       | 2026-11-06 | False    |
+| 1229/cdfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 50990       | 2026-11-14 | False    |
 | 1229/cefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
+| 1229/bcefg   | Dieseltrein met gevaarlijke stoffen ontspoord | 67550       | 2026-11-14 | False    |
 | 1246/c       | Rietkapbrand (Grip 2)                         | 20510       | 2026-11-05 | False    |
 | 1251/c       | Blikseminslag rietenkap (Grip 2)              | 21560       | 2026-11-09 | False    |
 | 1259/ab      | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
