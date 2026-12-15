@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1154
+Count: 1153
 
 # Active never-seen missions
 
-Count: 1049
+Count: 1048
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -907,7 +907,6 @@ Count: 1049
 | 1228/abcdf     | Trein ontspoord na botsing met goederentrein       | 43112       | never     | False    |
 | 1228/abcdh     | Trein ontspoord na botsing met goederentrein       | 54925       | never     | False    |
 | 1228/abcef     | Trein ontspoord na botsing met goederentrein       | 43362       | never     | False    |
-| 1228/abceg     | Trein ontspoord na botsing met goederentrein       | 42862       | never     | False    |
 | 1228/abceh     | Trein ontspoord na botsing met goederentrein       | 55175       | never     | False    |
 | 1228/abcgh     | Trein ontspoord na botsing met goederentrein       | 54675       | never     | False    |
 | 1228/abdef     | Trein ontspoord na botsing met goederentrein       | 33540       | never     | False    |
