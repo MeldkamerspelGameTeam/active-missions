@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1150
+Count: 1149
 
 # Active never-seen missions
 
-Count: 1045
+Count: 1044
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -16,7 +16,6 @@ Count: 1045
 | 203            | Verkeersongeval met gevaarlijke stoffen (Klein)    | 2240        | never     | False    |
 | 209/ab         | Aanvaring vrachtschip met vlet (Grip 3)            | 6037        | never     | False    |
 | 210/ab         | Aanvaring vrachtschip met kajuitboot (Grip 3)      | 7100        | never     | False    |
-| 326/b          | Brand in landbouwschuur (Grip 1)                   | 34712       | never     | False    |
 | 326/c          | Brand in landbouwschuur (Grip 1)                   | 25620       | never     | False    |
 | 326/d          | Brand in landbouwschuur (Grip 1)                   | 25620       | never     | False    |
 | 326/e          | Brand in landbouwschuur (Grip 1)                   | 26020       | never     | False    |
