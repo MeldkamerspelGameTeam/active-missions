@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1146
+Count: 1145
 
 # Active never-seen missions
 
-Count: 1041
+Count: 1040
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -47,7 +47,6 @@ Count: 1041
 | 327/b          | Brand in landbouwschuur (Grip 2)                   | 39790       | never     | False    |
 | 327/c          | Brand in landbouwschuur (Grip 2)                   | 36690       | never     | False    |
 | 327/d          | Brand in landbouwschuur (Grip 2)                   | 36690       | never     | False    |
-| 327/e          | Brand in landbouwschuur (Grip 2)                   | 37490       | never     | False    |
 | 327/ab         | Brand in landbouwschuur (Grip 2)                   | 53425       | never     | False    |
 | 327/ac         | Brand in landbouwschuur (Grip 2)                   | 49550       | never     | False    |
 | 327/ad         | Brand in landbouwschuur (Grip 2)                   | 49550       | never     | False    |
