@@ -426,7 +426,7 @@ Count: 32
 | 172    | Gevallen kerstman                                                  | None        | 2026-12-15 | False    |
 | 173    | Ruzie op de kerstmarkt                                             | 670         | 2026-12-15 | False    |
 | 174    | Diefstal op de kerstmarkt                                          | 670         | 2026-12-15 | False    |
-| 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-15 | False    |
+| 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-16 | False    |
 | 176    | Gevallen schaatser                                                 | None        | 2026-12-15 | False    |
 | 177    | Gevallen persoon door gladheid                                     | None        | 2026-12-15 | False    |
 | 178    | Donkere dagen offensief                                            | 670         | 2026-12-15 | False    |
@@ -436,7 +436,7 @@ Count: 32
 | 373    | Brandwonden door gourmetstel                                       | None        | 2026-12-15 | False    |
 | 374    | Geluidsoverlast door kerstmuziek                                   | 500         | 2026-12-15 | False    |
 | 375    | Persoon bekneld onder kerstpakketten                               | 1420        | 2026-12-15 | False    |
-| 542    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-15 | False    |
+| 542    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-16 | False    |
 | 543    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-15 | False    |
 | 544    | Gevallen persoon door gladheid                                     | None        | 2026-12-15 | False    |
 | 545    | Gevallen persoon door gladheid                                     | None        | 2026-12-15 | False    |
@@ -449,6 +449,6 @@ Count: 32
 | 1072   | Kerstman vast in schoorsteen                                       | 1250        | 2026-12-15 | False    |
 | 1073   | Kerstdecoratie op de weg                                           | 500         | 2026-12-15 | False    |
 | 1105   | Gevecht om de lelijkste kersttrui                                  | 1800        | 2026-12-15 | False    |
-| 1183   | Peperkoekhuis in brand                                             | 3050        | 2026-12-15 | False    |
-| 1184   | Voetganger aangereden door rendier                                 | 1250        | 2026-12-15 | False    |
+| 1183   | Peperkoekhuis in brand                                             | 3050        | 2026-12-16 | False    |
+| 1184   | Voetganger aangereden door rendier                                 | 1250        | 2026-12-16 | False    |
 | 1185   | Protesterende elven                                                | 5640        | 2026-12-16 | False    |

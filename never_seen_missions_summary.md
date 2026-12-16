@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1148
+Count: 1146
 
 # Active never-seen missions
 
-Count: 1043
+Count: 1041
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -44,7 +44,6 @@ Count: 1043
 | 326/acde       | Brand in landbouwschuur (Grip 1)                   | 29520       | never     | False    |
 | 326/bcde       | Brand in landbouwschuur (Grip 1)                   | 38212       | never     | False    |
 | 326/abcde      | Brand in landbouwschuur (Grip 1)                   | 40587       | never     | False    |
-| 327/a          | Brand in landbouwschuur (Grip 2)                   | 48550       | never     | False    |
 | 327/b          | Brand in landbouwschuur (Grip 2)                   | 39790       | never     | False    |
 | 327/c          | Brand in landbouwschuur (Grip 2)                   | 36690       | never     | False    |
 | 327/d          | Brand in landbouwschuur (Grip 2)                   | 36690       | never     | False    |
@@ -948,7 +947,6 @@ Count: 1043
 | 1228/abcefg    | Trein ontspoord na botsing met goederentrein       | 45362       | never     | False    |
 | 1228/abcefh    | Trein ontspoord na botsing met goederentrein       | 57675       | never     | False    |
 | 1228/abcegh    | Trein ontspoord na botsing met goederentrein       | 57175       | never     | False    |
-| 1228/abcfgh    | Trein ontspoord na botsing met goederentrein       | 57175       | never     | False    |
 | 1228/abdefg    | Trein ontspoord na botsing met goederentrein       | 35140       | never     | False    |
 | 1228/abdefh    | Trein ontspoord na botsing met goederentrein       | 44990       | never     | False    |
 | 1228/abdegh    | Trein ontspoord na botsing met goederentrein       | 44590       | never     | False    |
