@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 275
+Count: 274
 
 # Active old-seen missions
 
-Count: 193
+Count: 192
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -92,7 +92,6 @@ Count: 193
 | 1030/bc      | Brand bij papierrecyclaar                     | 64137       | 2026-10-31 | False    |
 | 1030/abd     | Brand bij papierrecyclaar                     | 56887       | 2026-11-07 | False    |
 | 1034/ad      | Brand in nucleaire installatie                | 71610       | 2026-10-10 | False    |
-| 1034/af      | Brand in nucleaire installatie                | 71410       | 2026-11-13 | False    |
 | 1034/ag      | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
 | 1034/bd      | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
 | 1034/bf      | Brand in nucleaire installatie                | 91950       | 2026-09-13 | False    |
