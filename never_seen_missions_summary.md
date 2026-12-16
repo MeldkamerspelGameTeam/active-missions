@@ -1,17 +1,16 @@
 # Never seen missions
 
-Count: 1145
+Count: 1144
 
 # Active never-seen missions
 
-Count: 1040
+Count: 1039
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
 | 27             | Persoon aangereden                                 | 700         | never     | False    |
 | 41             | Brand in kantoorpand                               | 22380       | never     | False    |
 | 125            | Vermist persoon                                    | 3500        | never     | False    |
-| 127/a          | Brand in landbouwschuur (Groot)                    | 15000       | never     | False    |
 | 183/ab         | Paard in sloot                                     | 2100        | never     | False    |
 | 203            | Verkeersongeval met gevaarlijke stoffen (Klein)    | 2240        | never     | False    |
 | 209/ab         | Aanvaring vrachtschip met vlet (Grip 3)            | 6037        | never     | False    |
