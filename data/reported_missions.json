@@ -2590,7 +2590,7 @@
   "1203": "newly_active",
   "1203/a": "newly_active",
   "1203/ab": "old_seen",
-  "1203/abc": "old_seen",
+  "1203/abc": "back_active",
   "1203/abcd": "newly_discovered",
   "1203/abd": "newly_active",
   "1203/ac": "newly_active",

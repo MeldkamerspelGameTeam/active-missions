@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 278
+Count: 277
 
 # Active old-seen missions
 
-Count: 196
+Count: 195
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -132,7 +132,6 @@ Count: 196
 | 1203/b       | Brand in ziekenhuis (Grip 2)                  | 20850       | 2026-08-27 | False    |
 | 1203/ab      | Brand in ziekenhuis (Grip 2)                  | 28562       | 2026-10-03 | False    |
 | 1203/bc      | Brand in ziekenhuis (Grip 2)                  | 21650       | 2026-10-05 | False    |
-| 1203/abc     | Brand in ziekenhuis (Grip 2)                  | 29562       | 2026-11-15 | False    |
 | 1207/b       | Brand in station (Grip 2)                     | 42760       | 2026-07-12 | False    |
 | 1228/ac      | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-08-06 | False    |
 | 1228/bd      | Trein ontspoord na botsing met goederentrein  | 28740       | 2026-11-12 | False    |
