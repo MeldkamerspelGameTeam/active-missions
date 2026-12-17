@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 277
+Count: 276
 
 # Active old-seen missions
 
-Count: 195
+Count: 194
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -19,7 +19,6 @@ Count: 195
 | 312/abc      | Lekkende goederenwagon (Groot)                | 7870        | 2026-11-08 | False    |
 | 347          | Brand bij afvalverwerker                      | 17500       | 2026-10-13 | False    |
 | 435          | Lekkende tankwagen                            | 6660        | 2026-10-03 | False    |
-| 492-0/a      | Ongeregeldheden voetbalsupporters horeca      | 7310        | 2026-11-14 | False    |
 | 509          | Brand in fabriekshal                          | 9930        | 2026-07-28 | False    |
 | 518          | Aanvaring vrachtschip met veerboot (Grip 4)   | 9200        | 2026-10-26 | False    |
 | 592          | Brand op bedrijventerrein                     | 12540       | 2026-11-09 | False    |
