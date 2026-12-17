@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 274
+Count: 278
 
 # Active old-seen missions
 
-Count: 192
+Count: 196
 
 | ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -68,9 +68,11 @@ Count: 192
 | 901/bdef     | Trein ontspoord                               | 29520       | 2026-10-04 | False    |
 | 901/bdeg     | Trein ontspoord                               | 38520       | 2026-08-09 | False    |
 | 901/cdef     | Trein ontspoord                               | 39587       | 2026-10-11 | False    |
+| 901/abdef    | Trein ontspoord                               | 30320       | 2026-11-16 | False    |
 | 901/bdefg    | Trein ontspoord                               | 40320       | 2026-09-23 | False    |
 | 901/acdefg   | Trein ontspoord                               | 54087       | 2026-11-11 | False    |
 | 929/ab       | Brand in gasverdeelstation                    | 37825       | 2026-10-05 | False    |
+| 929/ac       | Brand in gasverdeelstation                    | 32510       | 2026-11-16 | False    |
 | 929/ad       | Brand in gasverdeelstation                    | 28110       | 2026-10-07 | False    |
 | 929/ae       | Brand in gasverdeelstation                    | 27960       | 2026-11-13 | False    |
 | 929/bd       | Brand in gasverdeelstation                    | 37825       | 2026-10-07 | False    |
@@ -96,6 +98,7 @@ Count: 192
 | 1034/bd      | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
 | 1034/bf      | Brand in nucleaire installatie                | 91950       | 2026-09-13 | False    |
 | 1034/cd      | Brand in nucleaire installatie                | 77210       | 2026-11-11 | False    |
+| 1034/cf      | Brand in nucleaire installatie                | 77010       | 2026-11-16 | False    |
 | 1034/dg      | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
 | 1034/abf     | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
 | 1034/ade     | Brand in nucleaire installatie                | 72910       | 2026-07-11 | False    |
@@ -193,6 +196,7 @@ Count: 192
 | 1229/acdg    | Dieseltrein met gevaarlijke stoffen ontspoord | 46090       | 2026-08-27 | False    |
 | 1229/aceg    | Dieseltrein met gevaarlijke stoffen ontspoord | 46190       | 2026-11-01 | False    |
 | 1229/acfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 50090       | 2026-09-29 | False    |
+| 1229/bdeg    | Dieseltrein met gevaarlijke stoffen ontspoord | 60050       | 2026-11-16 | False    |
 | 1229/bdfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 64925       | 2026-11-06 | False    |
 | 1229/cdfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 50990       | 2026-11-14 | False    |
 | 1229/cefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
