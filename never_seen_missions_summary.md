@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1143
+Count: 1141
 
 # Active never-seen missions
 
-Count: 1038
+Count: 1036
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -16,7 +16,6 @@ Count: 1038
 | 209/ab         | Aanvaring vrachtschip met vlet (Grip 3)            | 6037        | never     | False    |
 | 210/ab         | Aanvaring vrachtschip met kajuitboot (Grip 3)      | 7100        | never     | False    |
 | 326/c          | Brand in landbouwschuur (Grip 1)                   | 25620       | never     | False    |
-| 326/d          | Brand in landbouwschuur (Grip 1)                   | 25620       | never     | False    |
 | 326/e          | Brand in landbouwschuur (Grip 1)                   | 26020       | never     | False    |
 | 326/ab         | Brand in landbouwschuur (Grip 1)                   | 37087       | never     | False    |
 | 326/ac         | Brand in landbouwschuur (Grip 1)                   | 27520       | never     | False    |
@@ -43,7 +42,6 @@ Count: 1038
 | 326/acde       | Brand in landbouwschuur (Grip 1)                   | 29520       | never     | False    |
 | 326/bcde       | Brand in landbouwschuur (Grip 1)                   | 38212       | never     | False    |
 | 326/abcde      | Brand in landbouwschuur (Grip 1)                   | 40587       | never     | False    |
-| 327/b          | Brand in landbouwschuur (Grip 2)                   | 39790       | never     | False    |
 | 327/c          | Brand in landbouwschuur (Grip 2)                   | 36690       | never     | False    |
 | 327/ab         | Brand in landbouwschuur (Grip 2)                   | 53425       | never     | False    |
 | 327/ac         | Brand in landbouwschuur (Grip 2)                   | 49550       | never     | False    |
