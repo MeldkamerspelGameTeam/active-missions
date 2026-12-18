@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1135
+Count: 1134
 
 # Active never-seen missions
 
-Count: 1030
+Count: 1029
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -1002,7 +1002,6 @@ Count: 1030
 | 1263/d         | Dijkdoorbraak                                      | 45990       | never     | False    |
 | 1263/e         | Dijkdoorbraak                                      | 50310       | never     | False    |
 | 1263/f         | Dijkdoorbraak                                      | 46310       | never     | False    |
-| 1263/ab        | Dijkdoorbraak                                      | 47310       | never     | False    |
 | 1263/ac        | Dijkdoorbraak                                      | 60575       | never     | False    |
 | 1263/ad        | Dijkdoorbraak                                      | 47590       | never     | False    |
 | 1263/ae        | Dijkdoorbraak                                      | 51910       | never     | False    |

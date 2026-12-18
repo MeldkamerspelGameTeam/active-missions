@@ -444,7 +444,7 @@ Count: 32
 | 547    | Donkere dagen offensief                                            | 670         | 2026-12-18 | False    |
 | 997    | Kerstdecoratie in brand                                            | 670         | 2026-12-18 | False    |
 | 998    | De slee van de kerstman blokkeert de weg                           | 670         | 2026-12-18 | False    |
-| 999    | Kerstboom gestolen                                                 | 840         | 2026-12-17 | False    |
+| 999    | Kerstboom gestolen                                                 | 840         | 2026-12-18 | False    |
 | 1000   | Kerstcadeau's gestolen in winkelcentrum                            | 670         | 2026-12-18 | False    |
 | 1072   | Kerstman vast in schoorsteen                                       | 1250        | 2026-12-18 | False    |
 | 1073   | Kerstdecoratie op de weg                                           | 500         | 2026-12-18 | False    |
