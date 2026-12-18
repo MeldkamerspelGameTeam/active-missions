@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1134
+Count: 1132
 
 # Active never-seen missions
 
-Count: 1029
+Count: 1027
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -16,7 +16,6 @@ Count: 1029
 | 209/ab         | Aanvaring vrachtschip met vlet (Grip 3)            | 6037        | never     | False    |
 | 210/ab         | Aanvaring vrachtschip met kajuitboot (Grip 3)      | 7100        | never     | False    |
 | 326/c          | Brand in landbouwschuur (Grip 1)                   | 25620       | never     | False    |
-| 326/e          | Brand in landbouwschuur (Grip 1)                   | 26020       | never     | False    |
 | 326/ab         | Brand in landbouwschuur (Grip 1)                   | 37087       | never     | False    |
 | 326/ac         | Brand in landbouwschuur (Grip 1)                   | 27520       | never     | False    |
 | 326/ad         | Brand in landbouwschuur (Grip 1)                   | 27520       | never     | False    |
@@ -87,7 +86,6 @@ Count: 1029
 | 518/ab         | Aanvaring vrachtschip met veerboot (Grip 4)        | 13375       | never     | False    |
 | 519/b          | Aanvaring vrachtschip met passagiersschip (Grip 4) | 16430       | never     | False    |
 | 714/b          | Brand in hooischuur (Grip 1)                       | 25160       | never     | False    |
-| 714/ac         | Brand in hooischuur (Grip 1)                       | 36262       | never     | False    |
 | 841-0          | Aanrijding met zwaar letsel                        | 6740        | never     | False    |
 | 841-0/a        | Aanrijding met zwaar letsel                        | 7140        | never     | False    |
 | 841-0/b        | Aanrijding met zwaar letsel                        | 7540        | never     | False    |
