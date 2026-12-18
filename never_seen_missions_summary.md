@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1130
+Count: 1123
 
 # Active never-seen missions
 
-Count: 1025
+Count: 1018
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -21,7 +21,6 @@ Count: 1025
 | 326/ad         | Brand in landbouwschuur (Grip 1)                   | 27520       | never     | False    |
 | 326/ae         | Brand in landbouwschuur (Grip 1)                   | 27920       | never     | False    |
 | 326/bd         | Brand in landbouwschuur (Grip 1)                   | 35712       | never     | False    |
-| 326/be         | Brand in landbouwschuur (Grip 1)                   | 36212       | never     | False    |
 | 326/cd         | Brand in landbouwschuur (Grip 1)                   | 26420       | never     | False    |
 | 326/ce         | Brand in landbouwschuur (Grip 1)                   | 26820       | never     | False    |
 | 326/de         | Brand in landbouwschuur (Grip 1)                   | 26820       | never     | False    |
@@ -42,10 +41,8 @@ Count: 1025
 | 326/abcde      | Brand in landbouwschuur (Grip 1)                   | 40587       | never     | False    |
 | 327/c          | Brand in landbouwschuur (Grip 2)                   | 36690       | never     | False    |
 | 327/ab         | Brand in landbouwschuur (Grip 2)                   | 53425       | never     | False    |
-| 327/ac         | Brand in landbouwschuur (Grip 2)                   | 49550       | never     | False    |
 | 327/ad         | Brand in landbouwschuur (Grip 2)                   | 49550       | never     | False    |
 | 327/ae         | Brand in landbouwschuur (Grip 2)                   | 50550       | never     | False    |
-| 327/bc         | Brand in landbouwschuur (Grip 2)                   | 40590       | never     | False    |
 | 327/bd         | Brand in landbouwschuur (Grip 2)                   | 40590       | never     | False    |
 | 327/be         | Brand in landbouwschuur (Grip 2)                   | 41390       | never     | False    |
 | 327/ce         | Brand in landbouwschuur (Grip 2)                   | 38290       | never     | False    |
@@ -242,7 +239,6 @@ Count: 1025
 | 929/aef        | Brand in gasverdeelstation                         | 28560       | never     | False    |
 | 929/bcd        | Brand in gasverdeelstation                         | 44325       | never     | False    |
 | 929/bce        | Brand in gasverdeelstation                         | 44137       | never     | False    |
-| 929/bcf        | Brand in gasverdeelstation                         | 44075       | never     | False    |
 | 929/bdf        | Brand in gasverdeelstation                         | 38575       | never     | False    |
 | 929/bef        | Brand in gasverdeelstation                         | 38387       | never     | False    |
 | 929/cdf        | Brand in gasverdeelstation                         | 33110       | never     | False    |
@@ -301,7 +297,6 @@ Count: 1025
 | 1034/abe       | Brand in nucleaire installatie                     | 93075       | never     | False    |
 | 1034/abh       | Brand in nucleaire installatie                     | 92512       | never     | False    |
 | 1034/abi       | Brand in nucleaire installatie                     | 92200       | never     | False    |
-| 1034/ace       | Brand in nucleaire installatie                     | 77910       | never     | False    |
 | 1034/acf       | Brand in nucleaire installatie                     | 77810       | never     | False    |
 | 1034/ach       | Brand in nucleaire installatie                     | 77460       | never     | False    |
 | 1034/aci       | Brand in nucleaire installatie                     | 77210       | never     | False    |
@@ -831,7 +826,6 @@ Count: 1025
 | 1228/abce      | Trein ontspoord na botsing met goederentrein       | 40862       | never     | False    |
 | 1228/abcf      | Trein ontspoord na botsing met goederentrein       | 40862       | never     | False    |
 | 1228/abcg      | Trein ontspoord na botsing met goederentrein       | 40362       | never     | False    |
-| 1228/abch      | Trein ontspoord na botsing met goederentrein       | 52675       | never     | False    |
 | 1228/abde      | Trein ontspoord na botsing met goederentrein       | 31540       | never     | False    |
 | 1228/abdf      | Trein ontspoord na botsing met goederentrein       | 31540       | never     | False    |
 | 1228/abdg      | Trein ontspoord na botsing met goederentrein       | 31140       | never     | False    |
@@ -955,7 +949,6 @@ Count: 1025
 | 1229/c         | Dieseltrein met gevaarlijke stoffen ontspoord      | 32990       | never     | False    |
 | 1229/d         | Dieseltrein met gevaarlijke stoffen ontspoord      | 32690       | never     | False    |
 | 1229/ag        | Dieseltrein met gevaarlijke stoffen ontspoord      | 42390       | never     | False    |
-| 1229/bg        | Dieseltrein met gevaarlijke stoffen ontspoord      | 55675       | never     | False    |
 | 1229/cd        | Dieseltrein met gevaarlijke stoffen ontspoord      | 34690       | never     | False    |
 | 1229/ce        | Dieseltrein met gevaarlijke stoffen ontspoord      | 34790       | never     | False    |
 | 1229/dg        | Dieseltrein met gevaarlijke stoffen ontspoord      | 43290       | never     | False    |

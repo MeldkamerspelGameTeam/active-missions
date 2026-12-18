@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 277
+Count: 275
 
 # Active old-seen missions
 
-Count: 195
+Count: 193
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -148,7 +148,6 @@ Count: 195
 | 1228/cdfg     | Trein ontspoord na botsing met goederentrein  | 43112       | 2026-09-24 | False    |
 | 1228/dfgh     | Trein ontspoord na botsing met goederentrein  | 42990       | 2026-08-11 | False    |
 | 1228/abcdg    | Trein ontspoord na botsing met goederentrein  | 42612       | 2026-11-15 | False    |
-| 1228/abcfg    | Trein ontspoord na botsing met goederentrein  | 42862       | 2026-09-27 | False    |
 | 1228/abdfg    | Trein ontspoord na botsing met goederentrein  | 33140       | 2026-08-23 | False    |
 | 1228/bcdfg    | Trein ontspoord na botsing met goederentrein  | 44112       | 2026-08-18 | False    |
 | 1228/bcdfh    | Trein ontspoord na botsing met goederentrein  | 56425       | 2026-08-26 | False    |
@@ -191,7 +190,6 @@ Count: 195
 | 1229/dfg      | Dieseltrein met gevaarlijke stoffen ontspoord | 48990       | 2026-10-07 | False    |
 | 1229/efg      | Dieseltrein met gevaarlijke stoffen ontspoord | 49090       | 2026-10-25 | False    |
 | 1229/abdg     | Dieseltrein met gevaarlijke stoffen ontspoord | 58800       | 2026-11-10 | False    |
-| 1229/abef     | Dieseltrein met gevaarlijke stoffen ontspoord | 52800       | 2026-08-09 | False    |
 | 1229/acdg     | Dieseltrein met gevaarlijke stoffen ontspoord | 46090       | 2026-08-27 | False    |
 | 1229/aceg     | Dieseltrein met gevaarlijke stoffen ontspoord | 46190       | 2026-11-01 | False    |
 | 1229/acfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 50090       | 2026-09-29 | False    |
