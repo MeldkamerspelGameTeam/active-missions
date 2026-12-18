@@ -1824,7 +1824,7 @@
   "1030/ade": "newly_discovered",
   "1030/ae": "newly_active",
   "1030/b": "newly_active",
-  "1030/bc": "old_seen",
+  "1030/bc": "back_active",
   "1030/bcd": "back_active",
   "1030/bcde": "newly_discovered",
   "1030/bce": "newly_discovered",
