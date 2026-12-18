@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1138
+Count: 1137
 
 # Active never-seen missions
 
-Count: 1033
+Count: 1032
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -88,7 +88,6 @@ Count: 1033
 | 519/b          | Aanvaring vrachtschip met passagiersschip (Grip 4) | 16430       | never     | False    |
 | 714/b          | Brand in hooischuur (Grip 1)                       | 25160       | never     | False    |
 | 714/ac         | Brand in hooischuur (Grip 1)                       | 36262       | never     | False    |
-| 714/bc         | Brand in hooischuur (Grip 1)                       | 26860       | never     | False    |
 | 841-0          | Aanrijding met zwaar letsel                        | 6740        | never     | False    |
 | 841-0/a        | Aanrijding met zwaar letsel                        | 7140        | never     | False    |
 | 841-0/b        | Aanrijding met zwaar letsel                        | 7540        | never     | False    |

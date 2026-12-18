@@ -1,207 +1,209 @@
 # Old seen missions (older than 30 days)
 
-Count: 276
+Count: 278
 
 # Active old-seen missions
 
-Count: 194
+Count: 196
 
-| ID           | Name                                          | Avg Credits | Last Seen  | Inactive |
-| ------------ | --------------------------------------------- | ----------: | ---------- | -------- |
-| 59           | Brand in opslagloods                          | 13710       | 2026-10-13 | False    |
-| 145          | Natuurbrand                                   | 70194       | 2026-10-03 | False    |
-| 181/a        | Verkeersongeval met beknelling                | 2890        | 2026-08-14 | False    |
-| 183/a        | Paard in sloot                                | 1700        | 2026-11-09 | False    |
-| 183/b        | Paard in sloot                                | 1600        | 2026-11-13 | False    |
-| 207          | Personenauto te water                         | 3680        | 2026-11-04 | False    |
-| 234          | Vliegtuig neergestort                         | 15120       | 2026-10-13 | False    |
-| 252/a        | Vrachtwagen te water                          | 4630        | 2026-07-28 | False    |
-| 312/abc      | Lekkende goederenwagon (Groot)                | 7870        | 2026-11-08 | False    |
-| 347          | Brand bij afvalverwerker                      | 17500       | 2026-10-13 | False    |
-| 435          | Lekkende tankwagen                            | 6660        | 2026-10-03 | False    |
-| 509          | Brand in fabriekshal                          | 9930        | 2026-07-28 | False    |
-| 518          | Aanvaring vrachtschip met veerboot (Grip 4)   | 9200        | 2026-10-26 | False    |
-| 592          | Brand op bedrijventerrein                     | 12540       | 2026-11-09 | False    |
-| 763/a        | Toezicht bij manifestatie                     | 5515        | 2026-11-04 | False    |
-| 787/abc      | Persoon bekneld in gierput                    | 7110        | 2026-11-01 | False    |
-| 801/a        | Groep kitesurfers in problemen                | 4790        | 2026-11-14 | False    |
-| 885/ac       | Brand in vuurwerkopslag                       | 54670       | 2026-11-14 | False    |
-| 885/ad       | Brand in vuurwerkopslag                       | 50120       | 2026-10-31 | False    |
-| 885/ae       | Brand in vuurwerkopslag                       | 50270       | 2026-10-06 | False    |
-| 885/af       | Brand in vuurwerkopslag                       | 50670       | 2026-11-09 | False    |
-| 885/bd       | Brand in vuurwerkopslag                       | 65337       | 2026-10-12 | False    |
-| 885/be       | Brand in vuurwerkopslag                       | 65525       | 2026-10-05 | False    |
-| 885/cf       | Brand in vuurwerkopslag                       | 55070       | 2026-10-31 | False    |
-| 885/de       | Brand in vuurwerkopslag                       | 50120       | 2026-10-30 | False    |
-| 885/df       | Brand in vuurwerkopslag                       | 50520       | 2026-11-02 | False    |
-| 885/abc      | Brand in vuurwerkopslag                       | 72025       | 2026-11-07 | False    |
-| 885/abf      | Brand in vuurwerkopslag                       | 67025       | 2026-07-30 | False    |
-| 885/adf      | Brand in vuurwerkopslag                       | 51320       | 2026-09-06 | False    |
-| 885/bce      | Brand in vuurwerkopslag                       | 72025       | 2026-08-07 | False    |
-| 885/acdf     | Brand in vuurwerkopslag                       | 56520       | 2026-09-05 | False    |
-| 885/acef     | Brand in vuurwerkopslag                       | 56670       | 2026-07-09 | False    |
-| 885/cdef     | Brand in vuurwerkopslag                       | 56520       | 2026-07-16 | False    |
-| 897-0/a      | Rellen na stadsderby                          | 17355       | 2026-08-27 | False    |
-| 901/b        | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
-| 901/d        | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
-| 901/ab       | Trein ontspoord                               | 25720       | 2026-08-14 | False    |
-| 901/cf       | Trein ontspoord                               | 36087       | 2026-08-17 | False    |
-| 901/abc      | Trein ontspoord                               | 35837       | 2026-08-06 | False    |
-| 901/abf      | Trein ontspoord                               | 27520       | 2026-10-27 | False    |
-| 901/acd      | Trein ontspoord                               | 37087       | 2026-10-25 | False    |
-| 901/adf      | Trein ontspoord                               | 28520       | 2026-10-25 | False    |
-| 901/aef      | Trein ontspoord                               | 27720       | 2026-11-13 | False    |
-| 901/bcf      | Trein ontspoord                               | 37087       | 2026-10-12 | False    |
-| 901/cde      | Trein ontspoord                               | 37337       | 2026-10-18 | False    |
-| 901/cdf      | Trein ontspoord                               | 38337       | 2026-08-08 | False    |
-| 901/cef      | Trein ontspoord                               | 37337       | 2026-08-28 | False    |
-| 901/abce     | Trein ontspoord                               | 37087       | 2026-09-22 | False    |
-| 901/abde     | Trein ontspoord                               | 28520       | 2026-10-26 | False    |
-| 901/abdf     | Trein ontspoord                               | 29320       | 2026-11-01 | False    |
-| 901/abef     | Trein ontspoord                               | 28520       | 2026-09-27 | False    |
-| 901/acde     | Trein ontspoord                               | 38337       | 2026-09-20 | False    |
-| 901/acef     | Trein ontspoord                               | 38337       | 2026-09-11 | False    |
-| 901/bcde     | Trein ontspoord                               | 38337       | 2026-08-06 | False    |
-| 901/bceg     | Trein ontspoord                               | 49587       | 2026-08-26 | False    |
-| 901/bcfg     | Trein ontspoord                               | 50587       | 2026-11-11 | False    |
-| 901/bdef     | Trein ontspoord                               | 29520       | 2026-10-04 | False    |
-| 901/bdeg     | Trein ontspoord                               | 38520       | 2026-08-09 | False    |
-| 901/cdef     | Trein ontspoord                               | 39587       | 2026-10-11 | False    |
-| 901/abdef    | Trein ontspoord                               | 30320       | 2026-11-16 | False    |
-| 901/bdefg    | Trein ontspoord                               | 40320       | 2026-09-23 | False    |
-| 901/acdefg   | Trein ontspoord                               | 54087       | 2026-11-11 | False    |
-| 929/ab       | Brand in gasverdeelstation                    | 37825       | 2026-10-05 | False    |
-| 929/ac       | Brand in gasverdeelstation                    | 32510       | 2026-11-16 | False    |
-| 929/ad       | Brand in gasverdeelstation                    | 28110       | 2026-10-07 | False    |
-| 929/ae       | Brand in gasverdeelstation                    | 27960       | 2026-11-13 | False    |
-| 929/bd       | Brand in gasverdeelstation                    | 37825       | 2026-10-07 | False    |
-| 929/be       | Brand in gasverdeelstation                    | 37637       | 2026-11-13 | False    |
-| 929/ce       | Brand in gasverdeelstation                    | 32360       | 2026-10-31 | False    |
-| 929/abc      | Brand in gasverdeelstation                    | 44325       | 2026-07-12 | False    |
-| 929/abd      | Brand in gasverdeelstation                    | 38825       | 2026-08-05 | False    |
-| 929/abe      | Brand in gasverdeelstation                    | 38637       | 2026-09-02 | False    |
-| 929/acd      | Brand in gasverdeelstation                    | 33310       | 2026-11-15 | False    |
-| 929/ace      | Brand in gasverdeelstation                    | 33160       | 2026-08-14 | False    |
-| 929/bde      | Brand in gasverdeelstation                    | 38637       | 2026-07-21 | False    |
-| 929/cde      | Brand in gasverdeelstation                    | 33160       | 2026-10-02 | False    |
-| 942/ab       | Schoolbus te water                            | 5750        | 2026-10-16 | False    |
-| 974/a        | Ontspoorde tram botst tegen gebouw            | 20230       | 2026-10-28 | False    |
-| 974/c        | Ontspoorde tram botst tegen gebouw            | 20430       | 2026-11-15 | False    |
-| 974/ad       | Ontspoorde tram botst tegen gebouw            | 26730       | 2026-08-22 | False    |
-| 980          | Uit de hand gelopen manifestatie              | 45080       | 2026-09-17 | False    |
-| 1030/ad      | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
-| 1030/bc      | Brand bij papierrecyclaar                     | 64137       | 2026-10-31 | False    |
-| 1030/abd     | Brand bij papierrecyclaar                     | 56887       | 2026-11-07 | False    |
-| 1034/ad      | Brand in nucleaire installatie                | 71610       | 2026-10-10 | False    |
-| 1034/ag      | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
-| 1034/bd      | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
-| 1034/bf      | Brand in nucleaire installatie                | 91950       | 2026-09-13 | False    |
-| 1034/cd      | Brand in nucleaire installatie                | 77210       | 2026-11-11 | False    |
-| 1034/cf      | Brand in nucleaire installatie                | 77010       | 2026-11-16 | False    |
-| 1034/dg      | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
-| 1034/abf     | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
-| 1034/ade     | Brand in nucleaire installatie                | 72910       | 2026-07-11 | False    |
-| 1034/adf     | Brand in nucleaire installatie                | 72810       | 2026-11-15 | False    |
-| 1034/afh     | Brand in nucleaire installatie                | 72260       | 2026-08-13 | False    |
-| 1034/agh     | Brand in nucleaire installatie                | 72660       | 2026-10-05 | False    |
-| 1034/bce     | Brand in nucleaire installatie                | 100075      | 2026-10-05 | False    |
-| 1034/bch     | Brand in nucleaire installatie                | 99512       | 2026-07-13 | False    |
-| 1034/bde     | Brand in nucleaire installatie                | 93825       | 2026-10-25 | False    |
-| 1034/bdf     | Brand in nucleaire installatie                | 93700       | 2026-08-07 | False    |
-| 1034/bdh     | Brand in nucleaire installatie                | 93262       | 2026-09-27 | False    |
-| 1034/bef     | Brand in nucleaire installatie                | 93575       | 2026-10-17 | False    |
-| 1034/beh     | Brand in nucleaire installatie                | 93137       | 2026-10-06 | False    |
-| 1034/cef     | Brand in nucleaire installatie                | 78310       | 2026-07-25 | False    |
-| 1034/def     | Brand in nucleaire installatie                | 73310       | 2026-08-16 | False    |
-| 1034/efh     | Brand in nucleaire installatie                | 72760       | 2026-10-29 | False    |
-| 1034/fgh     | Brand in nucleaire installatie                | 73060       | 2026-10-02 | False    |
-| 1034/abcg    | Brand in nucleaire installatie                | 101450      | 2026-10-07 | False    |
-| 1034/abde    | Brand in nucleaire installatie                | 94825       | 2026-09-15 | False    |
-| 1034/abeh    | Brand in nucleaire installatie                | 94137       | 2026-08-27 | False    |
-| 1034/aceh    | Brand in nucleaire installatie                | 78760       | 2026-07-30 | False    |
-| 1034/acfg    | Brand in nucleaire installatie                | 79410       | 2026-08-26 | False    |
-| 1034/cdfg    | Brand in nucleaire installatie                | 80010       | 2026-09-27 | False    |
-| 1034/acegh   | Brand in nucleaire installatie                | 80360       | 2026-10-28 | False    |
-| 1104/ab      | Aanrijding trein & betonmixer                 | 22662       | 2026-11-02 | False    |
-| 1104/ad      | Aanrijding trein & betonmixer                 | 15780       | 2026-10-30 | False    |
-| 1104/bc      | Aanrijding trein & betonmixer                 | 22912       | 2026-11-14 | False    |
-| 1104/cde     | Aanrijding trein & betonmixer                 | 22680       | 2026-11-06 | False    |
-| 1104/abde    | Aanrijding trein & betonmixer                 | 31787       | 2026-11-11 | False    |
-| 1202/b       | Brand in ziekenhuis (Grip 1)                  | 13380       | 2026-08-13 | False    |
-| 1203/b       | Brand in ziekenhuis (Grip 2)                  | 20850       | 2026-08-27 | False    |
-| 1203/ab      | Brand in ziekenhuis (Grip 2)                  | 28562       | 2026-10-03 | False    |
-| 1203/bc      | Brand in ziekenhuis (Grip 2)                  | 21650       | 2026-10-05 | False    |
-| 1207/b       | Brand in station (Grip 2)                     | 42760       | 2026-07-12 | False    |
-| 1228/ac      | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-08-06 | False    |
-| 1228/bd      | Trein ontspoord na botsing met goederentrein  | 28740       | 2026-11-12 | False    |
-| 1228/bf      | Trein ontspoord na botsing met goederentrein  | 28940       | 2026-08-26 | False    |
-| 1228/cg      | Trein ontspoord na botsing met goederentrein  | 38362       | 2026-11-11 | False    |
-| 1228/df      | Trein ontspoord na botsing met goederentrein  | 29940       | 2026-10-23 | False    |
-| 1228/dg      | Trein ontspoord na botsing met goederentrein  | 29540       | 2026-09-27 | False    |
-| 1228/bdf     | Trein ontspoord na botsing met goederentrein  | 30740       | 2026-09-25 | False    |
-| 1228/bdg     | Trein ontspoord na botsing met goederentrein  | 30340       | 2026-08-06 | False    |
-| 1228/cdf     | Trein ontspoord na botsing met goederentrein  | 41112       | 2026-07-30 | False    |
-| 1228/cfh     | Trein ontspoord na botsing met goederentrein  | 53175       | 2026-09-08 | False    |
-| 1228/acfg    | Trein ontspoord na botsing met goederentrein  | 41862       | 2026-10-28 | False    |
-| 1228/bdfg    | Trein ontspoord na botsing met goederentrein  | 32340       | 2026-10-21 | False    |
-| 1228/befg    | Trein ontspoord na botsing met goederentrein  | 32540       | 2026-08-06 | False    |
-| 1228/cdfg    | Trein ontspoord na botsing met goederentrein  | 43112       | 2026-09-24 | False    |
-| 1228/dfgh    | Trein ontspoord na botsing met goederentrein  | 42990       | 2026-08-11 | False    |
-| 1228/abcdg   | Trein ontspoord na botsing met goederentrein  | 42612       | 2026-11-15 | False    |
-| 1228/abcfg   | Trein ontspoord na botsing met goederentrein  | 42862       | 2026-09-27 | False    |
-| 1228/abdfg   | Trein ontspoord na botsing met goederentrein  | 33140       | 2026-08-23 | False    |
-| 1228/bcdfg   | Trein ontspoord na botsing met goederentrein  | 44112       | 2026-08-18 | False    |
-| 1228/bcdfh   | Trein ontspoord na botsing met goederentrein  | 56425       | 2026-08-26 | False    |
-| 1228/bdefg   | Trein ontspoord na botsing met goederentrein  | 34340       | 2026-08-04 | False    |
-| 1228/cdfgh   | Trein ontspoord na botsing met goederentrein  | 57425       | 2026-11-01 | False    |
-| 1228/abcdfh  | Trein ontspoord na botsing met goederentrein  | 57425       | 2026-10-30 | False    |
-| 1228/bcdefg  | Trein ontspoord na botsing met goederentrein  | 46612       | 2026-08-04 | False    |
-| 1228/bcdefh  | Trein ontspoord na botsing met goederentrein  | 58925       | 2026-09-12 | False    |
-| 1228/abcdefh | Trein ontspoord na botsing met goederentrein  | 59925       | 2026-10-31 | False    |
-| 1228/bcdefgh | Trein ontspoord na botsing met goederentrein  | 60925       | 2026-09-19 | False    |
-| 1229/e       | Dieseltrein met gevaarlijke stoffen ontspoord | 32790       | 2026-08-15 | False    |
-| 1229/ac      | Dieseltrein met gevaarlijke stoffen ontspoord | 33790       | 2026-08-29 | False    |
-| 1229/ad      | Dieseltrein met gevaarlijke stoffen ontspoord | 33490       | 2026-08-17 | False    |
-| 1229/ae      | Dieseltrein met gevaarlijke stoffen ontspoord | 33590       | 2026-08-19 | False    |
-| 1229/af      | Dieseltrein met gevaarlijke stoffen ontspoord | 37490       | 2026-10-28 | False    |
-| 1229/bd      | Dieseltrein met gevaarlijke stoffen ontspoord | 44550       | 2026-09-17 | False    |
-| 1229/be      | Dieseltrein met gevaarlijke stoffen ontspoord | 44675       | 2026-08-07 | False    |
-| 1229/de      | Dieseltrein met gevaarlijke stoffen ontspoord | 34490       | 2026-07-25 | False    |
-| 1229/df      | Dieseltrein met gevaarlijke stoffen ontspoord | 38390       | 2026-08-16 | False    |
-| 1229/ef      | Dieseltrein met gevaarlijke stoffen ontspoord | 38490       | 2026-10-28 | False    |
-| 1229/abd     | Dieseltrein met gevaarlijke stoffen ontspoord | 45550       | 2026-09-14 | False    |
-| 1229/abg     | Dieseltrein met gevaarlijke stoffen ontspoord | 56675       | 2026-10-13 | False    |
-| 1229/acd     | Dieseltrein met gevaarlijke stoffen ontspoord | 35490       | 2026-08-23 | False    |
-| 1229/ade     | Dieseltrein met gevaarlijke stoffen ontspoord | 35290       | 2026-09-14 | False    |
-| 1229/adf     | Dieseltrein met gevaarlijke stoffen ontspoord | 39190       | 2026-10-05 | False    |
-| 1229/adg     | Dieseltrein met gevaarlijke stoffen ontspoord | 44090       | 2026-11-03 | False    |
-| 1229/afg     | Dieseltrein met gevaarlijke stoffen ontspoord | 48090       | 2026-11-05 | False    |
-| 1229/bcd     | Dieseltrein met gevaarlijke stoffen ontspoord | 47050       | 2026-08-21 | False    |
-| 1229/bce     | Dieseltrein met gevaarlijke stoffen ontspoord | 47175       | 2026-11-15 | False    |
-| 1229/bcf     | Dieseltrein met gevaarlijke stoffen ontspoord | 52050       | 2026-11-12 | False    |
-| 1229/bde     | Dieseltrein met gevaarlijke stoffen ontspoord | 46800       | 2026-11-09 | False    |
-| 1229/bef     | Dieseltrein met gevaarlijke stoffen ontspoord | 51800       | 2026-10-21 | False    |
-| 1229/beg     | Dieseltrein met gevaarlijke stoffen ontspoord | 57925       | 2026-11-08 | False    |
-| 1229/bfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 62800       | 2026-10-02 | False    |
-| 1229/cdf     | Dieseltrein met gevaarlijke stoffen ontspoord | 40390       | 2026-10-31 | False    |
-| 1229/cef     | Dieseltrein met gevaarlijke stoffen ontspoord | 40490       | 2026-08-18 | False    |
-| 1229/ceg     | Dieseltrein met gevaarlijke stoffen ontspoord | 45390       | 2026-09-22 | False    |
-| 1229/def     | Dieseltrein met gevaarlijke stoffen ontspoord | 40190       | 2026-08-01 | False    |
-| 1229/dfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 48990       | 2026-10-07 | False    |
-| 1229/efg     | Dieseltrein met gevaarlijke stoffen ontspoord | 49090       | 2026-10-25 | False    |
-| 1229/abdg    | Dieseltrein met gevaarlijke stoffen ontspoord | 58800       | 2026-11-10 | False    |
-| 1229/abef    | Dieseltrein met gevaarlijke stoffen ontspoord | 52800       | 2026-08-09 | False    |
-| 1229/acdg    | Dieseltrein met gevaarlijke stoffen ontspoord | 46090       | 2026-08-27 | False    |
-| 1229/aceg    | Dieseltrein met gevaarlijke stoffen ontspoord | 46190       | 2026-11-01 | False    |
-| 1229/acfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 50090       | 2026-09-29 | False    |
-| 1229/bdeg    | Dieseltrein met gevaarlijke stoffen ontspoord | 60050       | 2026-11-16 | False    |
-| 1229/bdfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 64925       | 2026-11-06 | False    |
-| 1229/cdfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 50990       | 2026-11-14 | False    |
-| 1229/cefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
-| 1229/bcefg   | Dieseltrein met gevaarlijke stoffen ontspoord | 67550       | 2026-11-14 | False    |
-| 1246/c       | Rietkapbrand (Grip 2)                         | 20510       | 2026-11-05 | False    |
-| 1251/c       | Blikseminslag rietenkap (Grip 2)              | 21560       | 2026-11-09 | False    |
-| 1259/ab      | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
+| ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
+| ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
+| 59            | Brand in opslagloods                          | 13710       | 2026-10-13 | False    |
+| 145           | Natuurbrand                                   | 70194       | 2026-10-03 | False    |
+| 181/a         | Verkeersongeval met beknelling                | 2890        | 2026-08-14 | False    |
+| 183/a         | Paard in sloot                                | 1700        | 2026-11-09 | False    |
+| 183/b         | Paard in sloot                                | 1600        | 2026-11-13 | False    |
+| 207           | Personenauto te water                         | 3680        | 2026-11-04 | False    |
+| 234           | Vliegtuig neergestort                         | 15120       | 2026-10-13 | False    |
+| 252/a         | Vrachtwagen te water                          | 4630        | 2026-07-28 | False    |
+| 312/abc       | Lekkende goederenwagon (Groot)                | 7870        | 2026-11-08 | False    |
+| 347           | Brand bij afvalverwerker                      | 17500       | 2026-10-13 | False    |
+| 435           | Lekkende tankwagen                            | 6660        | 2026-10-03 | False    |
+| 509           | Brand in fabriekshal                          | 9930        | 2026-07-28 | False    |
+| 518           | Aanvaring vrachtschip met veerboot (Grip 4)   | 9200        | 2026-10-26 | False    |
+| 592           | Brand op bedrijventerrein                     | 12540       | 2026-11-09 | False    |
+| 763/a         | Toezicht bij manifestatie                     | 5515        | 2026-11-04 | False    |
+| 787/abc       | Persoon bekneld in gierput                    | 7110        | 2026-11-01 | False    |
+| 801/a         | Groep kitesurfers in problemen                | 4790        | 2026-11-14 | False    |
+| 885/ac        | Brand in vuurwerkopslag                       | 54670       | 2026-11-14 | False    |
+| 885/ad        | Brand in vuurwerkopslag                       | 50120       | 2026-10-31 | False    |
+| 885/ae        | Brand in vuurwerkopslag                       | 50270       | 2026-10-06 | False    |
+| 885/af        | Brand in vuurwerkopslag                       | 50670       | 2026-11-09 | False    |
+| 885/bd        | Brand in vuurwerkopslag                       | 65337       | 2026-10-12 | False    |
+| 885/be        | Brand in vuurwerkopslag                       | 65525       | 2026-10-05 | False    |
+| 885/cd        | Brand in vuurwerkopslag                       | 54520       | 2026-11-17 | False    |
+| 885/cf        | Brand in vuurwerkopslag                       | 55070       | 2026-10-31 | False    |
+| 885/de        | Brand in vuurwerkopslag                       | 50120       | 2026-10-30 | False    |
+| 885/df        | Brand in vuurwerkopslag                       | 50520       | 2026-11-02 | False    |
+| 885/abc       | Brand in vuurwerkopslag                       | 72025       | 2026-11-07 | False    |
+| 885/abf       | Brand in vuurwerkopslag                       | 67025       | 2026-07-30 | False    |
+| 885/adf       | Brand in vuurwerkopslag                       | 51320       | 2026-09-06 | False    |
+| 885/bce       | Brand in vuurwerkopslag                       | 72025       | 2026-08-07 | False    |
+| 885/acdf      | Brand in vuurwerkopslag                       | 56520       | 2026-09-05 | False    |
+| 885/acef      | Brand in vuurwerkopslag                       | 56670       | 2026-07-09 | False    |
+| 885/cdef      | Brand in vuurwerkopslag                       | 56520       | 2026-07-16 | False    |
+| 897-0/a       | Rellen na stadsderby                          | 17355       | 2026-08-27 | False    |
+| 901/b         | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
+| 901/d         | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
+| 901/ab        | Trein ontspoord                               | 25720       | 2026-08-14 | False    |
+| 901/cf        | Trein ontspoord                               | 36087       | 2026-08-17 | False    |
+| 901/abc       | Trein ontspoord                               | 35837       | 2026-08-06 | False    |
+| 901/abf       | Trein ontspoord                               | 27520       | 2026-10-27 | False    |
+| 901/acd       | Trein ontspoord                               | 37087       | 2026-10-25 | False    |
+| 901/adf       | Trein ontspoord                               | 28520       | 2026-10-25 | False    |
+| 901/aef       | Trein ontspoord                               | 27720       | 2026-11-13 | False    |
+| 901/bcf       | Trein ontspoord                               | 37087       | 2026-10-12 | False    |
+| 901/cde       | Trein ontspoord                               | 37337       | 2026-10-18 | False    |
+| 901/cdf       | Trein ontspoord                               | 38337       | 2026-08-08 | False    |
+| 901/cef       | Trein ontspoord                               | 37337       | 2026-08-28 | False    |
+| 901/abce      | Trein ontspoord                               | 37087       | 2026-09-22 | False    |
+| 901/abde      | Trein ontspoord                               | 28520       | 2026-10-26 | False    |
+| 901/abdf      | Trein ontspoord                               | 29320       | 2026-11-01 | False    |
+| 901/abef      | Trein ontspoord                               | 28520       | 2026-09-27 | False    |
+| 901/acde      | Trein ontspoord                               | 38337       | 2026-09-20 | False    |
+| 901/acef      | Trein ontspoord                               | 38337       | 2026-09-11 | False    |
+| 901/bcde      | Trein ontspoord                               | 38337       | 2026-08-06 | False    |
+| 901/bceg      | Trein ontspoord                               | 49587       | 2026-08-26 | False    |
+| 901/bcfg      | Trein ontspoord                               | 50587       | 2026-11-11 | False    |
+| 901/bdef      | Trein ontspoord                               | 29520       | 2026-10-04 | False    |
+| 901/bdeg      | Trein ontspoord                               | 38520       | 2026-08-09 | False    |
+| 901/cdef      | Trein ontspoord                               | 39587       | 2026-10-11 | False    |
+| 901/abdef     | Trein ontspoord                               | 30320       | 2026-11-16 | False    |
+| 901/bdefg     | Trein ontspoord                               | 40320       | 2026-09-23 | False    |
+| 901/acdefg    | Trein ontspoord                               | 54087       | 2026-11-11 | False    |
+| 929/ab        | Brand in gasverdeelstation                    | 37825       | 2026-10-05 | False    |
+| 929/ac        | Brand in gasverdeelstation                    | 32510       | 2026-11-16 | False    |
+| 929/ad        | Brand in gasverdeelstation                    | 28110       | 2026-10-07 | False    |
+| 929/ae        | Brand in gasverdeelstation                    | 27960       | 2026-11-13 | False    |
+| 929/bd        | Brand in gasverdeelstation                    | 37825       | 2026-10-07 | False    |
+| 929/be        | Brand in gasverdeelstation                    | 37637       | 2026-11-13 | False    |
+| 929/ce        | Brand in gasverdeelstation                    | 32360       | 2026-10-31 | False    |
+| 929/abc       | Brand in gasverdeelstation                    | 44325       | 2026-07-12 | False    |
+| 929/abd       | Brand in gasverdeelstation                    | 38825       | 2026-08-05 | False    |
+| 929/abe       | Brand in gasverdeelstation                    | 38637       | 2026-09-02 | False    |
+| 929/acd       | Brand in gasverdeelstation                    | 33310       | 2026-11-15 | False    |
+| 929/ace       | Brand in gasverdeelstation                    | 33160       | 2026-08-14 | False    |
+| 929/bde       | Brand in gasverdeelstation                    | 38637       | 2026-07-21 | False    |
+| 929/cde       | Brand in gasverdeelstation                    | 33160       | 2026-10-02 | False    |
+| 942/ab        | Schoolbus te water                            | 5750        | 2026-10-16 | False    |
+| 974/a         | Ontspoorde tram botst tegen gebouw            | 20230       | 2026-10-28 | False    |
+| 974/c         | Ontspoorde tram botst tegen gebouw            | 20430       | 2026-11-15 | False    |
+| 974/ad        | Ontspoorde tram botst tegen gebouw            | 26730       | 2026-08-22 | False    |
+| 980           | Uit de hand gelopen manifestatie              | 45080       | 2026-09-17 | False    |
+| 1030/ad       | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
+| 1030/bc       | Brand bij papierrecyclaar                     | 64137       | 2026-10-31 | False    |
+| 1030/bd       | Brand bij papierrecyclaar                     | 55887       | 2026-11-17 | False    |
+| 1030/abd      | Brand bij papierrecyclaar                     | 56887       | 2026-11-07 | False    |
+| 1034/ad       | Brand in nucleaire installatie                | 71610       | 2026-10-10 | False    |
+| 1034/ag       | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
+| 1034/bd       | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
+| 1034/bf       | Brand in nucleaire installatie                | 91950       | 2026-09-13 | False    |
+| 1034/cd       | Brand in nucleaire installatie                | 77210       | 2026-11-11 | False    |
+| 1034/cf       | Brand in nucleaire installatie                | 77010       | 2026-11-16 | False    |
+| 1034/dg       | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
+| 1034/abf      | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
+| 1034/ade      | Brand in nucleaire installatie                | 72910       | 2026-07-11 | False    |
+| 1034/adf      | Brand in nucleaire installatie                | 72810       | 2026-11-15 | False    |
+| 1034/afh      | Brand in nucleaire installatie                | 72260       | 2026-08-13 | False    |
+| 1034/agh      | Brand in nucleaire installatie                | 72660       | 2026-10-05 | False    |
+| 1034/bce      | Brand in nucleaire installatie                | 100075      | 2026-10-05 | False    |
+| 1034/bch      | Brand in nucleaire installatie                | 99512       | 2026-07-13 | False    |
+| 1034/bde      | Brand in nucleaire installatie                | 93825       | 2026-10-25 | False    |
+| 1034/bdf      | Brand in nucleaire installatie                | 93700       | 2026-08-07 | False    |
+| 1034/bdh      | Brand in nucleaire installatie                | 93262       | 2026-09-27 | False    |
+| 1034/bef      | Brand in nucleaire installatie                | 93575       | 2026-10-17 | False    |
+| 1034/beh      | Brand in nucleaire installatie                | 93137       | 2026-10-06 | False    |
+| 1034/def      | Brand in nucleaire installatie                | 73310       | 2026-08-16 | False    |
+| 1034/efh      | Brand in nucleaire installatie                | 72760       | 2026-10-29 | False    |
+| 1034/fgh      | Brand in nucleaire installatie                | 73060       | 2026-10-02 | False    |
+| 1034/abcg     | Brand in nucleaire installatie                | 101450      | 2026-10-07 | False    |
+| 1034/abde     | Brand in nucleaire installatie                | 94825       | 2026-09-15 | False    |
+| 1034/abeh     | Brand in nucleaire installatie                | 94137       | 2026-08-27 | False    |
+| 1034/aceh     | Brand in nucleaire installatie                | 78760       | 2026-07-30 | False    |
+| 1034/acfg     | Brand in nucleaire installatie                | 79410       | 2026-08-26 | False    |
+| 1034/cdfg     | Brand in nucleaire installatie                | 80010       | 2026-09-27 | False    |
+| 1034/acegh    | Brand in nucleaire installatie                | 80360       | 2026-10-28 | False    |
+| 1104/ab       | Aanrijding trein & betonmixer                 | 22662       | 2026-11-02 | False    |
+| 1104/ad       | Aanrijding trein & betonmixer                 | 15780       | 2026-10-30 | False    |
+| 1104/bc       | Aanrijding trein & betonmixer                 | 22912       | 2026-11-14 | False    |
+| 1104/cde      | Aanrijding trein & betonmixer                 | 22680       | 2026-11-06 | False    |
+| 1104/abde     | Aanrijding trein & betonmixer                 | 31787       | 2026-11-11 | False    |
+| 1202/b        | Brand in ziekenhuis (Grip 1)                  | 13380       | 2026-08-13 | False    |
+| 1203/b        | Brand in ziekenhuis (Grip 2)                  | 20850       | 2026-08-27 | False    |
+| 1203/ab       | Brand in ziekenhuis (Grip 2)                  | 28562       | 2026-10-03 | False    |
+| 1203/bc       | Brand in ziekenhuis (Grip 2)                  | 21650       | 2026-10-05 | False    |
+| 1207/b        | Brand in station (Grip 2)                     | 42760       | 2026-07-12 | False    |
+| 1228/ac       | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-08-06 | False    |
+| 1228/bd       | Trein ontspoord na botsing met goederentrein  | 28740       | 2026-11-12 | False    |
+| 1228/bf       | Trein ontspoord na botsing met goederentrein  | 28940       | 2026-08-26 | False    |
+| 1228/cg       | Trein ontspoord na botsing met goederentrein  | 38362       | 2026-11-11 | False    |
+| 1228/df       | Trein ontspoord na botsing met goederentrein  | 29940       | 2026-10-23 | False    |
+| 1228/dg       | Trein ontspoord na botsing met goederentrein  | 29540       | 2026-09-27 | False    |
+| 1228/bdf      | Trein ontspoord na botsing met goederentrein  | 30740       | 2026-09-25 | False    |
+| 1228/bdg      | Trein ontspoord na botsing met goederentrein  | 30340       | 2026-08-06 | False    |
+| 1228/cdf      | Trein ontspoord na botsing met goederentrein  | 41112       | 2026-07-30 | False    |
+| 1228/cfh      | Trein ontspoord na botsing met goederentrein  | 53175       | 2026-09-08 | False    |
+| 1228/acfg     | Trein ontspoord na botsing met goederentrein  | 41862       | 2026-10-28 | False    |
+| 1228/bdfg     | Trein ontspoord na botsing met goederentrein  | 32340       | 2026-10-21 | False    |
+| 1228/befg     | Trein ontspoord na botsing met goederentrein  | 32540       | 2026-08-06 | False    |
+| 1228/cdfg     | Trein ontspoord na botsing met goederentrein  | 43112       | 2026-09-24 | False    |
+| 1228/dfgh     | Trein ontspoord na botsing met goederentrein  | 42990       | 2026-08-11 | False    |
+| 1228/abcdg    | Trein ontspoord na botsing met goederentrein  | 42612       | 2026-11-15 | False    |
+| 1228/abcfg    | Trein ontspoord na botsing met goederentrein  | 42862       | 2026-09-27 | False    |
+| 1228/abdfg    | Trein ontspoord na botsing met goederentrein  | 33140       | 2026-08-23 | False    |
+| 1228/bcdfg    | Trein ontspoord na botsing met goederentrein  | 44112       | 2026-08-18 | False    |
+| 1228/bcdfh    | Trein ontspoord na botsing met goederentrein  | 56425       | 2026-08-26 | False    |
+| 1228/bdefg    | Trein ontspoord na botsing met goederentrein  | 34340       | 2026-08-04 | False    |
+| 1228/cdfgh    | Trein ontspoord na botsing met goederentrein  | 57425       | 2026-11-01 | False    |
+| 1228/abcdfh   | Trein ontspoord na botsing met goederentrein  | 57425       | 2026-10-30 | False    |
+| 1228/bcdefg   | Trein ontspoord na botsing met goederentrein  | 46612       | 2026-08-04 | False    |
+| 1228/bcdefh   | Trein ontspoord na botsing met goederentrein  | 58925       | 2026-09-12 | False    |
+| 1228/abcdefh  | Trein ontspoord na botsing met goederentrein  | 59925       | 2026-10-31 | False    |
+| 1228/bcdefgh  | Trein ontspoord na botsing met goederentrein  | 60925       | 2026-09-19 | False    |
+| 1228/abcdefgh | Trein ontspoord na botsing met goederentrein  | 61925       | 2026-11-17 | False    |
+| 1229/e        | Dieseltrein met gevaarlijke stoffen ontspoord | 32790       | 2026-08-15 | False    |
+| 1229/ac       | Dieseltrein met gevaarlijke stoffen ontspoord | 33790       | 2026-08-29 | False    |
+| 1229/ad       | Dieseltrein met gevaarlijke stoffen ontspoord | 33490       | 2026-08-17 | False    |
+| 1229/ae       | Dieseltrein met gevaarlijke stoffen ontspoord | 33590       | 2026-08-19 | False    |
+| 1229/af       | Dieseltrein met gevaarlijke stoffen ontspoord | 37490       | 2026-10-28 | False    |
+| 1229/bd       | Dieseltrein met gevaarlijke stoffen ontspoord | 44550       | 2026-09-17 | False    |
+| 1229/be       | Dieseltrein met gevaarlijke stoffen ontspoord | 44675       | 2026-08-07 | False    |
+| 1229/de       | Dieseltrein met gevaarlijke stoffen ontspoord | 34490       | 2026-07-25 | False    |
+| 1229/df       | Dieseltrein met gevaarlijke stoffen ontspoord | 38390       | 2026-08-16 | False    |
+| 1229/ef       | Dieseltrein met gevaarlijke stoffen ontspoord | 38490       | 2026-10-28 | False    |
+| 1229/abd      | Dieseltrein met gevaarlijke stoffen ontspoord | 45550       | 2026-09-14 | False    |
+| 1229/abg      | Dieseltrein met gevaarlijke stoffen ontspoord | 56675       | 2026-10-13 | False    |
+| 1229/acd      | Dieseltrein met gevaarlijke stoffen ontspoord | 35490       | 2026-08-23 | False    |
+| 1229/ade      | Dieseltrein met gevaarlijke stoffen ontspoord | 35290       | 2026-09-14 | False    |
+| 1229/adf      | Dieseltrein met gevaarlijke stoffen ontspoord | 39190       | 2026-10-05 | False    |
+| 1229/adg      | Dieseltrein met gevaarlijke stoffen ontspoord | 44090       | 2026-11-03 | False    |
+| 1229/afg      | Dieseltrein met gevaarlijke stoffen ontspoord | 48090       | 2026-11-05 | False    |
+| 1229/bcd      | Dieseltrein met gevaarlijke stoffen ontspoord | 47050       | 2026-08-21 | False    |
+| 1229/bce      | Dieseltrein met gevaarlijke stoffen ontspoord | 47175       | 2026-11-15 | False    |
+| 1229/bcf      | Dieseltrein met gevaarlijke stoffen ontspoord | 52050       | 2026-11-12 | False    |
+| 1229/bde      | Dieseltrein met gevaarlijke stoffen ontspoord | 46800       | 2026-11-09 | False    |
+| 1229/bef      | Dieseltrein met gevaarlijke stoffen ontspoord | 51800       | 2026-10-21 | False    |
+| 1229/beg      | Dieseltrein met gevaarlijke stoffen ontspoord | 57925       | 2026-11-08 | False    |
+| 1229/bfg      | Dieseltrein met gevaarlijke stoffen ontspoord | 62800       | 2026-10-02 | False    |
+| 1229/cdf      | Dieseltrein met gevaarlijke stoffen ontspoord | 40390       | 2026-10-31 | False    |
+| 1229/cef      | Dieseltrein met gevaarlijke stoffen ontspoord | 40490       | 2026-08-18 | False    |
+| 1229/ceg      | Dieseltrein met gevaarlijke stoffen ontspoord | 45390       | 2026-09-22 | False    |
+| 1229/def      | Dieseltrein met gevaarlijke stoffen ontspoord | 40190       | 2026-08-01 | False    |
+| 1229/dfg      | Dieseltrein met gevaarlijke stoffen ontspoord | 48990       | 2026-10-07 | False    |
+| 1229/efg      | Dieseltrein met gevaarlijke stoffen ontspoord | 49090       | 2026-10-25 | False    |
+| 1229/abdg     | Dieseltrein met gevaarlijke stoffen ontspoord | 58800       | 2026-11-10 | False    |
+| 1229/abef     | Dieseltrein met gevaarlijke stoffen ontspoord | 52800       | 2026-08-09 | False    |
+| 1229/acdg     | Dieseltrein met gevaarlijke stoffen ontspoord | 46090       | 2026-08-27 | False    |
+| 1229/aceg     | Dieseltrein met gevaarlijke stoffen ontspoord | 46190       | 2026-11-01 | False    |
+| 1229/acfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 50090       | 2026-09-29 | False    |
+| 1229/bdeg     | Dieseltrein met gevaarlijke stoffen ontspoord | 60050       | 2026-11-16 | False    |
+| 1229/bdfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 64925       | 2026-11-06 | False    |
+| 1229/cdfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 50990       | 2026-11-14 | False    |
+| 1229/cefg     | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
+| 1229/bcefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 67550       | 2026-11-14 | False    |
+| 1246/c        | Rietkapbrand (Grip 2)                         | 20510       | 2026-11-05 | False    |
+| 1251/c        | Blikseminslag rietenkap (Grip 2)              | 21560       | 2026-11-09 | False    |
+| 1259/ab       | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
 
 # Inactive old-seen missions
 
