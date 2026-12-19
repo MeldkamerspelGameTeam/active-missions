@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1121
+Count: 1120
 
 # Active never-seen missions
 
-Count: 1016
+Count: 1015
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -235,7 +235,6 @@ Count: 1016
 | 929/abf        | Brand in gasverdeelstation                         | 38575       | never     | False    |
 | 929/ade        | Brand in gasverdeelstation                         | 28760       | never     | False    |
 | 929/adf        | Brand in gasverdeelstation                         | 28710       | never     | False    |
-| 929/aef        | Brand in gasverdeelstation                         | 28560       | never     | False    |
 | 929/bcd        | Brand in gasverdeelstation                         | 44325       | never     | False    |
 | 929/bce        | Brand in gasverdeelstation                         | 44137       | never     | False    |
 | 929/bdf        | Brand in gasverdeelstation                         | 38575       | never     | False    |
