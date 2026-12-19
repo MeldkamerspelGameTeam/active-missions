@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1118
+Count: 1115
 
 # Active never-seen missions
 
-Count: 1013
+Count: 1010
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -104,7 +104,6 @@ Count: 1013
 | 885/bcf        | Brand in vuurwerkopslag                            | 72525       | never     | False    |
 | 885/bcg        | Brand in vuurwerkopslag                            | 71775       | never     | False    |
 | 885/bdf        | Brand in vuurwerkopslag                            | 66837       | never     | False    |
-| 885/bdg        | Brand in vuurwerkopslag                            | 66087       | never     | False    |
 | 885/bef        | Brand in vuurwerkopslag                            | 67025       | never     | False    |
 | 885/beg        | Brand in vuurwerkopslag                            | 66275       | never     | False    |
 | 885/bfg        | Brand in vuurwerkopslag                            | 66775       | never     | False    |
@@ -228,7 +227,6 @@ Count: 1013
 | 901/adefg      | Trein ontspoord                                    | 40320       | never     | False    |
 | 901/bcdfg      | Trein ontspoord                                    | 52837       | never     | False    |
 | 901/abcdfg     | Trein ontspoord                                    | 53837       | never     | False    |
-| 929/cf         | Brand in gasverdeelstation                         | 32310       | never     | False    |
 | 929/df         | Brand in gasverdeelstation                         | 27910       | never     | False    |
 | 929/ef         | Brand in gasverdeelstation                         | 27760       | never     | False    |
 | 929/abf        | Brand in gasverdeelstation                         | 38575       | never     | False    |
@@ -449,7 +447,6 @@ Count: 1013
 | 1034/dehi      | Brand in nucleaire installatie                     | 73560       | never     | False    |
 | 1034/dfgh      | Brand in nucleaire installatie                     | 74460       | never     | False    |
 | 1034/dfgi      | Brand in nucleaire installatie                     | 74210       | never     | False    |
-| 1034/dfhi      | Brand in nucleaire installatie                     | 73460       | never     | False    |
 | 1034/dghi      | Brand in nucleaire installatie                     | 73860       | never     | False    |
 | 1034/efgh      | Brand in nucleaire installatie                     | 74360       | never     | False    |
 | 1034/efgi      | Brand in nucleaire installatie                     | 74110       | never     | False    |
