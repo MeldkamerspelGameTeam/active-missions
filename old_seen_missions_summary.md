@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 277
+Count: 274
 
 # Active old-seen missions
 
-Count: 195
+Count: 192
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -69,7 +69,6 @@ Count: 195
 | 901/bdef      | Trein ontspoord                               | 29520       | 2026-10-04 | False    |
 | 901/bdeg      | Trein ontspoord                               | 38520       | 2026-08-09 | False    |
 | 901/cdef      | Trein ontspoord                               | 39587       | 2026-10-11 | False    |
-| 901/abdef     | Trein ontspoord                               | 30320       | 2026-11-16 | False    |
 | 901/bdefg     | Trein ontspoord                               | 40320       | 2026-09-23 | False    |
 | 901/acdefg    | Trein ontspoord                               | 54087       | 2026-11-11 | False    |
 | 929/ab        | Brand in gasverdeelstation                    | 37825       | 2026-10-05 | False    |
@@ -127,7 +126,6 @@ Count: 195
 | 1104/ad       | Aanrijding trein & betonmixer                 | 15780       | 2026-10-30 | False    |
 | 1104/bc       | Aanrijding trein & betonmixer                 | 22912       | 2026-11-14 | False    |
 | 1104/cde      | Aanrijding trein & betonmixer                 | 22680       | 2026-11-06 | False    |
-| 1104/abde     | Aanrijding trein & betonmixer                 | 31787       | 2026-11-11 | False    |
 | 1202/b        | Brand in ziekenhuis (Grip 1)                  | 13380       | 2026-08-13 | False    |
 | 1203/b        | Brand in ziekenhuis (Grip 2)                  | 20850       | 2026-08-27 | False    |
 | 1203/ab       | Brand in ziekenhuis (Grip 2)                  | 28562       | 2026-10-03 | False    |
@@ -148,7 +146,6 @@ Count: 195
 | 1228/befg     | Trein ontspoord na botsing met goederentrein  | 32540       | 2026-08-06 | False    |
 | 1228/cdfg     | Trein ontspoord na botsing met goederentrein  | 43112       | 2026-09-24 | False    |
 | 1228/dfgh     | Trein ontspoord na botsing met goederentrein  | 42990       | 2026-08-11 | False    |
-| 1228/abcdg    | Trein ontspoord na botsing met goederentrein  | 42612       | 2026-11-15 | False    |
 | 1228/abdfg    | Trein ontspoord na botsing met goederentrein  | 33140       | 2026-08-23 | False    |
 | 1228/bcdfg    | Trein ontspoord na botsing met goederentrein  | 44112       | 2026-08-18 | False    |
 | 1228/bcdfh    | Trein ontspoord na botsing met goederentrein  | 56425       | 2026-08-26 | False    |
