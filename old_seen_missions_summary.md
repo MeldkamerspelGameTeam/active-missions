@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 279
+Count: 277
 
 # Active old-seen missions
 
-Count: 197
+Count: 195
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -94,7 +94,6 @@ Count: 197
 | 1030/ad       | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
 | 1030/bd       | Brand bij papierrecyclaar                     | 55887       | 2026-11-17 | False    |
 | 1030/abd      | Brand bij papierrecyclaar                     | 56887       | 2026-11-07 | False    |
-| 1034/ad       | Brand in nucleaire installatie                | 71610       | 2026-10-10 | False    |
 | 1034/ag       | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
 | 1034/bd       | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
 | 1034/bf       | Brand in nucleaire installatie                | 91950       | 2026-09-13 | False    |
@@ -155,7 +154,6 @@ Count: 197
 | 1228/bcdfh    | Trein ontspoord na botsing met goederentrein  | 56425       | 2026-08-26 | False    |
 | 1228/bdefg    | Trein ontspoord na botsing met goederentrein  | 34340       | 2026-08-04 | False    |
 | 1228/cdfgh    | Trein ontspoord na botsing met goederentrein  | 57425       | 2026-11-01 | False    |
-| 1228/abcdfh   | Trein ontspoord na botsing met goederentrein  | 57425       | 2026-10-30 | False    |
 | 1228/bcdefg   | Trein ontspoord na botsing met goederentrein  | 46612       | 2026-08-04 | False    |
 | 1228/bcdefh   | Trein ontspoord na botsing met goederentrein  | 58925       | 2026-09-12 | False    |
 | 1228/abcdefh  | Trein ontspoord na botsing met goederentrein  | 59925       | 2026-10-31 | False    |
