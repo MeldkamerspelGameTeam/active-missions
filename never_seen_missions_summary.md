@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1115
+Count: 1113
 
 # Active never-seen missions
 
-Count: 1010
+Count: 1008
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -98,7 +98,6 @@ Count: 1010
 | 885/acg        | Brand in vuurwerkopslag                            | 55270       | never     | False    |
 | 885/adg        | Brand in vuurwerkopslag                            | 50720       | never     | False    |
 | 885/aef        | Brand in vuurwerkopslag                            | 51470       | never     | False    |
-| 885/aeg        | Brand in vuurwerkopslag                            | 50870       | never     | False    |
 | 885/afg        | Brand in vuurwerkopslag                            | 51270       | never     | False    |
 | 885/bcd        | Brand in vuurwerkopslag                            | 71837       | never     | False    |
 | 885/bcf        | Brand in vuurwerkopslag                            | 72525       | never     | False    |
@@ -396,7 +395,6 @@ Count: 1010
 | 1034/bcei      | Brand in nucleaire installatie                     | 100825      | never     | False    |
 | 1034/bcfg      | Brand in nucleaire installatie                     | 101950      | never     | False    |
 | 1034/bcfh      | Brand in nucleaire installatie                     | 101012      | never     | False    |
-| 1034/bcfi      | Brand in nucleaire installatie                     | 100700      | never     | False    |
 | 1034/bcgh      | Brand in nucleaire installatie                     | 101512      | never     | False    |
 | 1034/bcgi      | Brand in nucleaire installatie                     | 101200      | never     | False    |
 | 1034/bchi      | Brand in nucleaire installatie                     | 100262      | never     | False    |
