@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1109
+Count: 1107
 
 # Active never-seen missions
 
-Count: 1004
+Count: 1002
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -181,7 +181,6 @@ Count: 1004
 | 901/ag         | Trein ontspoord                                    | 35720       | never     | False    |
 | 901/be         | Trein ontspoord                                    | 25920       | never     | False    |
 | 901/bg         | Trein ontspoord                                    | 35720       | never     | False    |
-| 901/ce         | Trein ontspoord                                    | 35087       | never     | False    |
 | 901/abd        | Trein ontspoord                                    | 27520       | never     | False    |
 | 901/abe        | Trein ontspoord                                    | 26720       | never     | False    |
 | 901/abg        | Trein ontspoord                                    | 36520       | never     | False    |
@@ -967,7 +966,6 @@ Count: 1004
 | 1255/cd        | Brand in rietenkap na werkzaamheden (Grip 1)       | 17010       | never     | False    |
 | 1255/acd       | Brand in rietenkap na werkzaamheden (Grip 1)       | 17810       | never     | False    |
 | 1255/bcd       | Brand in rietenkap na werkzaamheden (Grip 1)       | 24950       | never     | False    |
-| 1255/abcd      | Brand in rietenkap na werkzaamheden (Grip 1)       | 25950       | never     | False    |
 | 1256/cd        | Brand in rietenkap na werkzaamheden (Grip 2)       | 22220       | never     | False    |
 | 1256/acd       | Brand in rietenkap na werkzaamheden (Grip 2)       | 23020       | never     | False    |
 | 1256/bcd       | Brand in rietenkap na werkzaamheden (Grip 2)       | 31462       | never     | False    |
