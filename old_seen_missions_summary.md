@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 275
+Count: 274
 
 # Active old-seen missions
 
-Count: 193
+Count: 192
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -113,7 +113,6 @@ Count: 193
 | 1034/bdh      | Brand in nucleaire installatie                | 93262       | 2026-09-27 | False    |
 | 1034/bef      | Brand in nucleaire installatie                | 93575       | 2026-10-17 | False    |
 | 1034/beh      | Brand in nucleaire installatie                | 93137       | 2026-10-06 | False    |
-| 1034/def      | Brand in nucleaire installatie                | 73310       | 2026-08-16 | False    |
 | 1034/efh      | Brand in nucleaire installatie                | 72760       | 2026-10-29 | False    |
 | 1034/fgh      | Brand in nucleaire installatie                | 73060       | 2026-10-02 | False    |
 | 1034/abcg     | Brand in nucleaire installatie                | 101450      | 2026-10-07 | False    |
