@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 274
+Count: 277
 
 # Active old-seen missions
 
-Count: 192
+Count: 195
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -19,6 +19,7 @@ Count: 192
 | 312/abc       | Lekkende goederenwagon (Groot)                | 7870        | 2026-11-08 | False    |
 | 347           | Brand bij afvalverwerker                      | 17500       | 2026-10-13 | False    |
 | 435           | Lekkende tankwagen                            | 6660        | 2026-10-03 | False    |
+| 492-2/a       | Ongeregeldheden voetbalsupporters horeca      | 8110        | 2026-11-19 | False    |
 | 509           | Brand in fabriekshal                          | 9930        | 2026-07-28 | False    |
 | 518           | Aanvaring vrachtschip met veerboot (Grip 4)   | 9200        | 2026-10-26 | False    |
 | 592           | Brand op bedrijventerrein                     | 12540       | 2026-11-09 | False    |
@@ -39,10 +40,12 @@ Count: 192
 | 885/abf       | Brand in vuurwerkopslag                       | 67025       | 2026-07-30 | False    |
 | 885/adf       | Brand in vuurwerkopslag                       | 51320       | 2026-09-06 | False    |
 | 885/bce       | Brand in vuurwerkopslag                       | 72025       | 2026-08-07 | False    |
+| 885/bde       | Brand in vuurwerkopslag                       | 66337       | 2026-11-19 | False    |
 | 885/acdf      | Brand in vuurwerkopslag                       | 56520       | 2026-09-05 | False    |
 | 885/acef      | Brand in vuurwerkopslag                       | 56670       | 2026-07-09 | False    |
 | 885/cdef      | Brand in vuurwerkopslag                       | 56520       | 2026-07-16 | False    |
 | 897-0/a       | Rellen na stadsderby                          | 17355       | 2026-08-27 | False    |
+| 897-2/a       | Rellen na stadsderby                          | 19355       | 2026-11-19 | False    |
 | 901/b         | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
 | 901/d         | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
 | 901/ab        | Trein ontspoord                               | 25720       | 2026-08-14 | False    |
@@ -87,7 +90,6 @@ Count: 192
 | 929/cde       | Brand in gasverdeelstation                    | 33160       | 2026-10-02 | False    |
 | 942/ab        | Schoolbus te water                            | 5750        | 2026-10-16 | False    |
 | 974/a         | Ontspoorde tram botst tegen gebouw            | 20230       | 2026-10-28 | False    |
-| 974/c         | Ontspoorde tram botst tegen gebouw            | 20430       | 2026-11-15 | False    |
 | 974/ad        | Ontspoorde tram botst tegen gebouw            | 26730       | 2026-08-22 | False    |
 | 980           | Uit de hand gelopen manifestatie              | 45080       | 2026-09-17 | False    |
 | 1030/ad       | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
@@ -196,6 +198,7 @@ Count: 192
 | 1229/cdeg     | Dieseltrein met gevaarlijke stoffen ontspoord | 47090       | 2026-11-18 | False    |
 | 1229/cdfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 50990       | 2026-11-14 | False    |
 | 1229/cefg     | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
+| 1229/bcdfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 67425       | 2026-11-19 | False    |
 | 1229/bcefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 67550       | 2026-11-14 | False    |
 | 1246/c        | Rietkapbrand (Grip 2)                         | 20510       | 2026-11-05 | False    |
 | 1251/c        | Blikseminslag rietenkap (Grip 2)              | 21560       | 2026-11-09 | False    |
