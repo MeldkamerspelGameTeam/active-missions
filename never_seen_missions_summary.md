@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1110
+Count: 1109
 
 # Active never-seen missions
 
-Count: 1005
+Count: 1004
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -17,7 +17,6 @@ Count: 1005
 | 210/ab         | Aanvaring vrachtschip met kajuitboot (Grip 3)      | 7100        | never     | False    |
 | 326/c          | Brand in landbouwschuur (Grip 1)                   | 25620       | never     | False    |
 | 326/ab         | Brand in landbouwschuur (Grip 1)                   | 37087       | never     | False    |
-| 326/ac         | Brand in landbouwschuur (Grip 1)                   | 27520       | never     | False    |
 | 326/ad         | Brand in landbouwschuur (Grip 1)                   | 27520       | never     | False    |
 | 326/ae         | Brand in landbouwschuur (Grip 1)                   | 27920       | never     | False    |
 | 326/bd         | Brand in landbouwschuur (Grip 1)                   | 35712       | never     | False    |
