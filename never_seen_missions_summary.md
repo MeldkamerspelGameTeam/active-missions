@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1159
+Count: 1158
 
 # Active never-seen missions
 
-Count: 1054
+Count: 1053
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -721,7 +721,6 @@ Count: 1054
 | 1206/abd       | Brand in station (Grip 1)                          | 38750       | never     | False    |
 | 1206/bcd       | Brand in station (Grip 1)                          | 29800       | never     | False    |
 | 1207/d         | Brand in station (Grip 2)                          | 42560       | never     | False    |
-| 1207/ad        | Brand in station (Grip 2)                          | 55700       | never     | False    |
 | 1207/bd        | Brand in station (Grip 2)                          | 43360       | never     | False    |
 | 1207/cd        | Brand in station (Grip 2)                          | 43360       | never     | False    |
 | 1207/abd       | Brand in station (Grip 2)                          | 56700       | never     | False    |
