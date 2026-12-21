@@ -91,11 +91,8 @@ def parse_seen_date(value: Any) -> datetime | None:
     return dt.replace(tzinfo=timezone.utc)
 
 
-def build_weekly_payload(missions: list[dict[str, Any]], now_utc: datetime, days: int = 30) -> dict[str, Any]:
-    total = len(missions)
-    inactive_count = sum(1 for item in missions if bool(item.get("inactive", False)))
-    active_count = total - inactive_count
-
+def seen_last_days_summary(missions: list[dict[str, Any]], now_utc: datetime, days: int) -> tuple[int, str]:
+    active_count = sum(1 for item in missions if not bool(item.get("inactive", False)))
     cutoff = now_utc - timedelta(days=days)
     active_seen_last_days = sum(
         1
@@ -111,6 +108,15 @@ def build_weekly_payload(missions: list[dict[str, Any]], now_utc: datetime, days
         for item in missions
         if (seen_dt := parse_seen_date(item.get("last_seen"))) is not None and cutoff <= seen_dt <= now_utc
     )
+    return seen_last_days, f"{seen_last_days} ({active_seen_pct:.1f}% of active)"
+
+
+def build_weekly_payload(missions: list[dict[str, Any]], now_utc: datetime, days: int = 30) -> dict[str, Any]:
+    total = len(missions)
+    inactive_count = sum(1 for item in missions if bool(item.get("inactive", False)))
+    active_count = total - inactive_count
+    seen_last_days, seen_summary = seen_last_days_summary(missions, now_utc, days)
+    cutoff = now_utc - timedelta(days=days)
     never_seen_count = sum(
         1
         for item in missions
@@ -133,7 +139,7 @@ def build_weekly_payload(missions: list[dict[str, Any]], now_utc: datetime, days
                     {"name": "Inactive missions", "value": str(inactive_count), "inline": False},
                     {
                         "name": "Seen last 30 days",
-                        "value": f"{seen_last_days} ({active_seen_pct:.1f}% of active)",
+                        "value": seen_summary,
                         "inline": False,
                     },
                     {"name": "Not seen", "value": str(not_seen_count), "inline": False},

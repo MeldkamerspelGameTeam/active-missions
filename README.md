@@ -95,6 +95,8 @@ The script sends automated notifications to Discord when mission statuses change
 - **Batch messages** (Not Seen 30+ Days, Back to Activity): Compact format listing multiple missions
   - Shows: Mission ID, name, and average credits
 
+- **All update batches** include a footer matching the weekly summary: the count includes all missions seen in the last 30 days, while the percentage covers active missions only.
+
 - **Weekly totals message**: Single summary with total counts
   - Shows: Active missions, Inactive missions, Seen last 30 days, Not seen
   - Seen last 30 days includes percentage of active missions in parentheses

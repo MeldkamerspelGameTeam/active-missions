@@ -13,6 +13,11 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+if __package__:
+    from .send_weekly_discord_summary import seen_last_days_summary
+else:
+    from send_weekly_discord_summary import seen_last_days_summary
+
 SOURCES = {
     "inzetten": "https://github.com/Piet2001/Inzetten/raw/refs/heads/main/inzetten.json",
     "missions_log": "https://piet2001-mks.hf.space/missions/log",
@@ -484,6 +489,8 @@ def summarize_readme_markdown(missions: list[dict[str, Any]], never_seen: list[d
         "- **Batch messages** (Not Seen 30+ Days, Back to Activity): Compact format listing multiple missions",
         "  - Shows: Mission ID, name, and average credits",
         "",
+        "- **All update batches** include a footer matching the weekly summary: the count includes all missions seen in the last 30 days, while the percentage covers active missions only.",
+        "",
         "- **Weekly totals message**: Single summary with total counts",
         "  - Shows: Active missions, Inactive missions, Seen last 30 days, Not seen",
         "  - Seen last 30 days includes percentage of active missions in parentheses",
@@ -641,19 +648,21 @@ def report_new_old_seen_missions(old_seen: list[dict[str, Any]], ids_payload: li
         inactive_old_seen = [m for m in new_old_seen_missions if bool(m.get("inactive", False))]
         
         if active_old_seen:
-            send_batch_discord_webhook(active_old_seen, "🚨 Active missions not seen for 30+ days!", 16711680)
+            send_batch_discord_webhook(active_old_seen, "🚨 Active missions not seen for 30+ days!", 16711680, ids_payload)
         if inactive_old_seen:
-            send_batch_discord_webhook(inactive_old_seen, "🚨 Inactive missions not seen for 30+ days!", 16711680)
+            send_batch_discord_webhook(inactive_old_seen, "🚨 Inactive missions not seen for 30+ days!", 16711680, ids_payload)
 
     if back_active_missions:
-        send_batch_discord_webhook(back_active_missions, "✅ Missions back to activity!", 65280)
+        send_batch_discord_webhook(back_active_missions, "✅ Missions back to activity!", 65280, ids_payload)
 
 
-def send_batch_discord_webhook(missions: list[dict[str, Any]], title: str, color: int) -> None:
+def send_batch_discord_webhook(missions: list[dict[str, Any]], title: str, color: int, ids_payload: list[dict[str, Any]]) -> None:
     """Send batched Discord webhook notifications, splitting into multiple messages if needed."""
     webhook_url = os.environ.get("DISCORD_WEBHOOK_URL")
     if not webhook_url or not missions:
         return
+
+    _, seen_summary = seen_last_days_summary(ids_payload, datetime.now(timezone.utc), 30)
 
     # Discord message limit is 2000 characters for content + embeds
     max_chars = 1900  # Conservative limit to account for formatting
@@ -702,6 +711,7 @@ def send_batch_discord_webhook(missions: list[dict[str, Any]], title: str, color
                     {
                         "description": description,
                         "color": color,
+                        "footer": {"text": f"Seen last 30 days: {seen_summary}"},
                     }
                 ],
             }
@@ -799,10 +809,10 @@ def report_inactive_state_transitions(ids_payload: list[dict[str, Any]]) -> None
     save_inactive_state(merged_state)
 
     if became_inactive:
-        send_batch_discord_webhook(became_inactive, "⏸️ Missions became inactive (date window)", 16098851)
+        send_batch_discord_webhook(became_inactive, "⏸️ Missions became inactive (date window)", 16098851, ids_payload)
 
     if became_active:
-        send_batch_discord_webhook(became_active, "▶️ Missions became active (date window)", 5763719)
+        send_batch_discord_webhook(became_active, "▶️ Missions became active (date window)", 5763719, ids_payload)
 
 
 def report_newly_discovered_missions(never_seen: list[dict[str, Any]], ids_payload: list[dict[str, Any]]) -> None:
@@ -845,11 +855,11 @@ def report_newly_discovered_missions(never_seen: list[dict[str, Any]], ids_paylo
     save_reported_missions(reported)
 
     if new_discoveries:
-        send_batch_discord_webhook(new_discoveries, "✨ Newly discovered missions!", 16776960)
+        send_batch_discord_webhook(new_discoveries, "✨ Newly discovered missions!", 16776960, ids_payload)
 
     # Send batch notification for missions transitioning from never to active
     if newly_active_missions:
-        send_batch_discord_webhook(newly_active_missions, "🎯 Never-seen missions now active!", 65535)
+        send_batch_discord_webhook(newly_active_missions, "🎯 Never-seen missions now active!", 65535, ids_payload)
 
 
 def main() -> None:
