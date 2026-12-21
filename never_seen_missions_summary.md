@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1165
+Count: 1161
 
 # Active never-seen missions
 
-Count: 1060
+Count: 1056
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -779,7 +779,6 @@ Count: 1060
 | 1228/afh       | Trein ontspoord na botsing met goederentrein       | 40390       | never     | False    |
 | 1228/agh       | Trein ontspoord na botsing met goederentrein       | 39990       | never     | False    |
 | 1228/bce       | Trein ontspoord na botsing met goederentrein       | 39862       | never     | False    |
-| 1228/bcf       | Trein ontspoord na botsing met goederentrein       | 39862       | never     | False    |
 | 1228/bcg       | Trein ontspoord na botsing met goederentrein       | 39362       | never     | False    |
 | 1228/bch       | Trein ontspoord na botsing met goederentrein       | 51675       | never     | False    |
 | 1228/bde       | Trein ontspoord na botsing met goederentrein       | 30740       | never     | False    |
@@ -947,7 +946,6 @@ Count: 1060
 | 1233/cd        | Brand in tram (Grip 1)                             | 23480       | never     | False    |
 | 1241/ab        | Brand in diervoerfabriek (Grip 1)                  | 16462       | never     | False    |
 | 1245/d         | Rietkapbrand (Grip 1)                              | 17070       | never     | False    |
-| 1245/ad        | Rietkapbrand (Grip 1)                              | 17870       | never     | False    |
 | 1245/cd        | Rietkapbrand (Grip 1)                              | 17470       | never     | False    |
 | 1245/acd       | Rietkapbrand (Grip 1)                              | 18270       | never     | False    |
 | 1245/bcd       | Rietkapbrand (Grip 1)                              | 25525       | never     | False    |
@@ -1004,8 +1002,6 @@ Count: 1060
 | 1263/adef      | Dijkdoorbraak                                      | 54390       | never     | False    |
 | 1263/bcef      | Dijkdoorbraak                                      | 68075       | never     | False    |
 | 1263/cdef      | Dijkdoorbraak                                      | 68425       | never     | False    |
-| 1267           | Brand in hooischuur (Klein)                        | 500         | never     | False    |
-| 1268           | Brand in boerderij (Grip 1)                        | 25200       | never     | False    |
 | 1268/a         | Brand in boerderij (Grip 1)                        | 35187       | never     | False    |
 | 1268/b         | Brand in boerderij (Grip 1)                        | 26000       | never     | False    |
 | 1268/c         | Brand in boerderij (Grip 1)                        | 28100       | never     | False    |
