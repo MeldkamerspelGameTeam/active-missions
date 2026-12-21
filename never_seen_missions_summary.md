@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1103
+Count: 1168
 
 # Active never-seen missions
 
-Count: 998
+Count: 1063
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -1006,6 +1006,71 @@ Count: 998
 | 1263/adef      | Dijkdoorbraak                                      | 54390       | never     | False    |
 | 1263/bcef      | Dijkdoorbraak                                      | 68075       | never     | False    |
 | 1263/cdef      | Dijkdoorbraak                                      | 68425       | never     | False    |
+| 1267           | Brand in hooischuur (Klein)                        | 500         | never     | False    |
+| 1268           | Brand in boerderij (Grip 1)                        | 25200       | never     | False    |
+| 1268/a         | Brand in boerderij (Grip 1)                        | 35187       | never     | False    |
+| 1268/b         | Brand in boerderij (Grip 1)                        | 26000       | never     | False    |
+| 1268/c         | Brand in boerderij (Grip 1)                        | 28100       | never     | False    |
+| 1268/d         | Brand in boerderij (Grip 1)                        | 26000       | never     | False    |
+| 1268/e         | Brand in boerderij (Grip 1)                        | 26400       | never     | False    |
+| 1268/ab        | Brand in boerderij (Grip 1)                        | 36187       | never     | False    |
+| 1268/ac        | Brand in boerderij (Grip 1)                        | 38812       | never     | False    |
+| 1268/ad        | Brand in boerderij (Grip 1)                        | 36187       | never     | False    |
+| 1268/ae        | Brand in boerderij (Grip 1)                        | 36687       | never     | False    |
+| 1268/bc        | Brand in boerderij (Grip 1)                        | 28900       | never     | False    |
+| 1268/bd        | Brand in boerderij (Grip 1)                        | 26800       | never     | False    |
+| 1268/be        | Brand in boerderij (Grip 1)                        | 27200       | never     | False    |
+| 1268/cd        | Brand in boerderij (Grip 1)                        | 28900       | never     | False    |
+| 1268/ce        | Brand in boerderij (Grip 1)                        | 29300       | never     | False    |
+| 1268/de        | Brand in boerderij (Grip 1)                        | 27200       | never     | False    |
+| 1268/abc       | Brand in boerderij (Grip 1)                        | 39812       | never     | False    |
+| 1268/abd       | Brand in boerderij (Grip 1)                        | 37187       | never     | False    |
+| 1268/abe       | Brand in boerderij (Grip 1)                        | 37687       | never     | False    |
+| 1268/acd       | Brand in boerderij (Grip 1)                        | 39812       | never     | False    |
+| 1268/ace       | Brand in boerderij (Grip 1)                        | 40312       | never     | False    |
+| 1268/ade       | Brand in boerderij (Grip 1)                        | 37687       | never     | False    |
+| 1268/bcd       | Brand in boerderij (Grip 1)                        | 29700       | never     | False    |
+| 1268/bce       | Brand in boerderij (Grip 1)                        | 30100       | never     | False    |
+| 1268/bde       | Brand in boerderij (Grip 1)                        | 28000       | never     | False    |
+| 1268/cde       | Brand in boerderij (Grip 1)                        | 30100       | never     | False    |
+| 1268/abcd      | Brand in boerderij (Grip 1)                        | 40812       | never     | False    |
+| 1268/abce      | Brand in boerderij (Grip 1)                        | 41312       | never     | False    |
+| 1268/abde      | Brand in boerderij (Grip 1)                        | 38687       | never     | False    |
+| 1268/acde      | Brand in boerderij (Grip 1)                        | 41312       | never     | False    |
+| 1268/bcde      | Brand in boerderij (Grip 1)                        | 30900       | never     | False    |
+| 1268/abcde     | Brand in boerderij (Grip 1)                        | 42312       | never     | False    |
+| 1269           | Brand in boerderij (Grip 2)                        | 28620       | never     | False    |
+| 1269/a         | Brand in boerderij (Grip 2)                        | 39462       | never     | False    |
+| 1269/b         | Brand in boerderij (Grip 2)                        | 29420       | never     | False    |
+| 1269/c         | Brand in boerderij (Grip 2)                        | 31520       | never     | False    |
+| 1269/d         | Brand in boerderij (Grip 2)                        | 29420       | never     | False    |
+| 1269/e         | Brand in boerderij (Grip 2)                        | 31020       | never     | False    |
+| 1269/ab        | Brand in boerderij (Grip 2)                        | 40462       | never     | False    |
+| 1269/ac        | Brand in boerderij (Grip 2)                        | 43087       | never     | False    |
+| 1269/ad        | Brand in boerderij (Grip 2)                        | 40462       | never     | False    |
+| 1269/ae        | Brand in boerderij (Grip 2)                        | 42462       | never     | False    |
+| 1269/bc        | Brand in boerderij (Grip 2)                        | 32320       | never     | False    |
+| 1269/bd        | Brand in boerderij (Grip 2)                        | 30220       | never     | False    |
+| 1269/be        | Brand in boerderij (Grip 2)                        | 31820       | never     | False    |
+| 1269/cd        | Brand in boerderij (Grip 2)                        | 32320       | never     | False    |
+| 1269/ce        | Brand in boerderij (Grip 2)                        | 33920       | never     | False    |
+| 1269/de        | Brand in boerderij (Grip 2)                        | 31820       | never     | False    |
+| 1269/abc       | Brand in boerderij (Grip 2)                        | 44087       | never     | False    |
+| 1269/abd       | Brand in boerderij (Grip 2)                        | 41462       | never     | False    |
+| 1269/abe       | Brand in boerderij (Grip 2)                        | 43462       | never     | False    |
+| 1269/acd       | Brand in boerderij (Grip 2)                        | 44087       | never     | False    |
+| 1269/ace       | Brand in boerderij (Grip 2)                        | 46087       | never     | False    |
+| 1269/ade       | Brand in boerderij (Grip 2)                        | 43462       | never     | False    |
+| 1269/bcd       | Brand in boerderij (Grip 2)                        | 33120       | never     | False    |
+| 1269/bce       | Brand in boerderij (Grip 2)                        | 34720       | never     | False    |
+| 1269/bde       | Brand in boerderij (Grip 2)                        | 32620       | never     | False    |
+| 1269/cde       | Brand in boerderij (Grip 2)                        | 34720       | never     | False    |
+| 1269/abcd      | Brand in boerderij (Grip 2)                        | 45087       | never     | False    |
+| 1269/abce      | Brand in boerderij (Grip 2)                        | 47087       | never     | False    |
+| 1269/abde      | Brand in boerderij (Grip 2)                        | 44462       | never     | False    |
+| 1269/acde      | Brand in boerderij (Grip 2)                        | 47087       | never     | False    |
+| 1269/bcde      | Brand in boerderij (Grip 2)                        | 35520       | never     | False    |
+| 1269/abcde     | Brand in boerderij (Grip 2)                        | 48087       | never     | False    |
 
 # Inactive never-seen missions
 
