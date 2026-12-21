@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1168
+Count: 1167
 
 # Active never-seen missions
 
-Count: 1063
+Count: 1062
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -1039,7 +1039,6 @@ Count: 1063
 | 1268/acde      | Brand in boerderij (Grip 1)                        | 41312       | never     | False    |
 | 1268/bcde      | Brand in boerderij (Grip 1)                        | 30900       | never     | False    |
 | 1268/abcde     | Brand in boerderij (Grip 1)                        | 42312       | never     | False    |
-| 1269           | Brand in boerderij (Grip 2)                        | 28620       | never     | False    |
 | 1269/a         | Brand in boerderij (Grip 2)                        | 39462       | never     | False    |
 | 1269/b         | Brand in boerderij (Grip 2)                        | 29420       | never     | False    |
 | 1269/c         | Brand in boerderij (Grip 2)                        | 31520       | never     | False    |
