@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 273
+Count: 285
 
 # Active old-seen missions
 
-Count: 191
+Count: 203
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -18,6 +18,7 @@ Count: 191
 | 252/a         | Vrachtwagen te water                          | 4630        | 2026-07-28 | False    |
 | 312/abc       | Lekkende goederenwagon (Groot)                | 7870        | 2026-11-08 | False    |
 | 347           | Brand bij afvalverwerker                      | 17500       | 2026-10-13 | False    |
+| 377/a         | Persoon te water                              | 6000        | 2026-11-20 | False    |
 | 435           | Lekkende tankwagen                            | 6660        | 2026-10-03 | False    |
 | 492-2/a       | Ongeregeldheden voetbalsupporters horeca      | 8110        | 2026-11-19 | False    |
 | 509           | Brand in fabriekshal                          | 9930        | 2026-07-28 | False    |
@@ -25,7 +26,9 @@ Count: 191
 | 592           | Brand op bedrijventerrein                     | 12540       | 2026-11-09 | False    |
 | 763/a         | Toezicht bij manifestatie                     | 5515        | 2026-11-04 | False    |
 | 787/abc       | Persoon bekneld in gierput                    | 7110        | 2026-11-01 | False    |
+| 800/a         | Groep zwemmers in problemen                   | 4120        | 2026-11-20 | False    |
 | 801/a         | Groep kitesurfers in problemen                | 4790        | 2026-11-14 | False    |
+| 803/a         | Persoon vermist rondom mui                    | 3370        | 2026-11-20 | False    |
 | 885/ac        | Brand in vuurwerkopslag                       | 54670       | 2026-11-14 | False    |
 | 885/ad        | Brand in vuurwerkopslag                       | 50120       | 2026-10-31 | False    |
 | 885/ae        | Brand in vuurwerkopslag                       | 50270       | 2026-10-06 | False    |
@@ -46,6 +49,7 @@ Count: 191
 | 885/cdef      | Brand in vuurwerkopslag                       | 56520       | 2026-07-16 | False    |
 | 897-0/a       | Rellen na stadsderby                          | 17355       | 2026-08-27 | False    |
 | 897-2/a       | Rellen na stadsderby                          | 19355       | 2026-11-19 | False    |
+| 899/a         | Aanrijding bus en tram                        | 10620       | 2026-11-20 | False    |
 | 901/b         | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
 | 901/d         | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
 | 901/ab        | Trein ontspoord                               | 25720       | 2026-08-14 | False    |
@@ -59,6 +63,7 @@ Count: 191
 | 901/cde       | Trein ontspoord                               | 37337       | 2026-10-18 | False    |
 | 901/cdf       | Trein ontspoord                               | 38337       | 2026-08-08 | False    |
 | 901/cef       | Trein ontspoord                               | 37337       | 2026-08-28 | False    |
+| 901/efg       | Trein ontspoord                               | 37720       | 2026-11-20 | False    |
 | 901/abce      | Trein ontspoord                               | 37087       | 2026-09-22 | False    |
 | 901/abde      | Trein ontspoord                               | 28520       | 2026-10-26 | False    |
 | 901/abdf      | Trein ontspoord                               | 29320       | 2026-11-01 | False    |
@@ -79,6 +84,7 @@ Count: 191
 | 929/ae        | Brand in gasverdeelstation                    | 27960       | 2026-11-13 | False    |
 | 929/bd        | Brand in gasverdeelstation                    | 37825       | 2026-10-07 | False    |
 | 929/be        | Brand in gasverdeelstation                    | 37637       | 2026-11-13 | False    |
+| 929/cd        | Brand in gasverdeelstation                    | 32510       | 2026-11-20 | False    |
 | 929/ce        | Brand in gasverdeelstation                    | 32360       | 2026-10-31 | False    |
 | 929/abc       | Brand in gasverdeelstation                    | 44325       | 2026-07-12 | False    |
 | 929/abd       | Brand in gasverdeelstation                    | 38825       | 2026-08-05 | False    |
@@ -95,11 +101,15 @@ Count: 191
 | 1030/bd       | Brand bij papierrecyclaar                     | 55887       | 2026-11-17 | False    |
 | 1030/abd      | Brand bij papierrecyclaar                     | 56887       | 2026-11-07 | False    |
 | 1034/ag       | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
+| 1034/bc       | Brand in nucleaire installatie                | 98450       | 2026-11-20 | False    |
 | 1034/bd       | Brand in nucleaire installatie                | 92200       | 2026-09-07 | False    |
+| 1034/be       | Brand in nucleaire installatie                | 92075       | 2026-11-20 | False    |
 | 1034/bf       | Brand in nucleaire installatie                | 91950       | 2026-09-13 | False    |
 | 1034/cd       | Brand in nucleaire installatie                | 77210       | 2026-11-11 | False    |
+| 1034/ce       | Brand in nucleaire installatie                | 77110       | 2026-11-20 | False    |
 | 1034/cf       | Brand in nucleaire installatie                | 77010       | 2026-11-16 | False    |
 | 1034/dg       | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
+| 1034/eh       | Brand in nucleaire installatie                | 71560       | 2026-11-20 | False    |
 | 1034/abf      | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
 | 1034/ade      | Brand in nucleaire installatie                | 72910       | 2026-07-11 | False    |
 | 1034/adf      | Brand in nucleaire installatie                | 72810       | 2026-11-15 | False    |
@@ -112,6 +122,7 @@ Count: 191
 | 1034/bdf      | Brand in nucleaire installatie                | 93700       | 2026-08-07 | False    |
 | 1034/bdh      | Brand in nucleaire installatie                | 93262       | 2026-09-27 | False    |
 | 1034/bef      | Brand in nucleaire installatie                | 93575       | 2026-10-17 | False    |
+| 1034/beg      | Brand in nucleaire installatie                | 94075       | 2026-11-20 | False    |
 | 1034/beh      | Brand in nucleaire installatie                | 93137       | 2026-10-06 | False    |
 | 1034/efh      | Brand in nucleaire installatie                | 72760       | 2026-10-29 | False    |
 | 1034/fgh      | Brand in nucleaire installatie                | 73060       | 2026-10-02 | False    |
@@ -196,6 +207,7 @@ Count: 191
 | 1229/cefg     | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
 | 1229/bcdfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 67425       | 2026-11-19 | False    |
 | 1229/bcefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 67550       | 2026-11-14 | False    |
+| 1229/bdefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 67175       | 2026-11-20 | False    |
 | 1246/c        | Rietkapbrand (Grip 2)                         | 20510       | 2026-11-05 | False    |
 | 1251/c        | Blikseminslag rietenkap (Grip 2)              | 21560       | 2026-11-09 | False    |
 | 1259/ab       | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
