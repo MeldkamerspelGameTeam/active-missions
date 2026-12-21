@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 285
+Count: 284
 
 # Active old-seen missions
 
-Count: 203
+Count: 202
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -170,7 +170,6 @@ Count: 203
 | 1229/ac       | Dieseltrein met gevaarlijke stoffen ontspoord | 33790       | 2026-08-29 | False    |
 | 1229/ad       | Dieseltrein met gevaarlijke stoffen ontspoord | 33490       | 2026-08-17 | False    |
 | 1229/ae       | Dieseltrein met gevaarlijke stoffen ontspoord | 33590       | 2026-08-19 | False    |
-| 1229/af       | Dieseltrein met gevaarlijke stoffen ontspoord | 37490       | 2026-10-28 | False    |
 | 1229/bd       | Dieseltrein met gevaarlijke stoffen ontspoord | 44550       | 2026-09-17 | False    |
 | 1229/be       | Dieseltrein met gevaarlijke stoffen ontspoord | 44675       | 2026-08-07 | False    |
 | 1229/de       | Dieseltrein met gevaarlijke stoffen ontspoord | 34490       | 2026-07-25 | False    |
