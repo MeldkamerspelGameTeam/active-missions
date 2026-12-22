@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1156
+Count: 1154
 
 # Active never-seen missions
 
-Count: 1051
+Count: 1049
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -810,7 +810,6 @@ Count: 1051
 | 1228/abcg      | Trein ontspoord na botsing met goederentrein       | 40362       | never     | False    |
 | 1228/abde      | Trein ontspoord na botsing met goederentrein       | 31540       | never     | False    |
 | 1228/abdg      | Trein ontspoord na botsing met goederentrein       | 31140       | never     | False    |
-| 1228/abdh      | Trein ontspoord na botsing met goederentrein       | 40990       | never     | False    |
 | 1228/abef      | Trein ontspoord na botsing met goederentrein       | 31740       | never     | False    |
 | 1228/abeg      | Trein ontspoord na botsing met goederentrein       | 31340       | never     | False    |
 | 1228/abeh      | Trein ontspoord na botsing met goederentrein       | 41190       | never     | False    |
@@ -1028,7 +1027,6 @@ Count: 1051
 | 1268/acde      | Brand in boerderij (Grip 1)                        | 41312       | never     | False    |
 | 1268/bcde      | Brand in boerderij (Grip 1)                        | 30900       | never     | False    |
 | 1268/abcde     | Brand in boerderij (Grip 1)                        | 42312       | never     | False    |
-| 1269/a         | Brand in boerderij (Grip 2)                        | 39462       | never     | False    |
 | 1269/b         | Brand in boerderij (Grip 2)                        | 29420       | never     | False    |
 | 1269/c         | Brand in boerderij (Grip 2)                        | 31520       | never     | False    |
 | 1269/d         | Brand in boerderij (Grip 2)                        | 29420       | never     | False    |
