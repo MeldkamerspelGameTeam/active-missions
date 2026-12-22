@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 283
+Count: 288
 
 # Active old-seen missions
 
-Count: 201
+Count: 206
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -29,6 +29,7 @@ Count: 201
 | 800/a         | Groep zwemmers in problemen                   | 4120        | 2026-11-20 | False    |
 | 801/a         | Groep kitesurfers in problemen                | 4790        | 2026-11-14 | False    |
 | 803/a         | Persoon vermist rondom mui                    | 3370        | 2026-11-20 | False    |
+| 881/b         | Duinbrand (Grip 3)                            | 45654       | 2026-11-21 | False    |
 | 885/ac        | Brand in vuurwerkopslag                       | 54670       | 2026-11-14 | False    |
 | 885/ad        | Brand in vuurwerkopslag                       | 50120       | 2026-10-31 | False    |
 | 885/ae        | Brand in vuurwerkopslag                       | 50270       | 2026-10-06 | False    |
@@ -71,6 +72,7 @@ Count: 201
 | 901/acde      | Trein ontspoord                               | 38337       | 2026-09-20 | False    |
 | 901/acef      | Trein ontspoord                               | 38337       | 2026-09-11 | False    |
 | 901/bcde      | Trein ontspoord                               | 38337       | 2026-08-06 | False    |
+| 901/bcef      | Trein ontspoord                               | 38337       | 2026-11-21 | False    |
 | 901/bceg      | Trein ontspoord                               | 49587       | 2026-08-26 | False    |
 | 901/bcfg      | Trein ontspoord                               | 50587       | 2026-11-11 | False    |
 | 901/bdef      | Trein ontspoord                               | 29520       | 2026-10-04 | False    |
@@ -137,6 +139,7 @@ Count: 201
 | 1104/bc       | Aanrijding trein & betonmixer                 | 22912       | 2026-11-14 | False    |
 | 1104/cde      | Aanrijding trein & betonmixer                 | 22680       | 2026-11-06 | False    |
 | 1202/b        | Brand in ziekenhuis (Grip 1)                  | 13380       | 2026-08-13 | False    |
+| 1202/ab       | Brand in ziekenhuis (Grip 1)                  | 19225       | 2026-11-21 | False    |
 | 1203/b        | Brand in ziekenhuis (Grip 2)                  | 20850       | 2026-08-27 | False    |
 | 1203/bc       | Brand in ziekenhuis (Grip 2)                  | 21650       | 2026-10-05 | False    |
 | 1207/b        | Brand in station (Grip 2)                     | 42760       | 2026-07-12 | False    |
@@ -209,6 +212,8 @@ Count: 201
 | 1246/c        | Rietkapbrand (Grip 2)                         | 20510       | 2026-11-05 | False    |
 | 1251/c        | Blikseminslag rietenkap (Grip 2)              | 21560       | 2026-11-09 | False    |
 | 1259/ab       | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
+| 1263/bf       | Dijkdoorbraak                                 | 47110       | 2026-11-21 | False    |
+| 1263/abcde    | Dijkdoorbraak                                 | 69675       | 2026-11-21 | False    |
 
 # Inactive old-seen missions
 

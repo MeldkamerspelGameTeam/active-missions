@@ -431,24 +431,24 @@ Count: 32
 | 177    | Gevallen persoon door gladheid                                     | None        | 2026-12-21 | False    |
 | 178    | Donkere dagen offensief                                            | 670         | 2026-12-21 | False    |
 | 179    | Snijwond door gebroken kerstbal                                    | None        | 2026-12-21 | False    |
-| 371    | Verlaten slee langs waterkant                                      | 1510        | 2026-12-20 | False    |
+| 371    | Verlaten slee langs waterkant                                      | 1510        | 2026-12-22 | False    |
 | 372    | Brandende kerststal                                                | 500         | 2026-12-21 | False    |
 | 373    | Brandwonden door gourmetstel                                       | None        | 2026-12-21 | False    |
 | 374    | Geluidsoverlast door kerstmuziek                                   | 500         | 2026-12-21 | False    |
 | 375    | Persoon bekneld onder kerstpakketten                               | 1420        | 2026-12-21 | False    |
 | 542    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-21 | False    |
-| 543    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-21 | False    |
-| 544    | Gevallen persoon door gladheid                                     | None        | 2026-12-21 | False    |
-| 545    | Gevallen persoon door gladheid                                     | None        | 2026-12-21 | False    |
+| 543    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-22 | False    |
+| 544    | Gevallen persoon door gladheid                                     | None        | 2026-12-22 | False    |
+| 545    | Gevallen persoon door gladheid                                     | None        | 2026-12-22 | False    |
 | 546    | Donkere dagen offensief                                            | 670         | 2026-12-21 | False    |
 | 547    | Donkere dagen offensief                                            | 670         | 2026-12-21 | False    |
 | 997    | Kerstdecoratie in brand                                            | 670         | 2026-12-21 | False    |
 | 998    | De slee van de kerstman blokkeert de weg                           | 670         | 2026-12-21 | False    |
 | 999    | Kerstboom gestolen                                                 | 840         | 2026-12-21 | False    |
 | 1000   | Kerstcadeau's gestolen in winkelcentrum                            | 670         | 2026-12-21 | False    |
-| 1072   | Kerstman vast in schoorsteen                                       | 1250        | 2026-12-21 | False    |
+| 1072   | Kerstman vast in schoorsteen                                       | 1250        | 2026-12-22 | False    |
 | 1073   | Kerstdecoratie op de weg                                           | 500         | 2026-12-21 | False    |
 | 1105   | Gevecht om de lelijkste kersttrui                                  | 1800        | 2026-12-21 | False    |
 | 1183   | Peperkoekhuis in brand                                             | 3050        | 2026-12-21 | False    |
-| 1184   | Voetganger aangereden door rendier                                 | 1250        | 2026-12-21 | False    |
+| 1184   | Voetganger aangereden door rendier                                 | 1250        | 2026-12-22 | False    |
 | 1185   | Protesterende elven                                                | 5640        | 2026-12-21 | False    |
