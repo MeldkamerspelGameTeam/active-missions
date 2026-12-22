@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 288
+Count: 287
 
 # Active old-seen missions
 
-Count: 206
+Count: 205
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -26,7 +26,6 @@ Count: 206
 | 592           | Brand op bedrijventerrein                     | 12540       | 2026-11-09 | False    |
 | 763/a         | Toezicht bij manifestatie                     | 5515        | 2026-11-04 | False    |
 | 787/abc       | Persoon bekneld in gierput                    | 7110        | 2026-11-01 | False    |
-| 800/a         | Groep zwemmers in problemen                   | 4120        | 2026-11-20 | False    |
 | 801/a         | Groep kitesurfers in problemen                | 4790        | 2026-11-14 | False    |
 | 803/a         | Persoon vermist rondom mui                    | 3370        | 2026-11-20 | False    |
 | 881/b         | Duinbrand (Grip 3)                            | 45654       | 2026-11-21 | False    |
