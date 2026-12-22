@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1154
+Count: 1153
 
 # Active never-seen missions
 
-Count: 1049
+Count: 1048
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -998,7 +998,6 @@ Count: 1049
 | 1263/adef      | Dijkdoorbraak                                      | 54390       | never     | False    |
 | 1263/bcef      | Dijkdoorbraak                                      | 68075       | never     | False    |
 | 1263/cdef      | Dijkdoorbraak                                      | 68425       | never     | False    |
-| 1268/b         | Brand in boerderij (Grip 1)                        | 26000       | never     | False    |
 | 1268/d         | Brand in boerderij (Grip 1)                        | 26000       | never     | False    |
 | 1268/e         | Brand in boerderij (Grip 1)                        | 26400       | never     | False    |
 | 1268/ab        | Brand in boerderij (Grip 1)                        | 36187       | never     | False    |
