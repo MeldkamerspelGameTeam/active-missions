@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1152
+Count: 1150
 
 # Active never-seen missions
 
-Count: 1047
+Count: 1045
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -52,7 +52,6 @@ Count: 1047
 | 327/bcd        | Brand in landbouwschuur (Grip 2)                   | 41390       | never     | False    |
 | 327/bce        | Brand in landbouwschuur (Grip 2)                   | 42190       | never     | False    |
 | 327/bde        | Brand in landbouwschuur (Grip 2)                   | 42190       | never     | False    |
-| 327/cde        | Brand in landbouwschuur (Grip 2)                   | 39090       | never     | False    |
 | 327/abcd       | Brand in landbouwschuur (Grip 2)                   | 55425       | never     | False    |
 | 327/abce       | Brand in landbouwschuur (Grip 2)                   | 56425       | never     | False    |
 | 327/abde       | Brand in landbouwschuur (Grip 2)                   | 56425       | never     | False    |
@@ -722,7 +721,6 @@ Count: 1047
 | 1206/bcd       | Brand in station (Grip 1)                          | 29800       | never     | False    |
 | 1207/d         | Brand in station (Grip 2)                          | 42560       | never     | False    |
 | 1207/bd        | Brand in station (Grip 2)                          | 43360       | never     | False    |
-| 1207/cd        | Brand in station (Grip 2)                          | 43360       | never     | False    |
 | 1207/abd       | Brand in station (Grip 2)                          | 56700       | never     | False    |
 | 1207/bcd       | Brand in station (Grip 2)                          | 44160       | never     | False    |
 | 1207/abcd      | Brand in station (Grip 2)                          | 57700       | never     | False    |
