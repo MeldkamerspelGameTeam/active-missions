@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 287
+Count: 291
 
 # Active old-seen missions
 
-Count: 205
+Count: 209
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -52,6 +52,7 @@ Count: 205
 | 899/a         | Aanrijding bus en tram                        | 10620       | 2026-11-20 | False    |
 | 901/b         | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
 | 901/d         | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
+| 901/f         | Trein ontspoord                               | 25920       | 2026-11-22 | False    |
 | 901/ab        | Trein ontspoord                               | 25720       | 2026-08-14 | False    |
 | 901/cf        | Trein ontspoord                               | 36087       | 2026-08-17 | False    |
 | 901/abc       | Trein ontspoord                               | 35837       | 2026-08-06 | False    |
@@ -136,12 +137,14 @@ Count: 205
 | 1034/acegh    | Brand in nucleaire installatie                | 80360       | 2026-10-28 | False    |
 | 1104/ab       | Aanrijding trein & betonmixer                 | 22662       | 2026-11-02 | False    |
 | 1104/bc       | Aanrijding trein & betonmixer                 | 22912       | 2026-11-14 | False    |
+| 1104/bd       | Aanrijding trein & betonmixer                 | 22412       | 2026-11-22 | False    |
 | 1104/cde      | Aanrijding trein & betonmixer                 | 22680       | 2026-11-06 | False    |
 | 1202/b        | Brand in ziekenhuis (Grip 1)                  | 13380       | 2026-08-13 | False    |
 | 1202/ab       | Brand in ziekenhuis (Grip 1)                  | 19225       | 2026-11-21 | False    |
 | 1203/b        | Brand in ziekenhuis (Grip 2)                  | 20850       | 2026-08-27 | False    |
 | 1203/bc       | Brand in ziekenhuis (Grip 2)                  | 21650       | 2026-10-05 | False    |
 | 1207/b        | Brand in station (Grip 2)                     | 42760       | 2026-07-12 | False    |
+| 1207/bc       | Brand in station (Grip 2)                     | 43560       | 2026-11-22 | False    |
 | 1228/ac       | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-08-06 | False    |
 | 1228/bd       | Trein ontspoord na botsing met goederentrein  | 28740       | 2026-11-12 | False    |
 | 1228/bf       | Trein ontspoord na botsing met goederentrein  | 28940       | 2026-08-26 | False    |
@@ -212,6 +215,7 @@ Count: 205
 | 1251/c        | Blikseminslag rietenkap (Grip 2)              | 21560       | 2026-11-09 | False    |
 | 1259/ab       | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
 | 1263/bf       | Dijkdoorbraak                                 | 47110       | 2026-11-21 | False    |
+| 1263/abd      | Dijkdoorbraak                                 | 48390       | 2026-11-22 | False    |
 | 1263/abcde    | Dijkdoorbraak                                 | 69675       | 2026-11-21 | False    |
 
 # Inactive old-seen missions
