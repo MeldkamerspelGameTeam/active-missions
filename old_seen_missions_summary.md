@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 290
+Count: 288
 
 # Active old-seen missions
 
-Count: 208
+Count: 206
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -110,7 +110,6 @@ Count: 208
 | 1034/ce       | Brand in nucleaire installatie                | 77110       | 2026-11-20 | False    |
 | 1034/cf       | Brand in nucleaire installatie                | 77010       | 2026-11-16 | False    |
 | 1034/dg       | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
-| 1034/eh       | Brand in nucleaire installatie                | 71560       | 2026-11-20 | False    |
 | 1034/abf      | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
 | 1034/ade      | Brand in nucleaire installatie                | 72910       | 2026-07-11 | False    |
 | 1034/adf      | Brand in nucleaire installatie                | 72810       | 2026-11-15 | False    |
@@ -197,7 +196,6 @@ Count: 208
 | 1229/def      | Dieseltrein met gevaarlijke stoffen ontspoord | 40190       | 2026-08-01 | False    |
 | 1229/dfg      | Dieseltrein met gevaarlijke stoffen ontspoord | 48990       | 2026-10-07 | False    |
 | 1229/efg      | Dieseltrein met gevaarlijke stoffen ontspoord | 49090       | 2026-10-25 | False    |
-| 1229/abde     | Dieseltrein met gevaarlijke stoffen ontspoord | 47800       | 2026-11-18 | False    |
 | 1229/abdg     | Dieseltrein met gevaarlijke stoffen ontspoord | 58800       | 2026-11-10 | False    |
 | 1229/acdg     | Dieseltrein met gevaarlijke stoffen ontspoord | 46090       | 2026-08-27 | False    |
 | 1229/aceg     | Dieseltrein met gevaarlijke stoffen ontspoord | 46190       | 2026-11-01 | False    |
