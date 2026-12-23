@@ -1427,7 +1427,7 @@
   "901/abcdefg": "newly_active",
   "901/abcdeg": "newly_active",
   "901/abcdf": "back_active",
-  "901/abcdfg": "newly_discovered",
+  "901/abcdfg": "newly_active",
   "901/abcdg": "newly_discovered",
   "901/abce": "old_seen",
   "901/abcef": "back_active",
