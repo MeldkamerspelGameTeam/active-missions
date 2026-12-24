@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 293
+Count: 291
 
 # Active old-seen missions
 
-Count: 211
+Count: 209
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -110,7 +110,6 @@ Count: 211
 | 1034/bf       | Brand in nucleaire installatie                | 91950       | 2026-09-13 | False    |
 | 1034/cd       | Brand in nucleaire installatie                | 77210       | 2026-11-11 | False    |
 | 1034/ce       | Brand in nucleaire installatie                | 77110       | 2026-11-20 | False    |
-| 1034/cf       | Brand in nucleaire installatie                | 77010       | 2026-11-16 | False    |
 | 1034/dg       | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
 | 1034/abf      | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
 | 1034/abg      | Brand in nucleaire installatie                | 93450       | 2026-11-23 | False    |
@@ -218,7 +217,6 @@ Count: 211
 | 1263/bf       | Dijkdoorbraak                                 | 47110       | 2026-11-21 | False    |
 | 1263/abd      | Dijkdoorbraak                                 | 48390       | 2026-11-22 | False    |
 | 1263/bdf      | Dijkdoorbraak                                 | 48190       | 2026-11-23 | False    |
-| 1263/abcde    | Dijkdoorbraak                                 | 69675       | 2026-11-21 | False    |
 
 # Inactive old-seen missions
 
