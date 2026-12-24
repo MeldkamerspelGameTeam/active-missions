@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 287
+Count: 294
 
 # Active old-seen missions
 
-Count: 205
+Count: 212
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -36,6 +36,7 @@ Count: 205
 | 885/bd        | Brand in vuurwerkopslag                       | 65337       | 2026-10-12 | False    |
 | 885/be        | Brand in vuurwerkopslag                       | 65525       | 2026-10-05 | False    |
 | 885/cd        | Brand in vuurwerkopslag                       | 54520       | 2026-11-17 | False    |
+| 885/ce        | Brand in vuurwerkopslag                       | 54670       | 2026-11-23 | False    |
 | 885/cf        | Brand in vuurwerkopslag                       | 55070       | 2026-10-31 | False    |
 | 885/de        | Brand in vuurwerkopslag                       | 50120       | 2026-10-30 | False    |
 | 885/df        | Brand in vuurwerkopslag                       | 50520       | 2026-11-02 | False    |
@@ -54,6 +55,7 @@ Count: 205
 | 901/d         | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
 | 901/f         | Trein ontspoord                               | 25920       | 2026-11-22 | False    |
 | 901/ab        | Trein ontspoord                               | 25720       | 2026-08-14 | False    |
+| 901/bc        | Trein ontspoord                               | 34837       | 2026-11-23 | False    |
 | 901/cf        | Trein ontspoord                               | 36087       | 2026-08-17 | False    |
 | 901/abc       | Trein ontspoord                               | 35837       | 2026-08-06 | False    |
 | 901/abf       | Trein ontspoord                               | 27520       | 2026-10-27 | False    |
@@ -97,6 +99,7 @@ Count: 205
 | 929/cde       | Brand in gasverdeelstation                    | 33160       | 2026-10-02 | False    |
 | 942/ab        | Schoolbus te water                            | 5750        | 2026-10-16 | False    |
 | 974/a         | Ontspoorde tram botst tegen gebouw            | 20230       | 2026-10-28 | False    |
+| 974/ab        | Ontspoorde tram botst tegen gebouw            | 28975       | 2026-11-23 | False    |
 | 980           | Uit de hand gelopen manifestatie              | 45080       | 2026-09-17 | False    |
 | 1030/ad       | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
 | 1030/bd       | Brand bij papierrecyclaar                     | 55887       | 2026-11-17 | False    |
@@ -111,6 +114,8 @@ Count: 205
 | 1034/cf       | Brand in nucleaire installatie                | 77010       | 2026-11-16 | False    |
 | 1034/dg       | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
 | 1034/abf      | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
+| 1034/abg      | Brand in nucleaire installatie                | 93450       | 2026-11-23 | False    |
+| 1034/acd      | Brand in nucleaire installatie                | 78010       | 2026-11-23 | False    |
 | 1034/ade      | Brand in nucleaire installatie                | 72910       | 2026-07-11 | False    |
 | 1034/adf      | Brand in nucleaire installatie                | 72810       | 2026-11-15 | False    |
 | 1034/adh      | Brand in nucleaire installatie                | 72460       | 2026-11-18 | False    |
@@ -142,6 +147,7 @@ Count: 205
 | 1203/b        | Brand in ziekenhuis (Grip 2)                  | 20850       | 2026-08-27 | False    |
 | 1203/bc       | Brand in ziekenhuis (Grip 2)                  | 21650       | 2026-10-05 | False    |
 | 1207/b        | Brand in station (Grip 2)                     | 42760       | 2026-07-12 | False    |
+| 1207/ab       | Brand in station (Grip 2)                     | 55950       | 2026-11-23 | False    |
 | 1207/bc       | Brand in station (Grip 2)                     | 43560       | 2026-11-22 | False    |
 | 1228/ac       | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-08-06 | False    |
 | 1228/bd       | Trein ontspoord na botsing met goederentrein  | 28740       | 2026-11-12 | False    |
@@ -212,6 +218,7 @@ Count: 205
 | 1259/ab       | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
 | 1263/bf       | Dijkdoorbraak                                 | 47110       | 2026-11-21 | False    |
 | 1263/abd      | Dijkdoorbraak                                 | 48390       | 2026-11-22 | False    |
+| 1263/bdf      | Dijkdoorbraak                                 | 48190       | 2026-11-23 | False    |
 | 1263/abcde    | Dijkdoorbraak                                 | 69675       | 2026-11-21 | False    |
 
 # Inactive old-seen missions
