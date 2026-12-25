@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 292
+Count: 291
 
 # Active old-seen missions
 
-Count: 210
+Count: 209
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -28,7 +28,6 @@ Count: 210
 | 787/abc       | Persoon bekneld in gierput                    | 7110        | 2026-11-01 | False    |
 | 801/a         | Groep kitesurfers in problemen                | 4790        | 2026-11-14 | False    |
 | 803/a         | Persoon vermist rondom mui                    | 3370        | 2026-11-20 | False    |
-| 881/b         | Duinbrand (Grip 3)                            | 45654       | 2026-11-21 | False    |
 | 885/ac        | Brand in vuurwerkopslag                       | 54670       | 2026-11-14 | False    |
 | 885/ad        | Brand in vuurwerkopslag                       | 50120       | 2026-10-31 | False    |
 | 885/ae        | Brand in vuurwerkopslag                       | 50270       | 2026-10-06 | False    |

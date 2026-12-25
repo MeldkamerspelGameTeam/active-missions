@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1141
+Count: 1140
 
 # Active never-seen missions
 
-Count: 1036
+Count: 1035
 
 | ID             | Name                                               | Avg Credits | Last Seen | Inactive |
 | -------------- | -------------------------------------------------- | ----------: | --------- | -------- |
@@ -212,7 +212,6 @@ Count: 1036
 | 901/cefg       | Trein ontspoord                                    | 50837       | never     | False    |
 | 901/abcdg      | Trein ontspoord                                    | 51587       | never     | False    |
 | 901/abcfg      | Trein ontspoord                                    | 51587       | never     | False    |
-| 901/abdfg      | Trein ontspoord                                    | 40120       | never     | False    |
 | 901/acdeg      | Trein ontspoord                                    | 51837       | never     | False    |
 | 901/adefg      | Trein ontspoord                                    | 40320       | never     | False    |
 | 901/bcdfg      | Trein ontspoord                                    | 52837       | never     | False    |
