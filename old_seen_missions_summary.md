@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 291
+Count: 290
 
 # Active old-seen missions
 
-Count: 209
+Count: 208
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -208,7 +208,6 @@ Count: 209
 | 1229/cdfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 50990       | 2026-11-14 | False    |
 | 1229/cefg     | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
 | 1229/bcdfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 67425       | 2026-11-19 | False    |
-| 1229/bcefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 67550       | 2026-11-14 | False    |
 | 1229/bdefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 67175       | 2026-11-20 | False    |
 | 1246/c        | Rietkapbrand (Grip 2)                         | 20510       | 2026-11-05 | False    |
 | 1251/c        | Blikseminslag rietenkap (Grip 2)              | 21560       | 2026-11-09 | False    |
