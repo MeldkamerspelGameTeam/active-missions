@@ -1627,7 +1627,7 @@
   "929/bef": "newly_discovered",
   "929/bf": "newly_active",
   "929/c": "newly_active",
-  "929/cd": "old_seen",
+  "929/cd": "back_active",
   "929/cde": "old_seen",
   "929/cdef": "newly_discovered",
   "929/cdf": "newly_discovered",
