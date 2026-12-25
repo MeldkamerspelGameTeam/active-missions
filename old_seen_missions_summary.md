@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 291
+Count: 293
 
 # Active old-seen missions
 
-Count: 209
+Count: 211
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -111,6 +111,7 @@ Count: 209
 | 1034/cd       | Brand in nucleaire installatie                | 77210       | 2026-11-11 | False    |
 | 1034/ce       | Brand in nucleaire installatie                | 77110       | 2026-11-20 | False    |
 | 1034/dg       | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
+| 1034/dh       | Brand in nucleaire installatie                | 71660       | 2026-11-24 | False    |
 | 1034/abf      | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
 | 1034/abg      | Brand in nucleaire installatie                | 93450       | 2026-11-23 | False    |
 | 1034/acd      | Brand in nucleaire installatie                | 78010       | 2026-11-23 | False    |
@@ -147,6 +148,7 @@ Count: 209
 | 1207/b        | Brand in station (Grip 2)                     | 42760       | 2026-07-12 | False    |
 | 1207/ab       | Brand in station (Grip 2)                     | 55950       | 2026-11-23 | False    |
 | 1207/bc       | Brand in station (Grip 2)                     | 43560       | 2026-11-22 | False    |
+| 1227/a        | Brand in passagierstrein (Grip 1)             | 21970       | 2026-11-24 | False    |
 | 1228/ac       | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-08-06 | False    |
 | 1228/bd       | Trein ontspoord na botsing met goederentrein  | 28740       | 2026-11-12 | False    |
 | 1228/bf       | Trein ontspoord na botsing met goederentrein  | 28940       | 2026-08-26 | False    |
@@ -202,7 +204,6 @@ Count: 209
 | 1229/abdg     | Dieseltrein met gevaarlijke stoffen ontspoord | 58800       | 2026-11-10 | False    |
 | 1229/acdg     | Dieseltrein met gevaarlijke stoffen ontspoord | 46090       | 2026-08-27 | False    |
 | 1229/aceg     | Dieseltrein met gevaarlijke stoffen ontspoord | 46190       | 2026-11-01 | False    |
-| 1229/acfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 50090       | 2026-09-29 | False    |
 | 1229/bdeg     | Dieseltrein met gevaarlijke stoffen ontspoord | 60050       | 2026-11-16 | False    |
 | 1229/bdfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 64925       | 2026-11-06 | False    |
 | 1229/cdeg     | Dieseltrein met gevaarlijke stoffen ontspoord | 47090       | 2026-11-18 | False    |
@@ -217,6 +218,7 @@ Count: 209
 | 1263/bf       | Dijkdoorbraak                                 | 47110       | 2026-11-21 | False    |
 | 1263/abd      | Dijkdoorbraak                                 | 48390       | 2026-11-22 | False    |
 | 1263/bdf      | Dijkdoorbraak                                 | 48190       | 2026-11-23 | False    |
+| 1263/abce     | Dijkdoorbraak                                 | 68325       | 2026-11-24 | False    |
 
 # Inactive old-seen missions
 
