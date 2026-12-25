@@ -437,7 +437,7 @@ Count: 32
 | 374    | Geluidsoverlast door kerstmuziek                                   | 500         | 2026-12-25 | False    |
 | 375    | Persoon bekneld onder kerstpakketten                               | 1420        | 2026-12-25 | False    |
 | 542    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-25 | False    |
-| 543    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-25 | False    |
+| 543    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-26 | False    |
 | 544    | Gevallen persoon door gladheid                                     | None        | 2026-12-25 | False    |
 | 545    | Gevallen persoon door gladheid                                     | None        | 2026-12-25 | False    |
 | 546    | Donkere dagen offensief                                            | 670         | 2026-12-25 | False    |
