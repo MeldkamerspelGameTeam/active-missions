@@ -1,15 +1,14 @@
 # Old seen missions (older than 30 days)
 
-Count: 290
+Count: 289
 
 # Active old-seen missions
 
-Count: 208
+Count: 207
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
 | 59            | Brand in opslagloods                          | 13710       | 2026-10-13 | False    |
-| 145           | Natuurbrand                                   | 70194       | 2026-10-03 | False    |
 | 181/a         | Verkeersongeval met beknelling                | 2890        | 2026-08-14 | False    |
 | 183/a         | Paard in sloot                                | 1700        | 2026-11-09 | False    |
 | 183/b         | Paard in sloot                                | 1600        | 2026-11-13 | False    |
