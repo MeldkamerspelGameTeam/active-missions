@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 289
+Count: 290
 
 # Active old-seen missions
 
-Count: 207
+Count: 208
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -94,7 +94,6 @@ Count: 207
 | 929/bde       | Brand in gasverdeelstation                    | 38637       | 2026-07-21 | False    |
 | 929/cde       | Brand in gasverdeelstation                    | 33160       | 2026-10-02 | False    |
 | 942/ab        | Schoolbus te water                            | 5750        | 2026-10-16 | False    |
-| 974/a         | Ontspoorde tram botst tegen gebouw            | 20230       | 2026-10-28 | False    |
 | 974/ab        | Ontspoorde tram botst tegen gebouw            | 28975       | 2026-11-23 | False    |
 | 980           | Uit de hand gelopen manifestatie              | 45080       | 2026-09-17 | False    |
 | 1030/ad       | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
@@ -146,6 +145,7 @@ Count: 207
 | 1207/ab       | Brand in station (Grip 2)                     | 55950       | 2026-11-23 | False    |
 | 1207/bc       | Brand in station (Grip 2)                     | 43560       | 2026-11-22 | False    |
 | 1227/a        | Brand in passagierstrein (Grip 1)             | 21970       | 2026-11-24 | False    |
+| 1228          | Trein ontspoord na botsing met goederentrein  | 26140       | 2026-11-25 | False    |
 | 1228/ac       | Trein ontspoord na botsing met goederentrein  | 37362       | 2026-08-06 | False    |
 | 1228/bd       | Trein ontspoord na botsing met goederentrein  | 28740       | 2026-11-12 | False    |
 | 1228/bf       | Trein ontspoord na botsing met goederentrein  | 28940       | 2026-08-26 | False    |
@@ -209,6 +209,7 @@ Count: 207
 | 1229/bcdfg    | Dieseltrein met gevaarlijke stoffen ontspoord | 67425       | 2026-11-19 | False    |
 | 1229/bdefg    | Dieseltrein met gevaarlijke stoffen ontspoord | 67175       | 2026-11-20 | False    |
 | 1246/c        | Rietkapbrand (Grip 2)                         | 20510       | 2026-11-05 | False    |
+| 1250/ac       | Blikseminslag rietenkap (Grip 1)              | 18500       | 2026-11-25 | False    |
 | 1251/c        | Blikseminslag rietenkap (Grip 2)              | 21560       | 2026-11-09 | False    |
 | 1259/ab       | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
 | 1263/bf       | Dijkdoorbraak                                 | 47110       | 2026-11-21 | False    |
