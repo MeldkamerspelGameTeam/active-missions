@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 289
+Count: 288
 
 # Active old-seen missions
 
-Count: 207
+Count: 206
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -51,7 +51,6 @@ Count: 207
 | 899/a         | Aanrijding bus en tram                        | 10620       | 2026-11-20 | False    |
 | 901/b         | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
 | 901/d         | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
-| 901/f         | Trein ontspoord                               | 25920       | 2026-11-22 | False    |
 | 901/ab        | Trein ontspoord                               | 25720       | 2026-08-14 | False    |
 | 901/bc        | Trein ontspoord                               | 34837       | 2026-11-23 | False    |
 | 901/cf        | Trein ontspoord                               | 36087       | 2026-08-17 | False    |
