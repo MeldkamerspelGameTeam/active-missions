@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1137
+Count: 1135
 
 # Active never-seen missions
 
-Count: 1032
+Count: 1030
 
 | ID             | Name                                            | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------- | ----------: | --------- | -------- |
@@ -323,7 +323,6 @@ Count: 1032
 | 1034/dhi       | Brand in nucleaire installatie                  | 72260       | never     | False    |
 | 1034/efg       | Brand in nucleaire installatie                  | 73510       | never     | False    |
 | 1034/efi       | Brand in nucleaire installatie                  | 72510       | never     | False    |
-| 1034/egh       | Brand in nucleaire installatie                  | 73160       | never     | False    |
 | 1034/ehi       | Brand in nucleaire installatie                  | 72160       | never     | False    |
 | 1034/fgi       | Brand in nucleaire installatie                  | 72810       | never     | False    |
 | 1034/fhi       | Brand in nucleaire installatie                  | 72060       | never     | False    |
@@ -953,7 +952,6 @@ Count: 1032
 | 1263/e         | Dijkdoorbraak                                   | 50310       | never     | False    |
 | 1263/f         | Dijkdoorbraak                                   | 46310       | never     | False    |
 | 1263/ac        | Dijkdoorbraak                                   | 60575       | never     | False    |
-| 1263/ad        | Dijkdoorbraak                                   | 47590       | never     | False    |
 | 1263/ae        | Dijkdoorbraak                                   | 51910       | never     | False    |
 | 1263/af        | Dijkdoorbraak                                   | 47910       | never     | False    |
 | 1263/bc        | Dijkdoorbraak                                   | 59575       | never     | False    |
