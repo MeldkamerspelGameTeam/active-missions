@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1135
+Count: 1131
 
 # Active never-seen missions
 
-Count: 1030
+Count: 1026
 
 | ID             | Name                                            | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------- | ----------: | --------- | -------- |
@@ -326,7 +326,6 @@ Count: 1030
 | 1034/ehi       | Brand in nucleaire installatie                  | 72160       | never     | False    |
 | 1034/fgi       | Brand in nucleaire installatie                  | 72810       | never     | False    |
 | 1034/fhi       | Brand in nucleaire installatie                  | 72060       | never     | False    |
-| 1034/ghi       | Brand in nucleaire installatie                  | 72460       | never     | False    |
 | 1034/abce      | Brand in nucleaire installatie                  | 101075      | never     | False    |
 | 1034/abcf      | Brand in nucleaire installatie                  | 100950      | never     | False    |
 | 1034/abch      | Brand in nucleaire installatie                  | 100512      | never     | False    |
@@ -701,7 +700,6 @@ Count: 1030
 | 1203/d         | Brand in ziekenhuis (Grip 2)                    | 20650       | never     | False    |
 | 1203/bd        | Brand in ziekenhuis (Grip 2)                    | 21450       | never     | False    |
 | 1203/cd        | Brand in ziekenhuis (Grip 2)                    | 21450       | never     | False    |
-| 1203/acd       | Brand in ziekenhuis (Grip 2)                    | 29312       | never     | False    |
 | 1203/bcd       | Brand in ziekenhuis (Grip 2)                    | 22250       | never     | False    |
 | 1203/abcd      | Brand in ziekenhuis (Grip 2)                    | 30312       | never     | False    |
 | 1206/b         | Brand in station (Grip 1)                       | 28400       | never     | False    |
@@ -926,9 +924,7 @@ Count: 1030
 | 1229/cfg       | Dieseltrein met gevaarlijke stoffen ontspoord   | 49290       | never     | False    |
 | 1229/adfg      | Dieseltrein met gevaarlijke stoffen ontspoord   | 49790       | never     | False    |
 | 1229/aefg      | Dieseltrein met gevaarlijke stoffen ontspoord   | 49890       | never     | False    |
-| 1229/befg      | Dieseltrein met gevaarlijke stoffen ontspoord   | 65050       | never     | False    |
 | 1233/cd        | Brand in tram (Grip 1)                          | 23480       | never     | False    |
-| 1241/ab        | Brand in diervoerfabriek (Grip 1)               | 16462       | never     | False    |
 | 1245/d         | Rietkapbrand (Grip 1)                           | 17070       | never     | False    |
 | 1245/cd        | Rietkapbrand (Grip 1)                           | 17470       | never     | False    |
 | 1245/acd       | Rietkapbrand (Grip 1)                           | 18270       | never     | False    |
