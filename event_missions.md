@@ -425,7 +425,7 @@ Count: 32
 | 171    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-27 | True     |
 | 172    | Gevallen kerstman                                                  | None        | 2026-12-27 | True     |
 | 173    | Ruzie op de kerstmarkt                                             | 670         | 2026-12-27 | True     |
-| 174    | Diefstal op de kerstmarkt                                          | 670         | 2026-12-26 | True     |
+| 174    | Diefstal op de kerstmarkt                                          | 670         | 2026-12-27 | True     |
 | 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-27 | True     |
 | 176    | Gevallen schaatser                                                 | None        | 2026-12-27 | True     |
 | 177    | Gevallen persoon door gladheid                                     | None        | 2026-12-27 | True     |
