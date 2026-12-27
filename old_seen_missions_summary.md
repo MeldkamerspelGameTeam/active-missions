@@ -1,14 +1,15 @@
 # Old seen missions (older than 30 days)
 
-Count: 288
+Count: 290
 
 # Active old-seen missions
 
-Count: 206
+Count: 208
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
 | 59            | Brand in opslagloods                          | 13710       | 2026-10-13 | False    |
+| 181           | Verkeersongeval met beknelling                | 2090        | 2026-11-26 | False    |
 | 181/a         | Verkeersongeval met beknelling                | 2890        | 2026-08-14 | False    |
 | 183/a         | Paard in sloot                                | 1700        | 2026-11-09 | False    |
 | 183/b         | Paard in sloot                                | 1600        | 2026-11-13 | False    |
@@ -132,6 +133,7 @@ Count: 206
 | 1034/acfg     | Brand in nucleaire installatie                | 79410       | 2026-08-26 | False    |
 | 1034/cdfg     | Brand in nucleaire installatie                | 80010       | 2026-09-27 | False    |
 | 1034/acegh    | Brand in nucleaire installatie                | 80360       | 2026-10-28 | False    |
+| 1104/a        | Aanrijding trein & betonmixer                 | 15180       | 2026-11-26 | False    |
 | 1104/ab       | Aanrijding trein & betonmixer                 | 22662       | 2026-11-02 | False    |
 | 1104/bc       | Aanrijding trein & betonmixer                 | 22912       | 2026-11-14 | False    |
 | 1104/bd       | Aanrijding trein & betonmixer                 | 22412       | 2026-11-22 | False    |
