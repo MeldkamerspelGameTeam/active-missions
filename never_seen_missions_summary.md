@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1131
+Count: 1127
 
 # Active never-seen missions
 
-Count: 1026
+Count: 1022
 
 | ID             | Name                                            | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------- | ----------: | --------- | -------- |
@@ -213,7 +213,6 @@ Count: 1026
 | 901/abcfg      | Trein ontspoord                                 | 51587       | never     | False    |
 | 901/acdeg      | Trein ontspoord                                 | 51837       | never     | False    |
 | 901/adefg      | Trein ontspoord                                 | 40320       | never     | False    |
-| 901/bcdfg      | Trein ontspoord                                 | 52837       | never     | False    |
 | 929/df         | Brand in gasverdeelstation                      | 27910       | never     | False    |
 | 929/ef         | Brand in gasverdeelstation                      | 27760       | never     | False    |
 | 929/abf        | Brand in gasverdeelstation                      | 38575       | never     | False    |
@@ -272,7 +271,6 @@ Count: 1026
 | 1030/acde      | Brand bij papierrecyclaar                       | 51360       | never     | False    |
 | 1030/bcde      | Brand bij papierrecyclaar                       | 66887       | never     | False    |
 | 1030/abcde     | Brand bij papierrecyclaar                       | 67887       | never     | False    |
-| 1034/ai        | Brand in nucleaire installatie                  | 70810       | never     | False    |
 | 1034/gi        | Brand in nucleaire installatie                  | 71610       | never     | False    |
 | 1034/abc       | Brand in nucleaire installatie                  | 99450       | never     | False    |
 | 1034/abd       | Brand in nucleaire installatie                  | 93200       | never     | False    |
@@ -905,7 +903,6 @@ Count: 1026
 | 1228/bcefgh    | Trein ontspoord na botsing met goederentrein    | 58675       | never     | False    |
 | 1228/bdefgh    | Trein ontspoord na botsing met goederentrein    | 45790       | never     | False    |
 | 1228/cdefgh    | Trein ontspoord na botsing met goederentrein    | 59925       | never     | False    |
-| 1228/abcdefg   | Trein ontspoord na botsing met goederentrein    | 47612       | never     | False    |
 | 1228/abcdegh   | Trein ontspoord na botsing met goederentrein    | 59425       | never     | False    |
 | 1228/abcefgh   | Trein ontspoord na botsing met goederentrein    | 59675       | never     | False    |
 | 1228/abdefgh   | Trein ontspoord na botsing met goederentrein    | 46590       | never     | False    |
@@ -917,7 +914,6 @@ Count: 1026
 | 1229/ce        | Dieseltrein met gevaarlijke stoffen ontspoord   | 34790       | never     | False    |
 | 1229/dg        | Dieseltrein met gevaarlijke stoffen ontspoord   | 43290       | never     | False    |
 | 1229/eg        | Dieseltrein met gevaarlijke stoffen ontspoord   | 43390       | never     | False    |
-| 1229/acg       | Dieseltrein met gevaarlijke stoffen ontspoord   | 44390       | never     | False    |
 | 1229/aeg       | Dieseltrein met gevaarlijke stoffen ontspoord   | 44190       | never     | False    |
 | 1229/bdg       | Dieseltrein met gevaarlijke stoffen ontspoord   | 57800       | never     | False    |
 | 1229/cdg       | Dieseltrein met gevaarlijke stoffen ontspoord   | 45290       | never     | False    |
