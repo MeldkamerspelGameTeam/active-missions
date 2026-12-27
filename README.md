@@ -11,14 +11,14 @@ This README is auto-updated by scripts/main.py and the GitHub workflow.
 | Total missions | 3316 |
 | Active missions | 3077 |
 | Inactive missions | 239 |
-| Missions seen in last 30 days | 1903 |
+| Missions seen in last 30 days | 1907 |
 
 ### Never-Seen Breakdown
 
 | Metric | Value |
 | --- | ---: |
-| Never seen missions (total) | 1127 |
-| Never seen active missions | 1022 |
+| Never seen missions (total) | 1123 |
+| Never seen active missions | 1018 |
 | Never seen inactive missions | 105 |
 
 ### Old-Seen Breakdown (30+ days)
@@ -34,8 +34,8 @@ This README is auto-updated by scripts/main.py and the GitHub workflow.
 ```mermaid
 pie showData
     title Active Missions: Seen vs Never Seen
-    "Seen last 30 days" : 1851
-    "Never seen" : 1022
+    "Seen last 30 days" : 1855
+    "Never seen" : 1018
     "Old seen 30+ days" : 204
 ```
 
@@ -44,8 +44,8 @@ pie showData
 ```mermaid
 pie showData
     title All Missions: Active & Inactive Seen Split
-    "Active — seen last 30 days" : 1851
-    "Active — never seen" : 1022
+    "Active — seen last 30 days" : 1855
+    "Active — never seen" : 1018
     "Active — old seen 30+ days" : 204
     "Inactive — seen last 30 days" : 52
     "Inactive — never seen" : 105

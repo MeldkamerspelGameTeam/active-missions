@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1127
+Count: 1123
 
 # Active never-seen missions
 
-Count: 1022
+Count: 1018
 
 | ID             | Name                                            | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------- | ----------: | --------- | -------- |
@@ -46,7 +46,6 @@ Count: 1022
 | 327/abe        | Brand in landbouwschuur (Grip 2)                | 55425       | never     | False    |
 | 327/acd        | Brand in landbouwschuur (Grip 2)                | 50550       | never     | False    |
 | 327/ace        | Brand in landbouwschuur (Grip 2)                | 51550       | never     | False    |
-| 327/ade        | Brand in landbouwschuur (Grip 2)                | 51550       | never     | False    |
 | 327/bcd        | Brand in landbouwschuur (Grip 2)                | 41390       | never     | False    |
 | 327/bce        | Brand in landbouwschuur (Grip 2)                | 42190       | never     | False    |
 | 327/bde        | Brand in landbouwschuur (Grip 2)                | 42190       | never     | False    |
@@ -79,7 +78,6 @@ Count: 1022
 | 841-0/ab       | Aanrijding met zwaar letsel                     | 7940        | never     | False    |
 | 885/bg         | Brand in vuurwerkopslag                         | 65275       | never     | False    |
 | 885/cg         | Brand in vuurwerkopslag                         | 54470       | never     | False    |
-| 885/dg         | Brand in vuurwerkopslag                         | 49920       | never     | False    |
 | 885/abd        | Brand in vuurwerkopslag                         | 66337       | never     | False    |
 | 885/abe        | Brand in vuurwerkopslag                         | 66525       | never     | False    |
 | 885/abg        | Brand in vuurwerkopslag                         | 66275       | never     | False    |
@@ -285,7 +283,6 @@ Count: 1022
 | 1034/aeg       | Brand in nucleaire installatie                  | 73110       | never     | False    |
 | 1034/aeh       | Brand in nucleaire installatie                  | 72360       | never     | False    |
 | 1034/aei       | Brand in nucleaire installatie                  | 72110       | never     | False    |
-| 1034/afg       | Brand in nucleaire installatie                  | 73010       | never     | False    |
 | 1034/afi       | Brand in nucleaire installatie                  | 72010       | never     | False    |
 | 1034/ahi       | Brand in nucleaire installatie                  | 71660       | never     | False    |
 | 1034/bcd       | Brand in nucleaire installatie                  | 100200      | never     | False    |
@@ -1001,7 +998,6 @@ Count: 1022
 | 1268/acde      | Brand in boerderij (Grip 1)                     | 41312       | never     | False    |
 | 1268/bcde      | Brand in boerderij (Grip 1)                     | 30900       | never     | False    |
 | 1268/abcde     | Brand in boerderij (Grip 1)                     | 42312       | never     | False    |
-| 1269/b         | Brand in boerderij (Grip 2)                     | 29420       | never     | False    |
 | 1269/c         | Brand in boerderij (Grip 2)                     | 31520       | never     | False    |
 | 1269/d         | Brand in boerderij (Grip 2)                     | 29420       | never     | False    |
 | 1269/ab        | Brand in boerderij (Grip 2)                     | 40462       | never     | False    |

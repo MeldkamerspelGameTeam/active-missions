@@ -423,14 +423,14 @@ Count: 32
 | 169    | Brandende kerstboom                                                | 500         | 2026-12-27 | True     |
 | 170    | Brandende kerstboom                                                | 500         | 2026-12-27 | True     |
 | 171    | Verkeersongeval door gladheid                                      | 1010        | 2026-12-27 | True     |
-| 172    | Gevallen kerstman                                                  | None        | 2026-12-26 | True     |
-| 173    | Ruzie op de kerstmarkt                                             | 670         | 2026-12-26 | True     |
+| 172    | Gevallen kerstman                                                  | None        | 2026-12-27 | True     |
+| 173    | Ruzie op de kerstmarkt                                             | 670         | 2026-12-27 | True     |
 | 174    | Diefstal op de kerstmarkt                                          | 670         | 2026-12-26 | True     |
 | 175    | Brandende kerstmarktkraam                                          | 500         | 2026-12-27 | True     |
-| 176    | Gevallen schaatser                                                 | None        | 2026-12-26 | True     |
+| 176    | Gevallen schaatser                                                 | None        | 2026-12-27 | True     |
 | 177    | Gevallen persoon door gladheid                                     | None        | 2026-12-27 | True     |
-| 178    | Donkere dagen offensief                                            | 670         | 2026-12-26 | True     |
-| 179    | Snijwond door gebroken kerstbal                                    | None        | 2026-12-26 | True     |
+| 178    | Donkere dagen offensief                                            | 670         | 2026-12-27 | True     |
+| 179    | Snijwond door gebroken kerstbal                                    | None        | 2026-12-27 | True     |
 | 371    | Verlaten slee langs waterkant                                      | 1510        | 2026-12-26 | True     |
 | 372    | Brandende kerststal                                                | 500         | 2026-12-27 | True     |
 | 373    | Brandwonden door gourmetstel                                       | None        | 2026-12-27 | True     |
@@ -444,7 +444,7 @@ Count: 32
 | 547    | Donkere dagen offensief                                            | 670         | 2026-12-27 | True     |
 | 997    | Kerstdecoratie in brand                                            | 670         | 2026-12-27 | True     |
 | 998    | De slee van de kerstman blokkeert de weg                           | 670         | 2026-12-27 | True     |
-| 999    | Kerstboom gestolen                                                 | 840         | 2026-12-26 | True     |
+| 999    | Kerstboom gestolen                                                 | 840         | 2026-12-27 | True     |
 | 1000   | Kerstcadeau's gestolen in winkelcentrum                            | 670         | 2026-12-27 | True     |
 | 1072   | Kerstman vast in schoorsteen                                       | 1250        | 2026-12-27 | True     |
 | 1073   | Kerstdecoratie op de weg                                           | 500         | 2026-12-27 | True     |
