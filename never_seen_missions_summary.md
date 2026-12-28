@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1126
+Count: 1124
 
 # Active never-seen missions
 
-Count: 1021
+Count: 1019
 
 | ID             | Name                                                  | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------------- | ----------: | --------- | -------- |
@@ -964,7 +964,6 @@ Count: 1021
 | 1263/cde       | Dijkdoorbraak                                         | 66675       | never     | False    |
 | 1263/cdf       | Dijkdoorbraak                                         | 61675       | never     | False    |
 | 1263/cef       | Dijkdoorbraak                                         | 67075       | never     | False    |
-| 1263/abcd      | Dijkdoorbraak                                         | 62925       | never     | False    |
 | 1263/abde      | Dijkdoorbraak                                         | 53790       | never     | False    |
 | 1263/abef      | Dijkdoorbraak                                         | 54110       | never     | False    |
 | 1263/acde      | Dijkdoorbraak                                         | 68675       | never     | False    |
@@ -1028,7 +1027,6 @@ Count: 1021
 | 1269/abcde     | Brand in boerderij (Grip 2)                           | 48087       | never     | False    |
 | 1278/a         | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht | 8670        | never     | False    |
 | 1279/b         | Explosie in illegale vuurwerkopslag                   | 7230        | never     | False    |
-| 1279/ab        | Explosie in illegale vuurwerkopslag                   | 8030        | never     | False    |
 
 # Inactive never-seen missions
 

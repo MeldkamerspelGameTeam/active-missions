@@ -3238,7 +3238,7 @@
   "1263/a": "newly_discovered",
   "1263/ab": "newly_active",
   "1263/abc": "newly_discovered",
-  "1263/abcd": "newly_discovered",
+  "1263/abcd": "newly_active",
   "1263/abcde": "back_active",
   "1263/abcdef": "newly_active",
   "1263/abcdf": "newly_active",
@@ -3379,6 +3379,6 @@
   "1278/a": "newly_discovered",
   "1279": "newly_active",
   "1279/a": "newly_active",
-  "1279/ab": "newly_discovered",
+  "1279/ab": "newly_active",
   "1279/b": "newly_discovered"
 }
