@@ -461,50 +461,50 @@ Count: 47
 
 | ID      | Name                                                               | Avg Credits | Last Seen  | Inactive |
 | ------- | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
-| 525     | Auto in brand door vuurwerk                                        | 500         | never      | False    |
-| 526     | Auto in brand door vuurwerk                                        | 500         | never      | False    |
-| 527     | Afval in brand door vuurwerk                                       | 500         | never      | False    |
-| 528     | Afval in brand door vuurwerk                                       | 500         | never      | False    |
-| 529     | Grasbrand door vuurwerk                                            | 670         | never      | False    |
-| 530     | Kelderbrand door vuurwerk                                          | 1180        | never      | False    |
+| 525     | Auto in brand door vuurwerk                                        | 500         | 2026-12-28 | False    |
+| 526     | Auto in brand door vuurwerk                                        | 500         | 2026-12-28 | False    |
+| 527     | Afval in brand door vuurwerk                                       | 500         | 2026-12-28 | False    |
+| 528     | Afval in brand door vuurwerk                                       | 500         | 2026-12-28 | False    |
+| 529     | Grasbrand door vuurwerk                                            | 670         | 2026-12-28 | False    |
+| 530     | Kelderbrand door vuurwerk                                          | 1180        | 2026-12-28 | False    |
 | 531     | Brandend bushokje door vuurwerk                                    | 670         | never      | False    |
-| 532     | Brand op balkon door vuurwerk                                      | 1010        | never      | False    |
-| 533     | Brandende papiercontainer door vuurwerk                            | 500         | never      | False    |
-| 534     | Brandende heg door vuurwerk                                        | 500         | never      | False    |
+| 532     | Brand op balkon door vuurwerk                                      | 1010        | 2026-12-28 | False    |
+| 533     | Brandende papiercontainer door vuurwerk                            | 500         | 2026-12-28 | False    |
+| 534     | Brandende heg door vuurwerk                                        | 500         | 2026-12-28 | False    |
 | 535     | Brandende heg door vuurwerk                                        | 500         | never      | False    |
 | 536     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | never      | False    |
 | 537     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | never      | False    |
-| 538     | Rieten kap woning in brand door vuurwerk                           | 3100        | never      | False    |
+| 538     | Rieten kap woning in brand door vuurwerk                           | 3100        | 2026-12-28 | False    |
 | 538/a   | Rieten kap woning in brand door vuurwerk                           | 3500        | never      | False    |
 | 539     | Auto beschadigd door vuurwerk                                      | 500         | never      | False    |
-| 540     | Overtreding op vuurwerkbesluit                                     | 500         | never      | False    |
+| 540     | Overtreding op vuurwerkbesluit                                     | 500         | 2026-12-28 | False    |
 | 541     | Handletsel door vuurwerk                                           | None        | never      | False    |
 | 688     | Illegaal afsteken van vuurwerk                                     | 670         | never      | False    |
 | 689     | Vuurwerkoverlast                                                   | 840         | never      | False    |
 | 690     | Vernieling met vuurwerk                                            | 670         | never      | False    |
 | 691     | Illegaal vuurwerk in huis                                          | 1170        | never      | False    |
 | 692     | Politie aangevallen met illegaal vuurwerk                          | 4580        | never      | False    |
-| 693     | Dier in paniek door vuurwerk                                       | None        | never      | False    |
-| 694     | Verwonding door ontplofte blindganger                              | None        | never      | False    |
-| 695     | Verwonding door onjuist vuurwerkgebruik                            | None        | never      | False    |
-| 696     | Persoon geraakt door vuurwerk                                      | None        | never      | False    |
-| 697     | Epileptische aanval na vuurwerkflitsen                             | None        | never      | False    |
+| 693     | Dier in paniek door vuurwerk                                       | None        | 2026-12-28 | False    |
+| 694     | Verwonding door ontplofte blindganger                              | None        | 2026-12-28 | False    |
+| 695     | Verwonding door onjuist vuurwerkgebruik                            | None        | 2026-12-28 | False    |
+| 696     | Persoon geraakt door vuurwerk                                      | None        | 2026-12-28 | False    |
+| 697     | Epileptische aanval na vuurwerkflitsen                             | None        | 2026-12-28 | False    |
 | 698     | Toezicht nieuwjaarsfeest                                           | 27975       | never      | False    |
-| 699     | Afsteken illegaal vuurwerk                                         | 670         | never      | False    |
+| 699     | Afsteken illegaal vuurwerk                                         | 670         | 2026-12-28 | False    |
 | 700     | Vuurwerk afgestoken op de weg                                      | 500         | never      | False    |
 | 701     | Auto verongelukt door vuurwerk op de weg                           | 1520        | never      | False    |
-| 702     | Gesabotteerde vuurwerkshow                                         | 1010        | never      | False    |
+| 702     | Gesabotteerde vuurwerkshow                                         | 1010        | 2026-12-28 | False    |
 | 1187    | Bezit van verboden vuurwerk                                        | 670         | never      | False    |
 | 1188    | Zwaar vuurwerk aangetroffen                                        | 10740       | never      | False    |
 | 1273    | Massa-beroerte tijdens het eten van fondue (klein)                 | 3220        | never      | False    |
 | 1274    | Massa-beroerte tijdens het eten van fondue (middel)                | 5980        | never      | False    |
 | 1275    | Massa-beroerte tijdens het eten van fondue (groot)                 | 17970       | never      | False    |
-| 1276    | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 3930        | never      | False    |
-| 1276/a  | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 6730        | never      | False    |
+| 1276    | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 3930        | 2026-12-28 | False    |
+| 1276/a  | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 6730        | 2026-12-28 | False    |
 | 1277    | Uitslaande brand door vuurwerk (Groot)                             | 5210        | never      | False    |
 | 1278    | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 5870        | never      | False    |
 | 1278/a  | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 8670        | never      | False    |
-| 1279    | Explosie in illegale vuurwerkopslag                                | 5630        | never      | False    |
+| 1279    | Explosie in illegale vuurwerkopslag                                | 5630        | 2026-12-28 | False    |
 | 1279/a  | Explosie in illegale vuurwerkopslag                                | 6430        | never      | False    |
 | 1279/b  | Explosie in illegale vuurwerkopslag                                | 7230        | never      | False    |
 | 1279/ab | Explosie in illegale vuurwerkopslag                                | 8030        | never      | False    |
