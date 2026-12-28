@@ -479,7 +479,7 @@ Count: 47
 | 539     | Auto beschadigd door vuurwerk                                      | 500         | 2026-12-28 | False    |
 | 540     | Overtreding op vuurwerkbesluit                                     | 500         | 2026-12-28 | False    |
 | 541     | Handletsel door vuurwerk                                           | None        | 2026-12-28 | False    |
-| 688     | Illegaal afsteken van vuurwerk                                     | 670         | never      | False    |
+| 688     | Illegaal afsteken van vuurwerk                                     | 670         | 2026-12-28 | False    |
 | 689     | Vuurwerkoverlast                                                   | 840         | 2026-12-28 | False    |
 | 690     | Vernieling met vuurwerk                                            | 670         | 2026-12-28 | False    |
 | 691     | Illegaal vuurwerk in huis                                          | 1170        | 2026-12-28 | False    |
@@ -494,7 +494,7 @@ Count: 47
 | 700     | Vuurwerk afgestoken op de weg                                      | 500         | 2026-12-28 | False    |
 | 701     | Auto verongelukt door vuurwerk op de weg                           | 1520        | 2026-12-28 | False    |
 | 702     | Gesabotteerde vuurwerkshow                                         | 1010        | 2026-12-28 | False    |
-| 1187    | Bezit van verboden vuurwerk                                        | 670         | never      | False    |
+| 1187    | Bezit van verboden vuurwerk                                        | 670         | 2026-12-28 | False    |
 | 1188    | Zwaar vuurwerk aangetroffen                                        | 10740       | never      | False    |
 | 1273    | Massa-beroerte tijdens het eten van fondue (klein)                 | 3220        | 2026-12-28 | False    |
 | 1274    | Massa-beroerte tijdens het eten van fondue (middel)                | 5980        | 2026-12-28 | False    |

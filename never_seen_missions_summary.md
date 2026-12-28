@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1132
+Count: 1130
 
 # Active never-seen missions
 
-Count: 1027
+Count: 1025
 
 | ID             | Name                                                  | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------------- | ----------: | --------- | -------- |
@@ -74,7 +74,6 @@ Count: 1027
 | 518/ab         | Aanvaring vrachtschip met veerboot (Grip 4)           | 13375       | never     | False    |
 | 536            | Beschonken bestuurder na Oud en Nieuw feest           | 500         | never     | False    |
 | 538/a          | Rieten kap woning in brand door vuurwerk              | 3500        | never     | False    |
-| 688            | Illegaal afsteken van vuurwerk                        | 670         | never     | False    |
 | 698            | Toezicht nieuwjaarsfeest                              | 27975       | never     | False    |
 | 841-0          | Aanrijding met zwaar letsel                           | 6740        | never     | False    |
 | 841-0/a        | Aanrijding met zwaar letsel                           | 7140        | never     | False    |
@@ -693,7 +692,6 @@ Count: 1027
 | 1034/abcdefghi | Brand in nucleaire installatie                        | 108137      | never     | False    |
 | 1104/ac        | Aanrijding trein & betonmixer                         | 16180       | never     | False    |
 | 1104/be        | Aanrijding trein & betonmixer                         | 30037       | never     | False    |
-| 1187           | Bezit van verboden vuurwerk                           | 670         | never     | False    |
 | 1188           | Zwaar vuurwerk aangetroffen                           | 10740       | never     | False    |
 | 1202/bd        | Brand in ziekenhuis (Grip 1)                          | 13980       | never     | False    |
 | 1202/cd        | Brand in ziekenhuis (Grip 1)                          | 13980       | never     | False    |
