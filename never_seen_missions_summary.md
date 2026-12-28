@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1149
+Count: 1140
 
 # Active never-seen missions
 
-Count: 1044
+Count: 1035
 
 | ID             | Name                                                  | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------------- | ----------: | --------- | -------- |
@@ -72,21 +72,14 @@ Count: 1044
 | 515/ab         | Aanvaring vrachtschip met waterbus (Grip 3)           | 7725        | never     | False    |
 | 518/b          | Aanvaring vrachtschip met veerboot (Grip 4)           | 10100       | never     | False    |
 | 518/ab         | Aanvaring vrachtschip met veerboot (Grip 4)           | 13375       | never     | False    |
-| 531            | Brandend bushokje door vuurwerk                       | 670         | never     | False    |
-| 535            | Brandende heg door vuurwerk                           | 500         | never     | False    |
 | 536            | Beschonken bestuurder na Oud en Nieuw feest           | 500         | never     | False    |
-| 537            | Beschonken bestuurder na Oud en Nieuw feest           | 500         | never     | False    |
 | 538/a          | Rieten kap woning in brand door vuurwerk              | 3500        | never     | False    |
-| 539            | Auto beschadigd door vuurwerk                         | 500         | never     | False    |
-| 541            | Handletsel door vuurwerk                              | None        | never     | False    |
 | 688            | Illegaal afsteken van vuurwerk                        | 670         | never     | False    |
-| 689            | Vuurwerkoverlast                                      | 840         | never     | False    |
 | 690            | Vernieling met vuurwerk                               | 670         | never     | False    |
 | 691            | Illegaal vuurwerk in huis                             | 1170        | never     | False    |
 | 692            | Politie aangevallen met illegaal vuurwerk             | 4580        | never     | False    |
 | 698            | Toezicht nieuwjaarsfeest                              | 27975       | never     | False    |
 | 700            | Vuurwerk afgestoken op de weg                         | 500         | never     | False    |
-| 701            | Auto verongelukt door vuurwerk op de weg              | 1520        | never     | False    |
 | 841-0          | Aanrijding met zwaar letsel                           | 6740        | never     | False    |
 | 841-0/a        | Aanrijding met zwaar letsel                           | 7140        | never     | False    |
 | 841-0/b        | Aanrijding met zwaar letsel                           | 7540        | never     | False    |
@@ -1042,9 +1035,7 @@ Count: 1044
 | 1269/bcde      | Brand in boerderij (Grip 2)                           | 35520       | never     | False    |
 | 1269/abcde     | Brand in boerderij (Grip 2)                           | 48087       | never     | False    |
 | 1270           | Schoorsteen dreigt van dak te vallen                  | 840         | never     | False    |
-| 1271           | Zonnescherm dreigt los te waaien                      | 840         | never     | False    |
 | 1273           | Massa-beroerte tijdens het eten van fondue (klein)    | 3220        | never     | False    |
-| 1274           | Massa-beroerte tijdens het eten van fondue (middel)   | 5980        | never     | False    |
 | 1275           | Massa-beroerte tijdens het eten van fondue (groot)    | 17970       | never     | False    |
 | 1277           | Uitslaande brand door vuurwerk (Groot)                | 5210        | never     | False    |
 | 1278           | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht | 5870        | never     | False    |
