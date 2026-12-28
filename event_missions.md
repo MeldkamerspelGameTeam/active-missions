@@ -472,7 +472,7 @@ Count: 47
 | 533     | Brandende papiercontainer door vuurwerk                            | 500         | 2026-12-28 | False    |
 | 534     | Brandende heg door vuurwerk                                        | 500         | 2026-12-28 | False    |
 | 535     | Brandende heg door vuurwerk                                        | 500         | 2026-12-28 | False    |
-| 536     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | never      | False    |
+| 536     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-28 | False    |
 | 537     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-28 | False    |
 | 538     | Rieten kap woning in brand door vuurwerk                           | 3100        | 2026-12-28 | False    |
 | 538/a   | Rieten kap woning in brand door vuurwerk                           | 3500        | never      | False    |

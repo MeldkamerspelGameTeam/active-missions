@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1130
+Count: 1129
 
 # Active never-seen missions
 
-Count: 1025
+Count: 1024
 
 | ID             | Name                                                  | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------------- | ----------: | --------- | -------- |
@@ -72,7 +72,6 @@ Count: 1025
 | 515/ab         | Aanvaring vrachtschip met waterbus (Grip 3)           | 7725        | never     | False    |
 | 518/b          | Aanvaring vrachtschip met veerboot (Grip 4)           | 10100       | never     | False    |
 | 518/ab         | Aanvaring vrachtschip met veerboot (Grip 4)           | 13375       | never     | False    |
-| 536            | Beschonken bestuurder na Oud en Nieuw feest           | 500         | never     | False    |
 | 538/a          | Rieten kap woning in brand door vuurwerk              | 3500        | never     | False    |
 | 698            | Toezicht nieuwjaarsfeest                              | 27975       | never     | False    |
 | 841-0          | Aanrijding met zwaar letsel                           | 6740        | never     | False    |
