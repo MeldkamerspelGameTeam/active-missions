@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1129
+Count: 1128
 
 # Active never-seen missions
 
-Count: 1024
+Count: 1023
 
 | ID             | Name                                                  | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------------- | ----------: | --------- | -------- |
@@ -1027,7 +1027,6 @@ Count: 1024
 | 1269/acde      | Brand in boerderij (Grip 2)                           | 47087       | never     | False    |
 | 1269/bcde      | Brand in boerderij (Grip 2)                           | 35520       | never     | False    |
 | 1269/abcde     | Brand in boerderij (Grip 2)                           | 48087       | never     | False    |
-| 1270           | Schoorsteen dreigt van dak te vallen                  | 840         | never     | False    |
 | 1275           | Massa-beroerte tijdens het eten van fondue (groot)    | 17970       | never     | False    |
 | 1278/a         | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht | 8670        | never     | False    |
 | 1279/b         | Explosie in illegale vuurwerkopslag                   | 7230        | never     | False    |
