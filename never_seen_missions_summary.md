@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1121
+Count: 1124
 
 # Active never-seen missions
 
-Count: 1016
+Count: 1019
 
 | ID             | Name                                            | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------- | ----------: | --------- | -------- |
@@ -1024,6 +1024,9 @@ Count: 1016
 | 1269/acde      | Brand in boerderij (Grip 2)                     | 47087       | never     | False    |
 | 1269/bcde      | Brand in boerderij (Grip 2)                     | 35520       | never     | False    |
 | 1269/abcde     | Brand in boerderij (Grip 2)                     | 48087       | never     | False    |
+| 1270           | Schoorsteen dreigt van dak te vallen            | 840         | never     | False    |
+| 1271           | Zonnescherm dreigt los te waaien                | 840         | never     | False    |
+| 1272           | Dakkapel dreigt van dak te waaien               | 840         | never     | False    |
 
 # Inactive never-seen missions
 
