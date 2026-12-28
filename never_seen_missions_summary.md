@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1140
+Count: 1132
 
 # Active never-seen missions
 
-Count: 1035
+Count: 1027
 
 | ID             | Name                                                  | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------------- | ----------: | --------- | -------- |
@@ -75,11 +75,7 @@ Count: 1035
 | 536            | Beschonken bestuurder na Oud en Nieuw feest           | 500         | never     | False    |
 | 538/a          | Rieten kap woning in brand door vuurwerk              | 3500        | never     | False    |
 | 688            | Illegaal afsteken van vuurwerk                        | 670         | never     | False    |
-| 690            | Vernieling met vuurwerk                               | 670         | never     | False    |
-| 691            | Illegaal vuurwerk in huis                             | 1170        | never     | False    |
-| 692            | Politie aangevallen met illegaal vuurwerk             | 4580        | never     | False    |
 | 698            | Toezicht nieuwjaarsfeest                              | 27975       | never     | False    |
-| 700            | Vuurwerk afgestoken op de weg                         | 500         | never     | False    |
 | 841-0          | Aanrijding met zwaar letsel                           | 6740        | never     | False    |
 | 841-0/a        | Aanrijding met zwaar letsel                           | 7140        | never     | False    |
 | 841-0/b        | Aanrijding met zwaar letsel                           | 7540        | never     | False    |
@@ -1035,12 +1031,8 @@ Count: 1035
 | 1269/bcde      | Brand in boerderij (Grip 2)                           | 35520       | never     | False    |
 | 1269/abcde     | Brand in boerderij (Grip 2)                           | 48087       | never     | False    |
 | 1270           | Schoorsteen dreigt van dak te vallen                  | 840         | never     | False    |
-| 1273           | Massa-beroerte tijdens het eten van fondue (klein)    | 3220        | never     | False    |
 | 1275           | Massa-beroerte tijdens het eten van fondue (groot)    | 17970       | never     | False    |
-| 1277           | Uitslaande brand door vuurwerk (Groot)                | 5210        | never     | False    |
-| 1278           | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht | 5870        | never     | False    |
 | 1278/a         | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht | 8670        | never     | False    |
-| 1279/a         | Explosie in illegale vuurwerkopslag                   | 6430        | never     | False    |
 | 1279/b         | Explosie in illegale vuurwerkopslag                   | 7230        | never     | False    |
 | 1279/ab        | Explosie in illegale vuurwerkopslag                   | 8030        | never     | False    |
 
