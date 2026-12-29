@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 292
+Count: 297
 
 # Active old-seen missions
 
-Count: 210
+Count: 215
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -49,13 +49,16 @@ Count: 210
 | 885/acef      | Brand in vuurwerkopslag                       | 56670       | 2026-07-09 | False    |
 | 885/cdef      | Brand in vuurwerkopslag                       | 56520       | 2026-07-16 | False    |
 | 897-0/a       | Rellen na stadsderby                          | 17355       | 2026-08-27 | False    |
+| 897-1/a       | Rellen na stadsderby                          | 18355       | 2026-11-28 | False    |
 | 897-2/a       | Rellen na stadsderby                          | 19355       | 2026-11-19 | False    |
 | 899/a         | Aanrijding bus en tram                        | 10620       | 2026-11-20 | False    |
+| 901/a         | Trein ontspoord                               | 24920       | 2026-11-28 | False    |
 | 901/b         | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
 | 901/d         | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
 | 901/ab        | Trein ontspoord                               | 25720       | 2026-08-14 | False    |
 | 901/bc        | Trein ontspoord                               | 34837       | 2026-11-23 | False    |
 | 901/cf        | Trein ontspoord                               | 36087       | 2026-08-17 | False    |
+| 901/dg        | Trein ontspoord                               | 36720       | 2026-11-28 | False    |
 | 901/abc       | Trein ontspoord                               | 35837       | 2026-08-06 | False    |
 | 901/abf       | Trein ontspoord                               | 27520       | 2026-10-27 | False    |
 | 901/acd       | Trein ontspoord                               | 37087       | 2026-10-25 | False    |
@@ -126,6 +129,7 @@ Count: 210
 | 1034/bef      | Brand in nucleaire installatie                | 93575       | 2026-10-17 | False    |
 | 1034/beg      | Brand in nucleaire installatie                | 94075       | 2026-11-20 | False    |
 | 1034/beh      | Brand in nucleaire installatie                | 93137       | 2026-10-06 | False    |
+| 1034/deh      | Brand in nucleaire installatie                | 72960       | 2026-11-28 | False    |
 | 1034/efh      | Brand in nucleaire installatie                | 72760       | 2026-10-29 | False    |
 | 1034/fgh      | Brand in nucleaire installatie                | 73060       | 2026-10-02 | False    |
 | 1034/abcg     | Brand in nucleaire installatie                | 101450      | 2026-10-07 | False    |
@@ -218,6 +222,7 @@ Count: 210
 | 1263/abd      | Dijkdoorbraak                                 | 48390       | 2026-11-22 | False    |
 | 1263/bdf      | Dijkdoorbraak                                 | 48190       | 2026-11-23 | False    |
 | 1263/abce     | Dijkdoorbraak                                 | 68325       | 2026-11-24 | False    |
+| 1263/bdef     | Dijkdoorbraak                                 | 53590       | 2026-11-28 | False    |
 
 # Inactive old-seen missions
 
