@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 297
+Count: 296
 
 # Active old-seen missions
 
-Count: 215
+Count: 214
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -101,7 +101,6 @@ Count: 215
 | 974/ab        | Ontspoorde tram botst tegen gebouw            | 28975       | 2026-11-23 | False    |
 | 980           | Uit de hand gelopen manifestatie              | 45080       | 2026-09-17 | False    |
 | 1030/ad       | Brand bij papierrecyclaar                     | 42560       | 2026-10-28 | False    |
-| 1030/bd       | Brand bij papierrecyclaar                     | 55887       | 2026-11-17 | False    |
 | 1030/abd      | Brand bij papierrecyclaar                     | 56887       | 2026-11-07 | False    |
 | 1034/ag       | Brand in nucleaire installatie                | 71810       | 2026-10-05 | False    |
 | 1034/bc       | Brand in nucleaire installatie                | 98450       | 2026-11-20 | False    |
