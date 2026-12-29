@@ -1452,7 +1452,7 @@
   "901/abfg": "newly_discovered",
   "901/abg": "newly_discovered",
   "901/ac": "newly_discovered",
-  "901/acd": "old_seen",
+  "901/acd": "back_active",
   "901/acde": "old_seen",
   "901/acdef": "back_active",
   "901/acdefg": "old_seen",
