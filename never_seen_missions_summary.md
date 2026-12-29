@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1119
+Count: 1118
 
 # Active never-seen missions
 
-Count: 1014
+Count: 1013
 
 | ID             | Name                                            | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------- | ----------: | --------- | -------- |
@@ -71,7 +71,6 @@ Count: 1014
 | 515/ab         | Aanvaring vrachtschip met waterbus (Grip 3)     | 7725        | never     | False    |
 | 518/b          | Aanvaring vrachtschip met veerboot (Grip 4)     | 10100       | never     | False    |
 | 518/ab         | Aanvaring vrachtschip met veerboot (Grip 4)     | 13375       | never     | False    |
-| 538/a          | Rieten kap woning in brand door vuurwerk        | 3500        | never     | False    |
 | 841-0          | Aanrijding met zwaar letsel                     | 6740        | never     | False    |
 | 841-0/a        | Aanrijding met zwaar letsel                     | 7140        | never     | False    |
 | 841-0/b        | Aanrijding met zwaar letsel                     | 7540        | never     | False    |

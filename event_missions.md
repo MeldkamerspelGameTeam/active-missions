@@ -475,7 +475,7 @@ Count: 47
 | 536     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-29 | False    |
 | 537     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-29 | False    |
 | 538     | Rieten kap woning in brand door vuurwerk                           | 3100        | 2026-12-29 | False    |
-| 538/a   | Rieten kap woning in brand door vuurwerk                           | 3500        | never      | False    |
+| 538/a   | Rieten kap woning in brand door vuurwerk                           | 3500        | 2026-12-29 | False    |
 | 539     | Auto beschadigd door vuurwerk                                      | 500         | 2026-12-29 | False    |
 | 540     | Overtreding op vuurwerkbesluit                                     | 500         | 2026-12-29 | False    |
 | 541     | Handletsel door vuurwerk                                           | None        | 2026-12-29 | False    |
