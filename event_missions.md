@@ -464,7 +464,7 @@ Count: 47
 | 525     | Auto in brand door vuurwerk                                        | 500         | 2026-12-29 | False    |
 | 526     | Auto in brand door vuurwerk                                        | 500         | 2026-12-28 | False    |
 | 527     | Afval in brand door vuurwerk                                       | 500         | 2026-12-29 | False    |
-| 528     | Afval in brand door vuurwerk                                       | 500         | 2026-12-28 | False    |
+| 528     | Afval in brand door vuurwerk                                       | 500         | 2026-12-29 | False    |
 | 529     | Grasbrand door vuurwerk                                            | 670         | 2026-12-28 | False    |
 | 530     | Kelderbrand door vuurwerk                                          | 1180        | 2026-12-28 | False    |
 | 531     | Brandend bushokje door vuurwerk                                    | 670         | 2026-12-29 | False    |
@@ -474,10 +474,10 @@ Count: 47
 | 535     | Brandende heg door vuurwerk                                        | 500         | 2026-12-28 | False    |
 | 536     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-29 | False    |
 | 537     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-28 | False    |
-| 538     | Rieten kap woning in brand door vuurwerk                           | 3100        | 2026-12-28 | False    |
+| 538     | Rieten kap woning in brand door vuurwerk                           | 3100        | 2026-12-29 | False    |
 | 538/a   | Rieten kap woning in brand door vuurwerk                           | 3500        | never      | False    |
 | 539     | Auto beschadigd door vuurwerk                                      | 500         | 2026-12-28 | False    |
-| 540     | Overtreding op vuurwerkbesluit                                     | 500         | 2026-12-28 | False    |
+| 540     | Overtreding op vuurwerkbesluit                                     | 500         | 2026-12-29 | False    |
 | 541     | Handletsel door vuurwerk                                           | None        | 2026-12-28 | False    |
 | 688     | Illegaal afsteken van vuurwerk                                     | 670         | 2026-12-29 | False    |
 | 689     | Vuurwerkoverlast                                                   | 840         | 2026-12-28 | False    |
@@ -494,8 +494,8 @@ Count: 47
 | 700     | Vuurwerk afgestoken op de weg                                      | 500         | 2026-12-29 | False    |
 | 701     | Auto verongelukt door vuurwerk op de weg                           | 1520        | 2026-12-28 | False    |
 | 702     | Gesabotteerde vuurwerkshow                                         | 1010        | 2026-12-28 | False    |
-| 1187    | Bezit van verboden vuurwerk                                        | 670         | 2026-12-28 | False    |
-| 1188    | Zwaar vuurwerk aangetroffen                                        | 10740       | 2026-12-28 | False    |
+| 1187    | Bezit van verboden vuurwerk                                        | 670         | 2026-12-29 | False    |
+| 1188    | Zwaar vuurwerk aangetroffen                                        | 10740       | 2026-12-29 | False    |
 | 1273    | Massa-beroerte tijdens het eten van fondue (klein)                 | 3220        | 2026-12-28 | False    |
 | 1274    | Massa-beroerte tijdens het eten van fondue (middel)                | 5980        | 2026-12-29 | False    |
 | 1275    | Massa-beroerte tijdens het eten van fondue (groot)                 | 17970       | 2026-12-28 | False    |
