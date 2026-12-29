@@ -2678,7 +2678,7 @@
   "1227/bc": "newly_active",
   "1227/bcd": "newly_active",
   "1227/bcde": "newly_active",
-  "1227/bce": "newly_discovered",
+  "1227/bce": "newly_active",
   "1227/bd": "newly_active",
   "1227/bde": "newly_discovered",
   "1227/be": "newly_discovered",
@@ -3380,5 +3380,5 @@
   "1279": "newly_active",
   "1279/a": "newly_active",
   "1279/ab": "newly_active",
-  "1279/b": "newly_discovered"
+  "1279/b": "newly_active"
 }

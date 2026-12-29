@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1122
+Count: 1120
 
 # Active never-seen missions
 
-Count: 1017
+Count: 1015
 
 | ID             | Name                                                  | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------------- | ----------: | --------- | -------- |
@@ -715,7 +715,6 @@ Count: 1017
 | 1227/ce        | Brand in passagierstrein (Grip 1)                     | 22670       | never     | False    |
 | 1227/de        | Brand in passagierstrein (Grip 1)                     | 28420       | never     | False    |
 | 1227/ade       | Brand in passagierstrein (Grip 1)                     | 29220       | never     | False    |
-| 1227/bce       | Brand in passagierstrein (Grip 1)                     | 32025       | never     | False    |
 | 1227/bde       | Brand in passagierstrein (Grip 1)                     | 39212       | never     | False    |
 | 1227/acde      | Brand in passagierstrein (Grip 1)                     | 30120       | never     | False    |
 | 1228/b         | Trein ontspoord na botsing met goederentrein          | 26940       | never     | False    |
@@ -1024,7 +1023,6 @@ Count: 1017
 | 1269/bcde      | Brand in boerderij (Grip 2)                           | 35520       | never     | False    |
 | 1269/abcde     | Brand in boerderij (Grip 2)                           | 48087       | never     | False    |
 | 1278/a         | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht | 8670        | never     | False    |
-| 1279/b         | Explosie in illegale vuurwerkopslag                   | 7230        | never     | False    |
 
 # Inactive never-seen missions
 
