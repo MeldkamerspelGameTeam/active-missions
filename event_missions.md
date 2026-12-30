@@ -473,7 +473,7 @@ Count: 47
 | 534     | Brandende heg door vuurwerk                                        | 500         | 2026-12-30 | False    |
 | 535     | Brandende heg door vuurwerk                                        | 500         | 2026-12-30 | False    |
 | 536     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-30 | False    |
-| 537     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-29 | False    |
+| 537     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-30 | False    |
 | 538     | Rieten kap woning in brand door vuurwerk                           | 3100        | 2026-12-30 | False    |
 | 538/a   | Rieten kap woning in brand door vuurwerk                           | 3500        | 2026-12-29 | False    |
 | 539     | Auto beschadigd door vuurwerk                                      | 500         | 2026-12-30 | False    |
@@ -502,9 +502,9 @@ Count: 47
 | 1276    | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 3930        | 2026-12-30 | False    |
 | 1276/a  | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 6730        | 2026-12-30 | False    |
 | 1277    | Uitslaande brand door vuurwerk (Groot)                             | 5210        | 2026-12-30 | False    |
-| 1278    | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 5870        | 2026-12-29 | False    |
+| 1278    | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 5870        | 2026-12-30 | False    |
 | 1278/a  | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 8670        | 2026-12-29 | False    |
 | 1279    | Explosie in illegale vuurwerkopslag                                | 5630        | 2026-12-30 | False    |
 | 1279/a  | Explosie in illegale vuurwerkopslag                                | 6430        | 2026-12-30 | False    |
 | 1279/b  | Explosie in illegale vuurwerkopslag                                | 7230        | 2026-12-29 | False    |
-| 1279/ab | Explosie in illegale vuurwerkopslag                                | 8030        | 2026-12-28 | False    |
+| 1279/ab | Explosie in illegale vuurwerkopslag                                | 8030        | 2026-12-30 | False    |
