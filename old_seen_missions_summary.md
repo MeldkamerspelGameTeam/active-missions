@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 293
+Count: 298
 
 # Active old-seen missions
 
-Count: 211
+Count: 216
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -48,8 +48,10 @@ Count: 211
 | 885/cdef      | Brand in vuurwerkopslag                       | 56520       | 2026-07-16 | False    |
 | 897-0/a       | Rellen na stadsderby                          | 17355       | 2026-08-27 | False    |
 | 897-1/a       | Rellen na stadsderby                          | 18355       | 2026-11-28 | False    |
+| 897-2         | Rellen na stadsderby                          | 18555       | 2026-11-29 | False    |
 | 897-2/a       | Rellen na stadsderby                          | 19355       | 2026-11-19 | False    |
 | 899/a         | Aanrijding bus en tram                        | 10620       | 2026-11-20 | False    |
+| 901           | Trein ontspoord                               | 24120       | 2026-11-29 | False    |
 | 901/a         | Trein ontspoord                               | 24920       | 2026-11-28 | False    |
 | 901/b         | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
 | 901/d         | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
@@ -109,6 +111,7 @@ Count: 211
 | 1034/dg       | Brand in nucleaire installatie                | 72410       | 2026-10-07 | False    |
 | 1034/dh       | Brand in nucleaire installatie                | 71660       | 2026-11-24 | False    |
 | 1034/fg       | Brand in nucleaire installatie                | 72210       | 2026-11-27 | False    |
+| 1034/gh       | Brand in nucleaire installatie                | 71860       | 2026-11-29 | False    |
 | 1034/abf      | Brand in nucleaire installatie                | 92950       | 2026-09-04 | False    |
 | 1034/abg      | Brand in nucleaire installatie                | 93450       | 2026-11-23 | False    |
 | 1034/acd      | Brand in nucleaire installatie                | 78010       | 2026-11-23 | False    |
@@ -213,12 +216,14 @@ Count: 211
 | 1229/cdfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 50990       | 2026-11-14 | False    |
 | 1229/cefg     | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
 | 1246/c        | Rietkapbrand (Grip 2)                         | 20510       | 2026-11-05 | False    |
+| 1250/bc       | Blikseminslag rietenkap (Grip 1)              | 25812       | 2026-11-29 | False    |
 | 1259/ab       | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
 | 1263/bf       | Dijkdoorbraak                                 | 47110       | 2026-11-21 | False    |
 | 1263/abd      | Dijkdoorbraak                                 | 48390       | 2026-11-22 | False    |
 | 1263/bdf      | Dijkdoorbraak                                 | 48190       | 2026-11-23 | False    |
 | 1263/abce     | Dijkdoorbraak                                 | 68325       | 2026-11-24 | False    |
 | 1263/bdef     | Dijkdoorbraak                                 | 53590       | 2026-11-28 | False    |
+| 1263/abcef    | Dijkdoorbraak                                 | 70075       | 2026-11-29 | False    |
 
 # Inactive old-seen missions
 
