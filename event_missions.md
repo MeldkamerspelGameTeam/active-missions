@@ -506,5 +506,5 @@ Count: 47
 | 1278/a  | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 8670        | 2026-12-31 | False    |
 | 1279    | Explosie in illegale vuurwerkopslag                                | 5630        | 2026-12-31 | False    |
 | 1279/a  | Explosie in illegale vuurwerkopslag                                | 6430        | 2026-12-31 | False    |
-| 1279/b  | Explosie in illegale vuurwerkopslag                                | 7230        | 2026-12-30 | False    |
-| 1279/ab | Explosie in illegale vuurwerkopslag                                | 8030        | 2026-12-30 | False    |
+| 1279/b  | Explosie in illegale vuurwerkopslag                                | 7230        | 2026-12-31 | False    |
+| 1279/ab | Explosie in illegale vuurwerkopslag                                | 8030        | 2026-12-31 | False    |
