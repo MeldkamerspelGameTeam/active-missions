@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 298
+Count: 297
 
 # Active old-seen missions
 
-Count: 216
+Count: 215
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -54,7 +54,6 @@ Count: 216
 | 901           | Trein ontspoord                               | 24120       | 2026-11-29 | False    |
 | 901/a         | Trein ontspoord                               | 24920       | 2026-11-28 | False    |
 | 901/b         | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
-| 901/d         | Trein ontspoord                               | 25920       | 2026-10-25 | False    |
 | 901/ab        | Trein ontspoord                               | 25720       | 2026-08-14 | False    |
 | 901/bc        | Trein ontspoord                               | 34837       | 2026-11-23 | False    |
 | 901/cf        | Trein ontspoord                               | 36087       | 2026-08-17 | False    |
