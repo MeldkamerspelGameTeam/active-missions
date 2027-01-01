@@ -471,13 +471,13 @@ Count: 47
 | 532     | Brand op balkon door vuurwerk                                      | 1010        | 2027-01-01 | False    |
 | 533     | Brandende papiercontainer door vuurwerk                            | 500         | 2026-12-31 | False    |
 | 534     | Brandende heg door vuurwerk                                        | 500         | 2027-01-01 | False    |
-| 535     | Brandende heg door vuurwerk                                        | 500         | 2026-12-31 | False    |
+| 535     | Brandende heg door vuurwerk                                        | 500         | 2027-01-01 | False    |
 | 536     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-31 | False    |
 | 537     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-31 | False    |
 | 538     | Rieten kap woning in brand door vuurwerk                           | 3100        | 2027-01-01 | False    |
 | 538/a   | Rieten kap woning in brand door vuurwerk                           | 3500        | 2026-12-29 | False    |
 | 539     | Auto beschadigd door vuurwerk                                      | 500         | 2026-12-31 | False    |
-| 540     | Overtreding op vuurwerkbesluit                                     | 500         | 2026-12-31 | False    |
+| 540     | Overtreding op vuurwerkbesluit                                     | 500         | 2027-01-01 | False    |
 | 541     | Handletsel door vuurwerk                                           | None        | 2027-01-01 | False    |
 | 688     | Illegaal afsteken van vuurwerk                                     | 670         | 2026-12-31 | False    |
 | 689     | Vuurwerkoverlast                                                   | 840         | 2026-12-31 | False    |
@@ -488,10 +488,10 @@ Count: 47
 | 694     | Verwonding door ontplofte blindganger                              | None        | 2027-01-01 | False    |
 | 695     | Verwonding door onjuist vuurwerkgebruik                            | None        | 2027-01-01 | False    |
 | 696     | Persoon geraakt door vuurwerk                                      | None        | 2027-01-01 | False    |
-| 697     | Epileptische aanval na vuurwerkflitsen                             | None        | 2026-12-31 | False    |
+| 697     | Epileptische aanval na vuurwerkflitsen                             | None        | 2027-01-01 | False    |
 | 698     | Toezicht nieuwjaarsfeest                                           | 27975       | 2026-12-29 | False    |
 | 699     | Afsteken illegaal vuurwerk                                         | 670         | 2026-12-31 | False    |
-| 700     | Vuurwerk afgestoken op de weg                                      | 500         | 2026-12-31 | False    |
+| 700     | Vuurwerk afgestoken op de weg                                      | 500         | 2027-01-01 | False    |
 | 701     | Auto verongelukt door vuurwerk op de weg                           | 1520        | 2026-12-31 | False    |
 | 702     | Gesabotteerde vuurwerkshow                                         | 1010        | 2026-12-31 | False    |
 | 1187    | Bezit van verboden vuurwerk                                        | 670         | 2026-12-31 | False    |
