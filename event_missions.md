@@ -463,25 +463,25 @@ Count: 47
 | ------- | ------------------------------------------------------------------ | ----------: | ---------- | -------- |
 | 525     | Auto in brand door vuurwerk                                        | 500         | 2027-01-01 | False    |
 | 526     | Auto in brand door vuurwerk                                        | 500         | 2027-01-01 | False    |
-| 527     | Afval in brand door vuurwerk                                       | 500         | 2026-12-31 | False    |
-| 528     | Afval in brand door vuurwerk                                       | 500         | 2026-12-31 | False    |
-| 529     | Grasbrand door vuurwerk                                            | 670         | 2026-12-31 | False    |
-| 530     | Kelderbrand door vuurwerk                                          | 1180        | 2026-12-31 | False    |
+| 527     | Afval in brand door vuurwerk                                       | 500         | 2027-01-01 | False    |
+| 528     | Afval in brand door vuurwerk                                       | 500         | 2027-01-01 | False    |
+| 529     | Grasbrand door vuurwerk                                            | 670         | 2027-01-01 | False    |
+| 530     | Kelderbrand door vuurwerk                                          | 1180        | 2027-01-01 | False    |
 | 531     | Brandend bushokje door vuurwerk                                    | 670         | 2027-01-01 | False    |
 | 532     | Brand op balkon door vuurwerk                                      | 1010        | 2027-01-01 | False    |
-| 533     | Brandende papiercontainer door vuurwerk                            | 500         | 2026-12-31 | False    |
+| 533     | Brandende papiercontainer door vuurwerk                            | 500         | 2027-01-01 | False    |
 | 534     | Brandende heg door vuurwerk                                        | 500         | 2027-01-01 | False    |
 | 535     | Brandende heg door vuurwerk                                        | 500         | 2027-01-01 | False    |
-| 536     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-31 | False    |
-| 537     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2026-12-31 | False    |
+| 536     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2027-01-01 | False    |
+| 537     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2027-01-01 | False    |
 | 538     | Rieten kap woning in brand door vuurwerk                           | 3100        | 2027-01-01 | False    |
 | 538/a   | Rieten kap woning in brand door vuurwerk                           | 3500        | 2026-12-29 | False    |
 | 539     | Auto beschadigd door vuurwerk                                      | 500         | 2026-12-31 | False    |
 | 540     | Overtreding op vuurwerkbesluit                                     | 500         | 2027-01-01 | False    |
 | 541     | Handletsel door vuurwerk                                           | None        | 2027-01-01 | False    |
-| 688     | Illegaal afsteken van vuurwerk                                     | 670         | 2026-12-31 | False    |
-| 689     | Vuurwerkoverlast                                                   | 840         | 2026-12-31 | False    |
-| 690     | Vernieling met vuurwerk                                            | 670         | 2026-12-31 | False    |
+| 688     | Illegaal afsteken van vuurwerk                                     | 670         | 2027-01-01 | False    |
+| 689     | Vuurwerkoverlast                                                   | 840         | 2027-01-01 | False    |
+| 690     | Vernieling met vuurwerk                                            | 670         | 2027-01-01 | False    |
 | 691     | Illegaal vuurwerk in huis                                          | 1170        | 2027-01-01 | False    |
 | 692     | Politie aangevallen met illegaal vuurwerk                          | 4580        | 2027-01-01 | False    |
 | 693     | Dier in paniek door vuurwerk                                       | None        | 2026-12-31 | False    |
@@ -490,21 +490,21 @@ Count: 47
 | 696     | Persoon geraakt door vuurwerk                                      | None        | 2027-01-01 | False    |
 | 697     | Epileptische aanval na vuurwerkflitsen                             | None        | 2027-01-01 | False    |
 | 698     | Toezicht nieuwjaarsfeest                                           | 27975       | 2026-12-29 | False    |
-| 699     | Afsteken illegaal vuurwerk                                         | 670         | 2026-12-31 | False    |
+| 699     | Afsteken illegaal vuurwerk                                         | 670         | 2027-01-01 | False    |
 | 700     | Vuurwerk afgestoken op de weg                                      | 500         | 2027-01-01 | False    |
-| 701     | Auto verongelukt door vuurwerk op de weg                           | 1520        | 2026-12-31 | False    |
-| 702     | Gesabotteerde vuurwerkshow                                         | 1010        | 2026-12-31 | False    |
+| 701     | Auto verongelukt door vuurwerk op de weg                           | 1520        | 2027-01-01 | False    |
+| 702     | Gesabotteerde vuurwerkshow                                         | 1010        | 2027-01-01 | False    |
 | 1187    | Bezit van verboden vuurwerk                                        | 670         | 2026-12-31 | False    |
-| 1188    | Zwaar vuurwerk aangetroffen                                        | 10740       | 2026-12-31 | False    |
+| 1188    | Zwaar vuurwerk aangetroffen                                        | 10740       | 2027-01-01 | False    |
 | 1273    | Massa-beroerte tijdens het eten van fondue (klein)                 | 3220        | 2027-01-01 | False    |
 | 1274    | Massa-beroerte tijdens het eten van fondue (middel)                | 5980        | 2027-01-01 | False    |
-| 1275    | Massa-beroerte tijdens het eten van fondue (groot)                 | 17970       | 2026-12-31 | False    |
+| 1275    | Massa-beroerte tijdens het eten van fondue (groot)                 | 17970       | 2027-01-01 | False    |
 | 1276    | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 3930        | 2027-01-01 | False    |
-| 1276/a  | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 6730        | 2026-12-31 | False    |
-| 1277    | Uitslaande brand door vuurwerk (Groot)                             | 5210        | 2026-12-31 | False    |
+| 1276/a  | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 6730        | 2027-01-01 | False    |
+| 1277    | Uitslaande brand door vuurwerk (Groot)                             | 5210        | 2027-01-01 | False    |
 | 1278    | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 5870        | 2026-12-31 | False    |
-| 1278/a  | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 8670        | 2026-12-31 | False    |
-| 1279    | Explosie in illegale vuurwerkopslag                                | 5630        | 2026-12-31 | False    |
+| 1278/a  | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 8670        | 2027-01-01 | False    |
+| 1279    | Explosie in illegale vuurwerkopslag                                | 5630        | 2027-01-01 | False    |
 | 1279/a  | Explosie in illegale vuurwerkopslag                                | 6430        | 2026-12-31 | False    |
 | 1279/b  | Explosie in illegale vuurwerkopslag                                | 7230        | 2026-12-31 | False    |
-| 1279/ab | Explosie in illegale vuurwerkopslag                                | 8030        | 2026-12-31 | False    |
+| 1279/ab | Explosie in illegale vuurwerkopslag                                | 8030        | 2027-01-01 | False    |

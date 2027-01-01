@@ -1,10 +1,10 @@
 # Old seen missions (older than 30 days)
 
-Count: 302
+Count: 301
 
 # Active old-seen missions
 
-Count: 220
+Count: 219
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
@@ -226,7 +226,6 @@ Count: 220
 | 1263/acf      | Dijkdoorbraak                                 | 62325       | 2026-12-01 | False    |
 | 1263/bdf      | Dijkdoorbraak                                 | 48190       | 2026-11-23 | False    |
 | 1263/abce     | Dijkdoorbraak                                 | 68325       | 2026-11-24 | False    |
-| 1263/bdef     | Dijkdoorbraak                                 | 53590       | 2026-11-28 | False    |
 | 1263/abcef    | Dijkdoorbraak                                 | 70075       | 2026-11-29 | False    |
 
 # Inactive old-seen missions
