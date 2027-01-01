@@ -1,13 +1,14 @@
 # Old seen missions (older than 30 days)
 
-Count: 297
+Count: 302
 
 # Active old-seen missions
 
-Count: 215
+Count: 220
 
 | ID            | Name                                          | Avg Credits | Last Seen  | Inactive |
 | ------------- | --------------------------------------------- | ----------: | ---------- | -------- |
+| 36/ab         | Brandende goederenwagon (Groot)               | 8570        | 2026-12-01 | False    |
 | 59            | Brand in opslagloods                          | 13710       | 2026-10-13 | False    |
 | 181           | Verkeersongeval met beknelling                | 2090        | 2026-11-26 | False    |
 | 181/a         | Verkeersongeval met beknelling                | 2890        | 2026-08-14 | False    |
@@ -32,7 +33,6 @@ Count: 215
 | 885/af        | Brand in vuurwerkopslag                       | 50670       | 2026-11-09 | False    |
 | 885/bd        | Brand in vuurwerkopslag                       | 65337       | 2026-10-12 | False    |
 | 885/be        | Brand in vuurwerkopslag                       | 65525       | 2026-10-05 | False    |
-| 885/bf        | Brand in vuurwerkopslag                       | 66025       | 2026-11-27 | False    |
 | 885/cd        | Brand in vuurwerkopslag                       | 54520       | 2026-11-17 | False    |
 | 885/ce        | Brand in vuurwerkopslag                       | 54670       | 2026-11-23 | False    |
 | 885/cf        | Brand in vuurwerkopslag                       | 55070       | 2026-10-31 | False    |
@@ -56,6 +56,7 @@ Count: 215
 | 901/b         | Trein ontspoord                               | 24920       | 2026-08-15 | False    |
 | 901/ab        | Trein ontspoord                               | 25720       | 2026-08-14 | False    |
 | 901/bc        | Trein ontspoord                               | 34837       | 2026-11-23 | False    |
+| 901/bf        | Trein ontspoord                               | 26720       | 2026-12-01 | False    |
 | 901/cf        | Trein ontspoord                               | 36087       | 2026-08-17 | False    |
 | 901/dg        | Trein ontspoord                               | 36720       | 2026-11-28 | False    |
 | 901/abc       | Trein ontspoord                               | 35837       | 2026-08-06 | False    |
@@ -79,12 +80,12 @@ Count: 215
 | 901/bdeg      | Trein ontspoord                               | 38520       | 2026-08-09 | False    |
 | 901/cdef      | Trein ontspoord                               | 39587       | 2026-10-11 | False    |
 | 901/acefg     | Trein ontspoord                               | 51837       | 2026-11-27 | False    |
+| 919           | Begeleiding supporters                        | 14858       | 2026-12-01 | False    |
 | 929/ab        | Brand in gasverdeelstation                    | 37825       | 2026-10-05 | False    |
 | 929/ac        | Brand in gasverdeelstation                    | 32510       | 2026-11-16 | False    |
 | 929/ad        | Brand in gasverdeelstation                    | 28110       | 2026-10-07 | False    |
 | 929/ae        | Brand in gasverdeelstation                    | 27960       | 2026-11-13 | False    |
 | 929/bd        | Brand in gasverdeelstation                    | 37825       | 2026-10-07 | False    |
-| 929/be        | Brand in gasverdeelstation                    | 37637       | 2026-11-13 | False    |
 | 929/ce        | Brand in gasverdeelstation                    | 32360       | 2026-10-31 | False    |
 | 929/abd       | Brand in gasverdeelstation                    | 38825       | 2026-08-05 | False    |
 | 929/abe       | Brand in gasverdeelstation                    | 38637       | 2026-09-02 | False    |
@@ -184,9 +185,11 @@ Count: 215
 | 1229/de       | Dieseltrein met gevaarlijke stoffen ontspoord | 34490       | 2026-07-25 | False    |
 | 1229/df       | Dieseltrein met gevaarlijke stoffen ontspoord | 38390       | 2026-08-16 | False    |
 | 1229/ef       | Dieseltrein met gevaarlijke stoffen ontspoord | 38490       | 2026-10-28 | False    |
+| 1229/abc      | Dieseltrein met gevaarlijke stoffen ontspoord | 45925       | 2026-12-01 | False    |
 | 1229/abd      | Dieseltrein met gevaarlijke stoffen ontspoord | 45550       | 2026-09-14 | False    |
 | 1229/abg      | Dieseltrein met gevaarlijke stoffen ontspoord | 56675       | 2026-10-13 | False    |
 | 1229/acd      | Dieseltrein met gevaarlijke stoffen ontspoord | 35490       | 2026-08-23 | False    |
+| 1229/ace      | Dieseltrein met gevaarlijke stoffen ontspoord | 35590       | 2026-12-01 | False    |
 | 1229/ade      | Dieseltrein met gevaarlijke stoffen ontspoord | 35290       | 2026-09-14 | False    |
 | 1229/adf      | Dieseltrein met gevaarlijke stoffen ontspoord | 39190       | 2026-10-05 | False    |
 | 1229/adg      | Dieseltrein met gevaarlijke stoffen ontspoord | 44090       | 2026-11-03 | False    |
@@ -213,12 +216,14 @@ Count: 215
 | 1229/cdeg     | Dieseltrein met gevaarlijke stoffen ontspoord | 47090       | 2026-11-18 | False    |
 | 1229/cdfg     | Dieseltrein met gevaarlijke stoffen ontspoord | 50990       | 2026-11-14 | False    |
 | 1229/cefg     | Dieseltrein met gevaarlijke stoffen ontspoord | 51090       | 2026-09-08 | False    |
+| 1233/d        | Brand in tram (Grip 1)                        | 18330       | 2026-12-01 | False    |
 | 1245/c        | Rietkapbrand (Grip 1)                         | 16870       | 2026-11-30 | False    |
 | 1246/c        | Rietkapbrand (Grip 2)                         | 20510       | 2026-11-05 | False    |
 | 1250/bc       | Blikseminslag rietenkap (Grip 1)              | 25812       | 2026-11-29 | False    |
 | 1259/ab       | Ezel in sloot                                 | 1810        | 2026-10-19 | False    |
 | 1263/bf       | Dijkdoorbraak                                 | 47110       | 2026-11-21 | False    |
 | 1263/abd      | Dijkdoorbraak                                 | 48390       | 2026-11-22 | False    |
+| 1263/acf      | Dijkdoorbraak                                 | 62325       | 2026-12-01 | False    |
 | 1263/bdf      | Dijkdoorbraak                                 | 48190       | 2026-11-23 | False    |
 | 1263/abce     | Dijkdoorbraak                                 | 68325       | 2026-11-24 | False    |
 | 1263/bdef     | Dijkdoorbraak                                 | 53590       | 2026-11-28 | False    |
