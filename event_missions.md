@@ -476,7 +476,7 @@ Count: 47
 | 537     | Beschonken bestuurder na Oud en Nieuw feest                        | 500         | 2027-01-01 | False    |
 | 538     | Rieten kap woning in brand door vuurwerk                           | 3100        | 2027-01-01 | False    |
 | 538/a   | Rieten kap woning in brand door vuurwerk                           | 3500        | 2026-12-29 | False    |
-| 539     | Auto beschadigd door vuurwerk                                      | 500         | 2026-12-31 | False    |
+| 539     | Auto beschadigd door vuurwerk                                      | 500         | 2027-01-01 | False    |
 | 540     | Overtreding op vuurwerkbesluit                                     | 500         | 2027-01-01 | False    |
 | 541     | Handletsel door vuurwerk                                           | None        | 2027-01-01 | False    |
 | 688     | Illegaal afsteken van vuurwerk                                     | 670         | 2027-01-01 | False    |
@@ -484,7 +484,7 @@ Count: 47
 | 690     | Vernieling met vuurwerk                                            | 670         | 2027-01-01 | False    |
 | 691     | Illegaal vuurwerk in huis                                          | 1170        | 2027-01-01 | False    |
 | 692     | Politie aangevallen met illegaal vuurwerk                          | 4580        | 2027-01-01 | False    |
-| 693     | Dier in paniek door vuurwerk                                       | None        | 2026-12-31 | False    |
+| 693     | Dier in paniek door vuurwerk                                       | None        | 2027-01-01 | False    |
 | 694     | Verwonding door ontplofte blindganger                              | None        | 2027-01-01 | False    |
 | 695     | Verwonding door onjuist vuurwerkgebruik                            | None        | 2027-01-01 | False    |
 | 696     | Persoon geraakt door vuurwerk                                      | None        | 2027-01-01 | False    |
@@ -494,7 +494,7 @@ Count: 47
 | 700     | Vuurwerk afgestoken op de weg                                      | 500         | 2027-01-01 | False    |
 | 701     | Auto verongelukt door vuurwerk op de weg                           | 1520        | 2027-01-01 | False    |
 | 702     | Gesabotteerde vuurwerkshow                                         | 1010        | 2027-01-01 | False    |
-| 1187    | Bezit van verboden vuurwerk                                        | 670         | 2026-12-31 | False    |
+| 1187    | Bezit van verboden vuurwerk                                        | 670         | 2027-01-01 | False    |
 | 1188    | Zwaar vuurwerk aangetroffen                                        | 10740       | 2027-01-01 | False    |
 | 1273    | Massa-beroerte tijdens het eten van fondue (klein)                 | 3220        | 2027-01-01 | False    |
 | 1274    | Massa-beroerte tijdens het eten van fondue (middel)                | 5980        | 2027-01-01 | False    |
@@ -505,6 +505,6 @@ Count: 47
 | 1278    | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 5870        | 2026-12-31 | False    |
 | 1278/a  | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 8670        | 2027-01-01 | False    |
 | 1279    | Explosie in illegale vuurwerkopslag                                | 5630        | 2027-01-01 | False    |
-| 1279/a  | Explosie in illegale vuurwerkopslag                                | 6430        | 2026-12-31 | False    |
+| 1279/a  | Explosie in illegale vuurwerkopslag                                | 6430        | 2027-01-01 | False    |
 | 1279/b  | Explosie in illegale vuurwerkopslag                                | 7230        | 2026-12-31 | False    |
 | 1279/ab | Explosie in illegale vuurwerkopslag                                | 8030        | 2027-01-01 | False    |
