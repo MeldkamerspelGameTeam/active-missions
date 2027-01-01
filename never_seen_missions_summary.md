@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1106
+Count: 1105
 
 # Active never-seen missions
 
-Count: 1001
+Count: 1000
 
 | ID             | Name                                            | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------- | ----------: | --------- | -------- |
@@ -55,7 +55,6 @@ Count: 1001
 | 327/abcde      | Brand in landbouwschuur (Grip 2)                | 57425       | never     | False    |
 | 346            | Brand in opslagloods met gevaarlijke stoffen    | 65350       | never     | False    |
 | 349/ab         | Zwemmer vermist (Grip 1)                        | 8562        | never     | False    |
-| 395/bc         | Brand bij afvalverwerker (Grip 3)               | 13110       | never     | False    |
 | 428-0          | Brand in bouwmarkt (Grip 1)                     | 11050       | never     | False    |
 | 428-0/a        | Brand in bouwmarkt (Grip 1)                     | 14562       | never     | False    |
 | 428-0/b        | Brand in bouwmarkt (Grip 1)                     | 11850       | never     | False    |
