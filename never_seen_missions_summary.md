@@ -1,10 +1,10 @@
 # Never seen missions
 
-Count: 1107
+Count: 1106
 
 # Active never-seen missions
 
-Count: 1002
+Count: 1001
 
 | ID             | Name                                            | Avg Credits | Last Seen | Inactive |
 | -------------- | ----------------------------------------------- | ----------: | --------- | -------- |
@@ -14,7 +14,6 @@ Count: 1002
 | 183/ab         | Paard in sloot                                  | 2100        | never     | False    |
 | 203            | Verkeersongeval met gevaarlijke stoffen (Klein) | 2240        | never     | False    |
 | 209/ab         | Aanvaring vrachtschip met vlet (Grip 3)         | 6037        | never     | False    |
-| 210/ab         | Aanvaring vrachtschip met kajuitboot (Grip 3)   | 7100        | never     | False    |
 | 326/ab         | Brand in landbouwschuur (Grip 1)                | 37087       | never     | False    |
 | 326/ad         | Brand in landbouwschuur (Grip 1)                | 27520       | never     | False    |
 | 326/ae         | Brand in landbouwschuur (Grip 1)                | 27920       | never     | False    |
