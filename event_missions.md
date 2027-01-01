@@ -502,7 +502,7 @@ Count: 47
 | 1276    | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 3930        | 2027-01-01 | False    |
 | 1276/a  | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 6730        | 2027-01-01 | False    |
 | 1277    | Uitslaande brand door vuurwerk (Groot)                             | 5210        | 2027-01-01 | False    |
-| 1278    | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 5870        | 2026-12-31 | False    |
+| 1278    | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 5870        | 2027-01-01 | False    |
 | 1278/a  | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 8670        | 2027-01-01 | False    |
 | 1279    | Explosie in illegale vuurwerkopslag                                | 5630        | 2027-01-01 | False    |
 | 1279/a  | Explosie in illegale vuurwerkopslag                                | 6430        | 2027-01-01 | False    |
