@@ -500,11 +500,11 @@ Count: 47
 | 1274    | Massa-beroerte tijdens het eten van fondue (middel)                | 5980        | 2027-01-01 | True     |
 | 1275    | Massa-beroerte tijdens het eten van fondue (groot)                 | 17970       | 2027-01-01 | True     |
 | 1276    | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 3930        | 2027-01-01 | True     |
-| 1276/a  | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 6730        | 2027-01-01 | True     |
-| 1277    | Uitslaande brand door vuurwerk (Groot)                             | 5210        | 2027-01-01 | True     |
+| 1276/a  | Uit de hand gelopen vreugdevuur met belaging hulpdiensten          | 6730        | 2027-01-02 | True     |
+| 1277    | Uitslaande brand door vuurwerk (Groot)                             | 5210        | 2027-01-02 | True     |
 | 1278    | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 5870        | 2027-01-01 | True     |
 | 1278/a  | Grootschalige ongeregeldheden tijdens nieuwjaarsnacht              | 8670        | 2027-01-01 | True     |
-| 1279    | Explosie in illegale vuurwerkopslag                                | 5630        | 2027-01-01 | True     |
-| 1279/a  | Explosie in illegale vuurwerkopslag                                | 6430        | 2027-01-01 | True     |
+| 1279    | Explosie in illegale vuurwerkopslag                                | 5630        | 2027-01-02 | True     |
+| 1279/a  | Explosie in illegale vuurwerkopslag                                | 6430        | 2027-01-02 | True     |
 | 1279/b  | Explosie in illegale vuurwerkopslag                                | 7230        | 2026-12-31 | True     |
 | 1279/ab | Explosie in illegale vuurwerkopslag                                | 8030        | 2027-01-01 | True     |
