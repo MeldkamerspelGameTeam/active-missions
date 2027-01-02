@@ -2099,7 +2099,7 @@
   "1034/ahi": "newly_discovered",
   "1034/ai": "newly_active",
   "1034/b": "newly_active",
-  "1034/bc": "old_seen",
+  "1034/bc": "back_active",
   "1034/bcd": "newly_discovered",
   "1034/bcde": "newly_discovered",
   "1034/bcdef": "newly_discovered",
