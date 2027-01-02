@@ -489,11 +489,12 @@ def summarize_readme_markdown(missions: list[dict[str, Any]], never_seen: list[d
         "- **Batch messages** (Not Seen 30+ Days, Back to Activity): Compact format listing multiple missions",
         "  - Shows: Mission ID, name, and average credits",
         "",
-        "- **All update batches** include a footer matching the weekly summary: the count includes all missions seen in the last 30 days, while the percentage covers active missions only.",
+        "- **All update batches** include a footer matching the weekly summary: both the count and percentage cover active missions seen in the last 30 days.",
         "",
         "- **Weekly totals message**: Single summary with total counts",
         "  - Shows: Active missions, Inactive missions, Seen last 30 days, Not seen",
-        "  - Seen last 30 days includes percentage of active missions in parentheses",
+        "  - Seen last 30 days counts only active missions, with their percentage of all active missions in parentheses",
+        "  - Not seen counts all missions not seen in the last 30 days, including inactive missions",
         "",
     ]
     )

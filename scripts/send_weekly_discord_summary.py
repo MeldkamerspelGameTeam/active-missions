@@ -103,19 +103,14 @@ def seen_last_days_summary(missions: list[dict[str, Any]], now_utc: datetime, da
     )
     active_seen_pct = (active_seen_last_days / active_count * 100) if active_count else 0.0
 
-    seen_last_days = sum(
-        1
-        for item in missions
-        if (seen_dt := parse_seen_date(item.get("last_seen"))) is not None and cutoff <= seen_dt <= now_utc
-    )
-    return seen_last_days, f"{seen_last_days} ({active_seen_pct:.1f}% of active)"
+    return active_seen_last_days, f"{active_seen_last_days} ({active_seen_pct:.1f}% of active)"
 
 
 def build_weekly_payload(missions: list[dict[str, Any]], now_utc: datetime, days: int = 30) -> dict[str, Any]:
     total = len(missions)
     inactive_count = sum(1 for item in missions if bool(item.get("inactive", False)))
     active_count = total - inactive_count
-    seen_last_days, seen_summary = seen_last_days_summary(missions, now_utc, days)
+    _, seen_summary = seen_last_days_summary(missions, now_utc, days)
     cutoff = now_utc - timedelta(days=days)
     never_seen_count = sum(
         1
@@ -127,7 +122,12 @@ def build_weekly_payload(missions: list[dict[str, Any]], now_utc: datetime, days
         for item in missions
         if (seen_dt := parse_seen_date(item.get("last_seen"))) is not None and seen_dt < cutoff
     )
-    not_seen_count = total - seen_last_days
+    seen_last_days_all = sum(
+        1
+        for item in missions
+        if (seen_dt := parse_seen_date(item.get("last_seen"))) is not None and cutoff <= seen_dt <= now_utc
+    )
+    not_seen_count = total - seen_last_days_all
 
     return {
         "content": "📊 Weekly mission totals",
